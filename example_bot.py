@@ -1,6 +1,7 @@
 from typing import Optional
-
 from utcxchangelib import xchange_client
+from collections import defaultdict
+
 import asyncio
 import grpc
 import argparse
