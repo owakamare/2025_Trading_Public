@@ -2,6 +2,7 @@ from typing import Optional
 
 from utcxchangelib import xchange_client
 import asyncio
+import grpc
 import argparse
 
 
@@ -15,22 +16,24 @@ class MyXchangeClient(xchange_client.XChangeClient):
         print(f"{'Market' if order[2] else 'Limit'} Order ID {order_id} cancelled, {order[1]} unfilled")
 
     async def bot_handle_order_fill(self, order_id: str, qty: int, price: int):
-        print("order fill", self.positions)
+        print(f"\nOrder {order_id} with {qty} @ {price}$ filled.")
+        print(f"Position overview:\n{self.positions}\n")
 
     async def bot_handle_order_rejected(self, order_id: str, reason: str) -> None:
         print("order rejected because of ", reason)
 
-
     async def bot_handle_trade_msg(self, symbol: str, price: int, qty: int):
-        pass
+        print(f"\nTrade message: {qty} {symbol} @ {price}$")
 
     async def bot_handle_book_update(self, symbol: str) -> None:
-        pass
+        print(f"Book update: {symbol}")
 
     async def bot_handle_swap_response(self, swap: str, qty: int, success: bool):
         pass
 
     async def bot_handle_news(self, news_release: dict):
+
+        print(f"\nReceived news:\n{news_release}\n")
 
         # Parsing the message based on what type was received
         timestamp = news_release["timestamp"] # This is in exchange ticks not ISO or Epoch
@@ -47,7 +50,6 @@ class MyXchangeClient(xchange_client.XChangeClient):
                 # Do something with this data
 
             else:
-
              
                 new_signatures = news_data["new_signatures"]
                 cumulative = news_data["cumulative"]
@@ -56,38 +58,50 @@ class MyXchangeClient(xchange_client.XChangeClient):
         else:
 
             # Not sure what you would do with unstructured data....
-
-            pass
+            print(f"\nUnstructued data:\n{news_data}\n")
 
     async def trade(self):
-        await asyncio.sleep(5)
         print("attempting to trade")
-        await self.place_order("APT",3, xchange_client.Side.BUY, 5)
-        await self.place_order("APT",3, xchange_client.Side.SELL, 7)
-        await asyncio.sleep(5)
-        await self.cancel_order(list(self.open_orders.keys())[0])
-        await self.place_swap_order('toAKAV', 1)
-        await asyncio.sleep(5)
-        await self.place_swap_order('fromAKAV', 1)
-        await asyncio.sleep(5)
-        await self.place_order("APT",1000, xchange_client.Side.SELL, 7)
-        await asyncio.sleep(5)
-        market_order_id = await self.place_order("APT",10, xchange_client.Side.SELL)
-        print("MARKET ORDER ID:", market_order_id)
-        await asyncio.sleep(5)
-        print("my positions:", self.positions)
+
+        await self.place_order("AKAV", 1, xchange_client.Side.SELL, None)
+        await asyncio.sleep(10)
+        await self.place_order("APT", 1, xchange_client.Side.BUY, None)
+        await self.place_order("DLR", 1, xchange_client.Side.BUY, None)
+        await self.place_order("MKJ", 1, xchange_client.Side.BUY, None)
+        await asyncio.sleep(10)
+        await self.place_swap_order("toAKAV", 1)
+
+        # await self.place_order("APT",3, xchange_client.Side.BUY, 5)
+        # await self.place_order("APT",3, xchange_client.Side.SELL, 7)
+        # await asyncio.sleep(5)
+        # await self.cancel_order(list(self.open_orders.keys())[0])
+        # await self.place_swap_order('toAKAV', 1)
+        # await asyncio.sleep(5)
+        # await self.place_swap_order('fromAKAV', 1)
+        # await asyncio.sleep(5)
+        # await self.place_order("APT",1000, xchange_client.Side.SELL, 7)
+        # await asyncio.sleep(5)
+        # market_order_id = await self.place_order("APT",10, xchange_client.Side.SELL)
+        # print("MARKET ORDER ID:", market_order_id)
+        # await asyncio.sleep(5)
+        # print("my positions:", self.positions)
 
     async def view_books(self):
         while True:
-            await asyncio.sleep(3)
+            await asyncio.sleep(10)
+            print()
             for security, book in self.order_books.items():
                 sorted_bids = sorted((k,v) for k,v in book.bids.items() if v != 0)
                 sorted_asks = sorted((k,v) for k,v in book.asks.items() if v != 0)
-                print(f"Bids for {security}:\n{sorted_bids}")
-                print(f"Asks for {security}:\n{sorted_asks}")
+                bids_str = " | ".join([f"{qty} @ {price}$" for (price, qty) in sorted_bids])
+                asks_str = " | ".join([f"{qty} @ {price}$" for (price, qty) in sorted_asks])
+                print(f"Bids for {security}:\n{bids_str}")
+                print(f"Asks for {security}:\n{asks_str}")
+            print()
 
     async def start(self, user_interface):
-        asyncio.create_task(self.trade())
+        # asyncio.create_task(self.trade())
+        # asyncio.create_task(self.view_books())
 
         # This is where Phoenixhood will be launched if desired. There is no need to change these
         # lines, you can either remove the if or delete the whole thing depending on your purposes.
@@ -95,7 +109,12 @@ class MyXchangeClient(xchange_client.XChangeClient):
             self.launch_user_interface()
             asyncio.create_task(self.handle_queued_messages())
 
-        await self.connect()
+        #Automatically connect to the trading platform after one round ends
+        while(True):
+            try:
+                await self.connect()
+            except grpc.aio.AioRpcError as e:
+                print(f"Connection closed by server: {e.details()}")
 
 
 async def main(user_interface: bool):
