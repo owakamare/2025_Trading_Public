@@ -11,6 +11,8 @@ class MyXchangeClient(xchange_client.XChangeClient):
 
     def __init__(self, host: str, username: str, password: str):
         super().__init__(host, username, password)
+        self.ttl_trade = defaultdict(int)
+        self.ttl_order = defaultdict(int)
 
     async def bot_handle_cancel_response(self, order_id: str, success: bool, error: Optional[str]) -> None:
         order = self.open_orders[order_id]
@@ -24,10 +26,12 @@ class MyXchangeClient(xchange_client.XChangeClient):
         print("order rejected because of ", reason)
 
     async def bot_handle_trade_msg(self, symbol: str, price: int, qty: int):
-        print(f"\nTrade message: {qty} {symbol} @ {price}$")
+        self.ttl_trade[symbol] += 1
+        # print(f"\nTrade message: {qty} {symbol} @ {price}$")
 
     async def bot_handle_book_update(self, symbol: str) -> None:
-        print(f"Book update: {symbol}")
+        self.ttl_order[symbol] += 1
+        # print(f"Book update: {symbol}")
 
     async def bot_handle_swap_response(self, swap: str, qty: int, success: bool):
         pass
@@ -115,6 +119,7 @@ class MyXchangeClient(xchange_client.XChangeClient):
             try:
                 await self.connect()
             except grpc.aio.AioRpcError as e:
+                print(f"{self.ttl_order=}\n{self.ttl_trade=}")
                 print(f"Connection closed by server: {e.details()}")
 
 
