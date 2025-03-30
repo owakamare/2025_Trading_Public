@@ -63,7 +63,8 @@ class cancellation_rate_tracker:
         self.crs[bin] = _ema(self.crs.get(bin, None), cur_cr, self.ema_alpha)
 
     def get(self, px: float) -> float:
-        return self.crs.get(px, 0.0)
+        bin = self._compute_bin(px)
+        return self.crs.get(bin, 0.0)
 
 class volume_weighted_avg_tracker:
     """
@@ -127,5 +128,5 @@ class weighted_moving_window_median_tracker:
     def get(self):
         total = self.treap.total_count()
         if(total % 2 == 0):
-            return (self.treap.kth(total // 2) + self.treap(total // 2 + 1)) / 2.0
+            return (self.treap.kth(total // 2) + self.treap.kth(total // 2 + 1)) / 2.0
         return self.treap.kth(total // 2 + 1)
