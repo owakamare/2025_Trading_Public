@@ -1,5 +1,6 @@
 from typing import Literal
 from collections import defaultdict, deque
+from treap import WeightedTreap
 
 def _ema(cum_val, cur_val, alpha: float) -> float:
     """
@@ -68,38 +69,30 @@ class volume_weighted_avg_tracker:
     """
     Tracks the volume weighted average fair
     """
-    def __init__(self, constraint: Literal["TIMESTAMPS", "TRADES"], n: int):
+    def __init__(self, constraint: Literal["TIMESTAMP", "LEN"], n: int):
         self.constraint = constraint
         self.n = n
 
-        self.timestamps = deque([])
-        self.pxs = deque([])
-        self.vols = deque([])
-    
+        self.window = deque([])
         self.deno = 0
         self.nume = 0
 
     def _inc_update(self):
-        self.timestamps.popleft()
-        old_px = self.pxs.popleft()
-        old_vol = self.vols.popleft()
-
+        _, old_px, old_vol = self.window.popleft()
         self.deno -= old_vol
         self.nume -= old_vol * old_px
     
     def update(self, cur_timestamp, cur_px, cur_vol):
-        self.pxs.append(cur_px)
-        self.vols.append(cur_vol)
-        self.timestamps.append(cur_timestamp)
+        self.window.append((cur_timestamp, cur_px, cur_vol))
 
         self.deno += cur_vol
         self.nume += cur_px * cur_vol
 
-        if(self.constraint == "TIMESTAMPS"):
-            while(len(self.timestamps) > 0 and abs(cur_timestamp - self.timestamps[0]) > self.n):
+        if(self.constraint == "TIMESTAMP"):
+            while(len(self.window) > 0 and abs(cur_timestamp - self.window[0][0]) > self.n):
                 self._inc_update()
-        elif(self.constraint == "TRADES"):
-            while(len(self.timestamps) > self.n):
+        elif(self.constraint == "LEN"):
+            while(len(self.window) > self.n):
                 self._inc_update()
     
     def get(self):
@@ -109,3 +102,30 @@ class weighted_moving_window_median_tracker:
     """
     Tracks the median of over a sliding window of prices weighted by volume 
     """
+    def __init__(self, constraint: Literal["TIMESTAMP", "LEN"], n: int):
+        self.constraint = constraint
+        self.n = n
+
+        self.treap = WeightedTreap()
+        self.window = deque([])
+
+    def _inc_update(self):
+        _, old_px, old_vol = self.window.popleft()
+        self.treap.delete(old_px, old_vol)
+    
+    def update(self, cur_timestamp, cur_px, cur_vol):
+        self.window.append((cur_timestamp, cur_px, cur_vol))
+        self.treap.insert(cur_px, cur_vol)
+    
+        if(self.constraint == "TIMESTAMP"):
+            while(len(self.window) and abs(cur_timestamp - self.window[0][0]) > self.n):
+                self._inc_update()
+        elif(self.constraint == "LEN"):
+            while(len(self.window) > self.n):
+                self._inc_update()
+    
+    def get(self):
+        total = self.treap.total_count()
+        if(total % 2 == 0):
+            return (self.treap.kth(total // 2) + self.treap(total // 2 + 1)) / 2.0
+        return self.treap.kth(total // 2 + 1)
