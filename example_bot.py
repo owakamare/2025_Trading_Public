@@ -1,18 +1,36 @@
+import asyncio
+import argparse
+import json
+
 from typing import Optional
 from utcxchangelib import xchange_client
-from collections import defaultdict
 
-import asyncio
-import grpc
-import argparse
+from fair_manager import FairManager
 
+SYMBOLS = ['APT', 'DLR', 'MKJ', 'AKAV', 'AKIM']
 
 class MyXchangeClient(xchange_client.XChangeClient):
 
-    def __init__(self, host: str, username: str, password: str):
+    def __init__(self, host: str, username: str, password: str, fair_config: dict):
         super().__init__(host, username, password)
-        self.ttl_trade = defaultdict(int)
-        self.ttl_order = defaultdict(int)
+
+        self.fair_config = fair_config
+        self.fair_manager = FairManager(SYMBOLS, fair_config)
+    
+    async def bot_handle_trade_msg(self, symbol: str, price: int, qty: int):
+        self.fair_manager.update_from_trade(symbol, price, qty)   
+
+    async def bot_handle_book_update(self, symbol) -> None:
+        bids_book = {k:v for k,v in self.order_books[symbol].bids.items() if v != 0}
+        asks_book = {k:v for k,v in self.order_books[symbol].asks.items() if v != 0}
+
+        best_bid_px = max(bids_book) if len(bids_book) else None
+        best_bid_vol = bids_book[best_bid_px] if best_bid_px else None
+
+        best_ask_px = min(asks_book) if len(asks_book) else None
+        best_ask_vol = asks_book[best_ask_px] if best_ask_px else None
+        
+        self.fair_manager.update_from_book(symbol, best_bid_px, best_bid_vol, best_ask_px, best_ask_vol)
 
     async def bot_handle_cancel_response(self, order_id: str, success: bool, error: Optional[str]) -> None:
         order = self.open_orders[order_id]
@@ -20,26 +38,14 @@ class MyXchangeClient(xchange_client.XChangeClient):
 
     async def bot_handle_order_fill(self, order_id: str, qty: int, price: int):
         print(f"\nOrder {order_id} with {qty} @ {price}$ filled.")
-        print(f"Position overview:\n{self.positions}\n")
 
     async def bot_handle_order_rejected(self, order_id: str, reason: str) -> None:
         print("order rejected because of ", reason)
-
-    async def bot_handle_trade_msg(self, symbol: str, price: int, qty: int):
-        self.ttl_trade[symbol] += 1
-        # print(f"\nTrade message: {qty} {symbol} @ {price}$")
-
-    async def bot_handle_book_update(self, symbol: str) -> None:
-        self.ttl_order[symbol] += 1
-        # print(f"Book update: {symbol}")
 
     async def bot_handle_swap_response(self, swap: str, qty: int, success: bool):
         pass
 
     async def bot_handle_news(self, news_release: dict):
-
-        print(f"\nReceived news:\n{news_release}\n")
-
         # Parsing the message based on what type was received
         timestamp = news_release["timestamp"] # This is in exchange ticks not ISO or Epoch
         news_type = news_release['kind']
@@ -49,47 +55,18 @@ class MyXchangeClient(xchange_client.XChangeClient):
             subtype = news_data["structured_subtype"]
             symb = news_data["asset"]
             if subtype == "earnings":
-                
                 earnings = news_data["value"]
 
-                # Do something with this data
-
             else:
-             
                 new_signatures = news_data["new_signatures"]
                 cumulative = news_data["cumulative"]
 
-                # Do something with this data
         else:
-
-            # Not sure what you would do with unstructured data....
-            print(f"\nUnstructued data:\n{news_data}\n")
+            #Unstructured news
+            pass
 
     async def trade(self):
-        print("attempting to trade")
-
-        await self.place_order("AKAV", 1, xchange_client.Side.SELL, None)
-        await asyncio.sleep(10)
-        await self.place_order("APT", 1, xchange_client.Side.BUY, None)
-        await self.place_order("DLR", 1, xchange_client.Side.BUY, None)
-        await self.place_order("MKJ", 1, xchange_client.Side.BUY, None)
-        await asyncio.sleep(10)
-        await self.place_swap_order("toAKAV", 1)
-
-        # await self.place_order("APT",3, xchange_client.Side.BUY, 5)
-        # await self.place_order("APT",3, xchange_client.Side.SELL, 7)
-        # await asyncio.sleep(5)
-        # await self.cancel_order(list(self.open_orders.keys())[0])
-        # await self.place_swap_order('toAKAV', 1)
-        # await asyncio.sleep(5)
-        # await self.place_swap_order('fromAKAV', 1)
-        # await asyncio.sleep(5)
-        # await self.place_order("APT",1000, xchange_client.Side.SELL, 7)
-        # await asyncio.sleep(5)
-        # market_order_id = await self.place_order("APT",10, xchange_client.Side.SELL)
-        # print("MARKET ORDER ID:", market_order_id)
-        # await asyncio.sleep(5)
-        # print("my positions:", self.positions)
+        pass
 
     async def view_books(self):
         while True:
@@ -107,6 +84,7 @@ class MyXchangeClient(xchange_client.XChangeClient):
     async def start(self, user_interface):
         # asyncio.create_task(self.trade())
         # asyncio.create_task(self.view_books())
+        asyncio.create_task(self.fair_manager.write_fairs())
 
         # This is where Phoenixhood will be launched if desired. There is no need to change these
         # lines, you can either remove the if or delete the whole thing depending on your purposes.
@@ -114,21 +92,25 @@ class MyXchangeClient(xchange_client.XChangeClient):
             self.launch_user_interface()
             asyncio.create_task(self.handle_queued_messages())
 
-        #Automatically connect to the trading platform after one round ends
-        while(True):
-            try:
-                await self.connect()
-            except grpc.aio.AioRpcError as e:
-                print(f"{self.ttl_order=}\n{self.ttl_trade=}")
-                print(f"Connection closed by server: {e.details()}")
-
+        try:
+            await self.connect()
+        except:
+            print("Connection closed")
 
 async def main(user_interface: bool):
     # SERVER = '127.0.0.1:8000'   # run locally
     SERVER = '3.138.154.148:3333' # run on sandbox
-    TEAMNAME = "ucla_carnegiemellon_chicago"
-    PASSWORD = "u9vsEZ!!*8"
-    my_client = MyXchangeClient(SERVER,TEAMNAME,PASSWORD)
+
+    with open("credentials.json", "r") as f:
+        credentials = json.load(f)
+
+    TEAMNAME = credentials["TEAMNAME"]
+    PASSWORD = credentials["PASSWORD"]
+
+    with open("config/fair_config.json", "r") as f:
+        fair_config = json.load(f)
+
+    my_client = MyXchangeClient(SERVER,TEAMNAME,PASSWORD, fair_config)
     await my_client.start(user_interface)
     return
 

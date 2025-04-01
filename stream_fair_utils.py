@@ -1,5 +1,7 @@
-from typing import Literal
+from typing import Literal, List
 from collections import defaultdict, deque
+from sortedcontainers import SortedDict
+
 from treap import WeightedTreap
 
 def _ema(cum_val, cur_val, alpha: float) -> float:
@@ -10,30 +12,84 @@ def _ema(cum_val, cur_val, alpha: float) -> float:
         return cur_val
     return (1 - alpha) * cum_val + alpha * cur_val
 
-def _micro_price(best_ask_px: float, best_ask_vol: int, best_bid_px: float, best_bid_vol: int) -> float:
+class spread_tracker:
+    """
+    Track best bid, ask price and mid for assets
+    """
+    def __init__(self, symbols: List[str]):
+        INVALID_TUPLE = (None, None)
+
+        self.bids = {
+            symbol: INVALID_TUPLE for symbol in symbols
+        }
+        self.asks = {
+            symbol: INVALID_TUPLE for symbol in symbols
+        }
+        
+    def update(self, symbol: str, best_px, best_vol, side: Literal["BID", "ASK"]):        
+        if(side == "BID"):
+            self.bids[symbol] = (best_px, best_vol)
+        elif(side == "ASK"):
+            self.asks[symbol] = (best_px, best_vol)
+
+    def get(self, symbol: str):
+        best_bid_px, best_bid_vol = self.bids[symbol]
+        best_ask_px, best_ask_vol = self.asks[symbol]
+        mid = (best_bid_px + best_ask_px) / 2.0 if all([best_bid_px, best_ask_px]) else None
+
+        return best_bid_px, best_bid_vol, best_ask_px, best_ask_vol, mid
+
+    def set_parameters(self, **params):
+        for param, val in params.items():
+            if(hasattr(self, param)):
+                setattr(self, param, val)
+
+class micro_price_tracker:
     """
     Compute micro price
     """
-    if(best_ask_vol + best_bid_vol == 0):
-        return (best_ask_px + best_bid_px) / 2
-    return (best_ask_px * best_bid_vol + best_bid_px * best_ask_vol) / (best_ask_vol + best_bid_vol)
+    def __init__(self):
+        self.micro_price = None
+    
+    def update(self, best_bid_px: float, best_bid_vol: int, best_ask_px: float, best_ask_vol: int):
+        if(best_ask_vol + best_bid_vol == 0):
+            self.micro_price = (best_ask_px + best_bid_px) / 2
+        else:
+            self.micro_price = (best_ask_px * best_bid_vol + best_bid_px * best_ask_vol) / (best_ask_vol + best_bid_vol)
 
-class weighted_ema_tracker:
+    def get(self) -> float:
+        return self.micro_price
+    
+    def set_parameters(self, **params):
+        for param, val in params.items():
+            if(hasattr(self, param)):
+                setattr(self, param, val)
+
+class ema_tracker:
     """
-    Tracks EMA fair weighted by volume
+    Tracks EMA fair (optionally weighted by volume)
     """
-    def __init__(self, ema_alpha: float):
+    def __init__(self, ema_alpha: float, weight_vol: bool):
         self.cum_weight = 0
         self.ema_alpha = ema_alpha
         self.wema = None
+        self.weight_vol = weight_vol
 
-    def update(self, new_vol: int, new_px: float):
-        self.cum_weight = (1 - self.ema_alpha) * self.cum_weight + new_vol
-        wema_alpha = new_vol / self.cum_weight
-        self.wema = _ema(self.wema, new_px, wema_alpha)
+    def update(self, cur_px: float, cur_vol: int):
+        if(self.weight_vol):
+            self.cum_weight = (1 - self.ema_alpha) * self.cum_weight + cur_vol
+            wema_alpha = cur_vol / self.cum_weight
+            self.wema = _ema(self.wema, cur_px, wema_alpha)
+        else:
+            self.wema = _ema(self.wema, cur_px, self.ema_alpha)
     
     def get(self) -> float:
         return self.wema
+    
+    def set_parameters(self, **params):
+        for param, val in params.items():
+            if(hasattr(self, param)):
+                setattr(self, param, val)
 
 class cancellation_rate_tracker:
     """
@@ -65,6 +121,11 @@ class cancellation_rate_tracker:
     def get(self, px: float) -> float:
         bin = self._compute_bin(px)
         return self.crs.get(bin, 0.0)
+    
+    def set_parameters(self, **params):
+        for param, val in params.items():
+            if(hasattr(self, param)):
+                setattr(self, param, val)
 
 class volume_weighted_avg_tracker:
     """
@@ -98,6 +159,11 @@ class volume_weighted_avg_tracker:
     
     def get(self):
         return self.nume / self.deno if self.deno != 0 else 0
+    
+    def set_parameters(self, **params):
+        for param, val in params.items():
+            if(hasattr(self, param)):
+                setattr(self, param, val)
 
 class weighted_moving_window_median_tracker:
     """
@@ -127,6 +193,14 @@ class weighted_moving_window_median_tracker:
     
     def get(self):
         total = self.treap.total_count()
+        if(total == 0):
+            return None
+        
         if(total % 2 == 0):
             return (self.treap.kth(total // 2) + self.treap.kth(total // 2 + 1)) / 2.0
         return self.treap.kth(total // 2 + 1)
+    
+    def set_parameters(self, **params):
+        for param, val in params.items():
+            if(hasattr(self, param)):
+                setattr(self, param, val)
