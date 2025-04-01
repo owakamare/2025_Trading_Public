@@ -30,7 +30,8 @@ class FairManager:
                     tracker_class = self._get_tracker_class(config[source][method]["tracker"])
                     tracker_params = config[source][method]["params"]
 
-                    self.trackers[source][symbol][method] = tracker_class(**tracker_params)
+                    if(callable(tracker_class)):
+                        self.trackers[source][symbol][method] = tracker_class(**tracker_params)
                     self.fairs[source][symbol][method] = []
     
     def _get_tracker_class(self, name: str):
@@ -39,6 +40,7 @@ class FairManager:
             "micro_price_tracker": micro_price_tracker,
             "volume_weighted_avg_tracker": volume_weighted_avg_tracker,
             "weighted_moving_window_median_tracker": weighted_moving_window_median_tracker,
+            "spread_tracker": None
         } [name]
     
     def update_from_book(self, symbol, best_bid_px, best_bid_vol, best_ask_px, best_ask_vol):
@@ -67,7 +69,7 @@ class FairManager:
     def update_from_trade(self, symbol: str, px: int, vol: int):
         cur_timestamp = time.time()
 
-        for method, tracker in self.trackers["TRADE"][symbol].item():
+        for method, tracker in self.trackers["TRADE"][symbol].items():
             kind = self.config["TRADE"][method]["kind"]
 
             if(kind in ["WEMA", "EMA"]):

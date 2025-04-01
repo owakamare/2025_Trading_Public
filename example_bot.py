@@ -94,7 +94,8 @@ class MyXchangeClient(xchange_client.XChangeClient):
 
         try:
             await self.connect()
-        except:
+        except Exception as e:
+            print(f"Error: {e}")
             print("Connection closed")
 
 async def main(user_interface: bool):
