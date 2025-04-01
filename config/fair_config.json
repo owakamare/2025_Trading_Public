@@ -36,6 +36,11 @@
             "kind": "SWM",
             "tracker": "weighted_moving_window_median_tracker",
             "params": {"constraint": "TIMESTAMP", "n": 2.5}
+        },
+        "SPREAD": {
+            "kind": "SPREAD",
+            "tracker": "spread_tracker",
+            "params": {}
         }
     }
 }
