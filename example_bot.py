@@ -6,16 +6,18 @@ from typing import Optional
 from utcxchangelib import xchange_client
 
 from fair_manager import FairManager
+from stream_fair_utils import _get_top_n_levels
 
 SYMBOLS = ['APT', 'DLR', 'MKJ', 'AKAV', 'AKIM']
 
 class MyXchangeClient(xchange_client.XChangeClient):
 
-    def __init__(self, host: str, username: str, password: str, fair_config: dict):
+    def __init__(self, host: str, username: str, password: str, fair_config: dict, tune_config = dict):
         super().__init__(host, username, password)
 
         self.fair_config = fair_config
-        self.fair_manager = FairManager(SYMBOLS, fair_config)
+        self.tune_config = tune_config
+        self.fair_manager = FairManager(SYMBOLS, fair_config, tune_config)
     
     async def bot_handle_trade_msg(self, symbol: str, price: int, qty: int):
         self.fair_manager.update_from_trade(symbol, price, qty)   
@@ -23,14 +25,8 @@ class MyXchangeClient(xchange_client.XChangeClient):
     async def bot_handle_book_update(self, symbol) -> None:
         bids_book = {k:v for k,v in self.order_books[symbol].bids.items() if v != 0}
         asks_book = {k:v for k,v in self.order_books[symbol].asks.items() if v != 0}
-
-        best_bid_px = max(bids_book) if len(bids_book) else None
-        best_bid_vol = bids_book[best_bid_px] if best_bid_px else None
-
-        best_ask_px = min(asks_book) if len(asks_book) else None
-        best_ask_vol = asks_book[best_ask_px] if best_ask_px else None
         
-        self.fair_manager.update_from_book(symbol, best_bid_px, best_bid_vol, best_ask_px, best_ask_vol)
+        self.fair_manager.update_from_book(symbol, bids_book, asks_book)
 
     async def bot_handle_cancel_response(self, order_id: str, success: bool, error: Optional[str]) -> None:
         order = self.open_orders[order_id]
@@ -81,10 +77,15 @@ class MyXchangeClient(xchange_client.XChangeClient):
                 print(f"Asks for {security}:\n{asks_str}")
             print()
 
+    async def dynamic_tune_fair_params(self):
+        while(True):
+            for symbol in SYMBOLS:
+                self.fair_manager.dynamic_tune(symbol)
+            await asyncio.sleep(1)
+
     async def start(self, user_interface):
-        # asyncio.create_task(self.trade())
-        # asyncio.create_task(self.view_books())
         asyncio.create_task(self.fair_manager.write_fairs())
+        asyncio.create_task(self.dynamic_tune_fair_params())
 
         # This is where Phoenixhood will be launched if desired. There is no need to change these
         # lines, you can either remove the if or delete the whole thing depending on your purposes.
@@ -108,10 +109,11 @@ async def main(user_interface: bool):
     TEAMNAME = credentials["TEAMNAME"]
     PASSWORD = credentials["PASSWORD"]
 
-    with open("config/fair_config.json", "r") as f:
-        fair_config = json.load(f)
+    with open("config/fair_config.json", "r") as f1, open("config/tune_config.json", "r") as f2:
+        fair_config = json.load(f1)
+        tune_config = json.load(f2)
 
-    my_client = MyXchangeClient(SERVER,TEAMNAME,PASSWORD, fair_config)
+    my_client = MyXchangeClient(SERVER,TEAMNAME,PASSWORD, fair_config, tune_config)
     await my_client.start(user_interface)
     return
 

@@ -1,46 +1,43 @@
 {
-    "TRADE": {
-        "EMA": {
-            "kind": "EMA",
-            "tracker": "ema_tracker",
-            "params": {"ema_alpha": 0.2, "weight_vol": false}
-        },
-        "WEMA": {
-            "kind": "EMA",
-            "tracker": "ema_tracker",
-            "params": {"ema_alpha": 0.15, "weight_vol": true}
-        },
-        "VWAP": {
-            "kind": "VWAP",
-            "tracker": "volume_weighted_avg_tracker",
-            "params": {"constraint": "TIMESTAMP", "n": 2.5}
-        },
-        "SWM": {
-            "kind": "SWM",
-            "tracker": "weighted_moving_window_median_tracker",
-            "params": {"constraint": "TIMESTAMP", "n": 2.5}
-        }
-    },
     "BOOK": {
         "EMA": {
             "kind": "EMA",
             "tracker": "ema_tracker",
-            "params": {"ema_alpha": 0.1, "weight_vol": false}
-        },
-        "MP": {
-            "kind": "MP",
-            "tracker": "micro_price_tracker",
-            "params": {}
+            "params": {
+                "ema_alpha": 0.1, 
+                "weight_vol": false
+            }
         },
         "SWM": {
             "kind": "SWM",
             "tracker": "weighted_moving_window_median_tracker",
-            "params": {"constraint": "TIMESTAMP", "n": 2.5}
+            "params": {
+                "constraint": "TIMESTAMP", 
+                "n": 2
+            }
         },
         "SPREAD": {
             "kind": "SPREAD",
             "tracker": "spread_tracker",
             "params": {}
+        },
+        "WEIGHTED_FAIR": {
+            "kind": "WEIGHTED_FAIR",
+            "tracker": "weighted_fair_tracker",
+            "params": {
+                "methods": ["EMA", "SWM"],
+                "sources": ["BOOK", "BOOK"],
+                "weights": [0.35, 0.65]
+            }
+        },
+        "VOLATILITY": {
+            "kind": "VOLATILITY",
+            "tracker": "volatility_tracker",
+            "params": {
+                "constraint": "TIMESTAMP",
+                "n": 3,
+                "book_depth": 50
+            }
         }
     }
 }

@@ -1,0 +1,32 @@
+{
+    "APT": {
+        "initial_ema_weight": 0.35,
+        "ema_weight": [0.3, 0.9],
+        "sigma_bounds": [0.25, 0.75],
+        "book_depth": 50
+    },
+    "DLR": {
+        "initial_ema_weight": 0.35,
+        "ema_weight": [0.3, 0.9],
+        "sigma_bounds": [0.25, 0.75],
+        "book_depth": 50
+    },
+    "MKJ": {
+        "initial_ema_weight": 0.35,
+        "ema_weight": [0.3, 0.9],
+        "sigma_bounds": [0.25, 0.75],
+        "book_depth": 50
+    },
+    "AKAV": {
+        "initial_ema_weight": 0.35,
+        "ema_weight": [0.3, 0.9],
+        "sigma_bounds": [0.25, 0.75],
+        "book_depth": 50
+    },
+    "AKIM": {
+        "initial_ema_weight": 0.35,
+        "ema_weight": [0.3, 0.9],
+        "sigma_bounds": [0.25, 0.75],
+        "book_depth": 50
+    }
+}
