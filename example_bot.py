@@ -6,6 +6,7 @@ from typing import Optional
 from utcxchangelib import xchange_client
 
 from fair_manager import FairManager
+from dlr_fair import SignatureGrowthModel
 
 SYMBOLS = ['APT', 'DLR', 'MKJ', 'AKAV', 'AKIM']
 
@@ -16,6 +17,7 @@ class MyXchangeClient(xchange_client.XChangeClient):
 
         self.fair_config = fair_config
         self.fair_manager = FairManager(SYMBOLS, fair_config)
+        self.model = SignatureGrowthModel()
     
     async def bot_handle_trade_msg(self, symbol: str, price: int, qty: int):
         self.fair_manager.update_from_trade(symbol, price, qty)   
@@ -60,6 +62,7 @@ class MyXchangeClient(xchange_client.XChangeClient):
             else:
                 new_signatures = news_data["new_signatures"]
                 cumulative = news_data["cumulative"]
+                self.model.update_model(new_signatures)
 
         else:
             #Unstructured news
