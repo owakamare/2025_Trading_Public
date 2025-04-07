@@ -1,0 +1,1155 @@
+AKIM:
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:+17.44% 3s:+30.81% 5s:+30.18% 7s:+30.83% 10s:+30.18% 20s:+17.19% 30s:+17.06% 60s:+28.86% 90s:+19.99%
+  "BREAKING: Analyst Predicts Market’s Futu...": 1s:+16.72% 3s:+19.92% 5s:+20.62% 7s:+19.64% 10s:+19.69% 20s:+27.95% 30s:+28.46% 60s:+20.08% 90s:+4.24%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:+19.66% 3s:+19.28% 5s:+19.38% 7s:+19.63% 10s:+19.77% 20s:+4.02% 30s:+3.63% 60s:-18.30% 90s:-16.16%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-14.41% 3s:-24.53% 5s:-24.56% 7s:-24.83% 10s:-25.17% 20s:-18.02% 30s:-18.21% 60s:-16.19% 90s:-26.28%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:-16.38% 3s:-23.99% 5s:-23.67% 7s:-24.42% 10s:-23.68% 20s:-26.33% 30s:-26.68% 60s:-27.44% 90s:+104.23%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:-26.98% 3s:-27.63% 5s:-27.56% 7s:-28.07% 10s:-27.95% 20s:-27.25% 30s:+38.38% 60s:+104.53% 90s:+122.94%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:+105.92% 3s:+107.31% 5s:+106.43% 7s:+107.06% 10s:+106.79% 20s:+122.89% 30s:+122.11% 60s:+125.24% 90s:+112.98%
+  "BREAKING: Local Man Claims to Have Found...": 1s:+132.09% 3s:+133.51% 5s:+134.69% 7s:+133.60% 10s:+133.54% 20s:+124.88% 30s:+125.52% 60s:+112.98% 90s:+123.99%
+  "BREAKING: Investors Bet Big on Cryptocur...": 1s:+120.05% 3s:+121.49% 5s:+121.33% 7s:+121.42% 10s:+121.06% 20s:+123.75% 30s:+123.33% 60s:+126.55% 90s:+123.16%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:+113.59% 3s:+102.86% 5s:+102.81% 7s:+102.32% 10s:+102.76% 20s:+126.33% 30s:+126.23% 60s:+122.30% 90s:+199.61%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:+155.99% 3s:+162.96% 5s:+163.24% 7s:+162.96% 10s:+163.63% 20s:+199.14% 30s:+199.33% 60s:+215.27% 90s:+210.89%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:+196.91% 3s:+194.42% 5s:+194.17% 7s:+194.14% 10s:+194.15% 20s:+215.41% 30s:+215.72% 60s:+210.80% 90s:+181.35%
+  "BREAKING: Investor Claims to Have Traded...": 1s:+209.06% 3s:+203.06% 5s:+203.32% 7s:+202.49% 10s:+202.13% 20s:+181.93% 30s:+181.51% 60s:+96.44% 90s:+91.66%
+  "BREAKING: Investors Turn to ‘GhostCurren...": 1s:+180.97% 3s:+93.22% 5s:+93.15% 7s:+92.72% 10s:+93.29% 20s:+97.05% 30s:+96.28% 60s:+91.76% 90s:+27.91%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:+91.85% 3s:+54.80% 5s:+54.84% 7s:+54.45% 10s:+55.44% 20s:+28.05% 30s:+27.88% 60s:-9.39% 90s:-4.35%
+  "BREAKING: Investors Betting on Moon Land...": 1s:+0.20% 3s:-4.52% 5s:-4.65% 7s:-4.55% 10s:-4.48% 20s:-8.98% 30s:-9.39% 60s:-4.24% 90s:+16.10%
+  "BREAKING: Pyramids Decoded—Cryptocurrenc...": 1s:-3.62% 3s:-4.21% 5s:-3.21% 7s:-3.72% 10s:-3.85% 20s:+16.93% 30s:+16.21% 60s:+7.79% 90s:-12.86%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:+8.27% 3s:+1.65% 5s:+0.82% 7s:+1.57% 10s:+0.69% 20s:+7.52% 30s:+7.57% 60s:-13.02% 90s:+37.39%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-2.93% 3s:+5.23% 5s:+5.23% 7s:+5.48% 10s:+5.12% 20s:+37.34% 30s:+37.56% 60s:+56.27% 90s:+52.20%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:+47.64% 3s:+55.02% 5s:+54.97% 7s:+55.34% 10s:+55.34% 20s:+56.45% 30s:+56.28% 60s:+52.20% 90s:+111.71%
+  "BREAKING: New MemeCoin Called ‘ToTheMoon...": 1s:+80.84% 3s:+98.95% 5s:+98.96% 7s:+98.72% 10s:+98.95% 20s:+111.62% 30s:+111.99% 60s:+108.50% 90s:+89.49%
+  "BREAKING: Expert Predicts Market Crash D...": 1s:+108.95% 3s:+107.00% 5s:+106.66% 7s:+106.50% 10s:+106.84% 20s:+108.18% 30s:+108.36% 60s:+89.85% 90s:+108.08%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:+112.19% 3s:+134.00% 5s:+134.40% 7s:+133.60% 10s:+134.56% 20s:+108.37% 30s:+108.37% 60s:+74.35% 90s:+84.72%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:+80.40% 3s:+51.59% 5s:+51.62% 7s:+51.47% 10s:+51.17% 20s:+74.34% 30s:+74.70% 60s:+84.92% 90s:+38.67%
+  "BREAKING: Secret Billionaire Society Con...": 1s:+104.04% 3s:+108.08% 5s:+108.17% 7s:+107.38% 10s:+108.31% 20s:+39.53% 30s:+38.58% 60s:+119.28% 90s:+104.39%
+  "BREAKING: Aliens Prefer Ethereum, Says ‘...": 1s:+28.49% 3s:+26.74% 5s:+27.34% 7s:+27.18% 10s:+27.66% 20s:+118.50% 30s:+119.15% 60s:+104.80% 90s:+101.65%
+  "BREAKING: The Yeti Is the New Hot Stock ...": 1s:+116.19% 3s:+118.58% 5s:+118.65% 7s:+117.70% 10s:+118.56% 20s:+101.75% 30s:+101.43% 60s:+102.60% 90s:+97.51%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:+95.20% 3s:+90.26% 5s:+90.49% 7s:+90.42% 10s:+90.41% 20s:+102.95% 30s:+102.57% 60s:+97.46% 90s:+58.08%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:+97.10% 3s:+79.32% 5s:+79.29% 7s:+78.55% 10s:+79.66% 20s:+58.65% 30s:+58.56% 60s:+52.68% 90s:+43.48%
+  "BREAKING: Financial Experts Say the Stoc...": 1s:+58.57% 3s:+49.84% 5s:+50.22% 7s:+48.80% 10s:+48.75% 20s:+52.55% 30s:+52.84% 60s:+43.51% 90s:+47.10%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:+44.42% 3s:+45.44% 5s:+45.47% 7s:+45.38% 10s:+44.88% 20s:+47.20% 30s:+47.19% 60s:+65.73% 90s:+48.21%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:+44.49% 3s:+41.64% 5s:+42.86% 7s:+42.29% 10s:+42.07% 20s:+66.00% 30s:+65.56% 60s:+47.58% 90s:+58.59%
+  "BREAKING: Investors Betting on Moon Land...": 1s:+64.17% 3s:+67.26% 5s:+67.57% 7s:+66.83% 10s:+66.84% 20s:+57.63% 30s:+58.30% 60s:+78.22% 90s:+72.25%
+  "BREAKING: Investor Makes First Million T...": 1s:+58.69% 3s:+79.69% 5s:+79.70% 7s:+80.34% 10s:+79.29% 20s:+77.72% 30s:+78.49% 60s:+72.24% 90s:+83.42%
+  "BREAKING: Pyramids Decoded—Cryptocurrenc...": 1s:+86.51% 3s:+96.11% 5s:+96.15% 7s:+95.99% 10s:+95.99% 20s:+83.25% 30s:+83.04% 60s:+121.68% 90s:+140.13%
+  "BREAKING: MemeCoin Based on Ancient Rune...": 1s:+103.30% 3s:+106.84% 5s:+107.19% 7s:+106.98% 10s:+107.29% 20s:+121.48% 30s:+121.55% 60s:+140.08% 90s:+168.05%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:+139.75% 3s:+142.40% 5s:+142.65% 7s:+143.07% 10s:+142.56% 20s:+167.92% 30s:+168.08% 60s:+214.26% 90s:+144.81%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:+186.51% 3s:+191.15% 5s:+191.15% 7s:+191.56% 10s:+190.64% 20s:+213.04% 30s:+214.22% 60s:+144.88% 90s:-16.04%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:+105.40% 3s:+64.63% 5s:+64.19% 7s:+64.68% 10s:+64.92% 20s:-16.36% 30s:-16.21% 60s:-43.12% 90s:-47.65%
+  "BREAKING: Hedge Fund Invests in ‘GhostCo...": 1s:-15.88% 3s:-14.57% 5s:-15.21% 7s:-14.95% 10s:-14.14% 20s:-43.06% 30s:-43.00% 60s:-47.78% 90s:-53.27%
+  "BREAKING: Time Traveler Advises Investor...": 1s:-47.58% 3s:-48.03% 5s:-47.75% 7s:-47.73% 10s:-47.96% 20s:-52.62% 30s:-53.15% 60s:-73.69% 90s:-72.56%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-62.09% 3s:-72.66% 5s:-71.83% 7s:-72.19% 10s:-72.05% 20s:-73.78% 30s:-73.78% 60s:-72.65% 90s:-80.05%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:-77.82% 3s:-78.42% 5s:-78.46% 7s:-78.19% 10s:-79.00% 20s:-79.85% 30s:-80.17% 60s:-80.53% 90s:-79.89%
+  "BREAKING: Twitter Predicts That Cryptocu...": 1s:-79.22% 3s:-80.18% 5s:-79.40% 7s:-80.13% 10s:-79.94% 20s:-80.33% 30s:-80.31% 60s:-79.63% 90s:-80.74%
+  "BREAKING: Twitter User Claims ‘SpaceTime...": 1s:-79.50% 3s:-81.22% 5s:-81.00% 7s:-81.35% 10s:-80.69% 20s:-80.90% 30s:-80.64% 60s:-81.39% 90s:+104.45%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:-81.71% 3s:-81.04% 5s:-81.71% 7s:-81.69% 10s:-81.86% 20s:-81.04% 30s:+11.52% 60s:+104.64% 90s:+113.07%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:+97.83% 3s:+92.75% 5s:+91.91% 7s:+92.27% 10s:+92.32% 20s:+112.93% 30s:+113.07% 60s:+147.42% 90s:+114.17%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:+131.38% 3s:+142.64% 5s:+143.63% 7s:+143.15% 10s:+142.84% 20s:+146.63% 30s:+147.14% 60s:+114.35% 90s:+109.14%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:+115.28% 3s:+120.01% 5s:+120.72% 7s:+120.97% 10s:+120.24% 20s:+108.78% 30s:+108.85% 60s:+147.75% 90s:+126.44%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:+102.71% 3s:+96.33% 5s:+95.79% 7s:+95.95% 10s:+95.74% 20s:+147.64% 30s:+147.78% 60s:+126.38% 90s:+85.80%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:+119.10% 3s:+113.69% 5s:+113.30% 7s:+113.75% 10s:+114.13% 20s:+87.56% 30s:+85.81% 60s:+91.43% 90s:+84.12%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:+86.91% 3s:+118.94% 5s:+119.76% 7s:+119.35% 10s:+119.31% 20s:+91.98% 30s:+91.98% 60s:+83.97% 90s:+105.95%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:+80.13% 3s:+75.82% 5s:+75.93% 7s:+76.06% 10s:+76.41% 20s:+106.07% 30s:+105.69% 60s:+104.80% 90s:+102.29%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:+105.70% 3s:+90.46% 5s:+90.36% 7s:+90.30% 10s:+90.41% 20s:+105.31% 30s:+105.41% 60s:+102.45% 90s:+45.22%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:+95.61% 3s:+67.64% 5s:+68.90% 7s:+68.42% 10s:+68.49% 20s:+45.83% 30s:+45.48% 60s:+32.85% 90s:+42.58%
+  "BREAKING: Martians Appear on Reddit, Say...": 1s:+45.36% 3s:+5.32% 5s:+5.54% 7s:+5.35% 10s:+5.53% 20s:+32.09% 30s:+32.88% 60s:+41.85% 90s:+57.51%
+  "BREAKING: Investors Betting on Moon Land...": 1s:+42.61% 3s:+46.69% 5s:+46.54% 7s:+46.56% 10s:+47.32% 20s:+57.64% 30s:+57.25% 60s:+68.46% 90s:+51.55%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:+64.00% 3s:+69.98% 5s:+70.22% 7s:+69.74% 10s:+69.45% 20s:+68.99% 30s:+69.00% 60s:+51.56% 90s:+94.40%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:+51.18% 3s:+64.63% 5s:+64.76% 7s:+64.49% 10s:+64.67% 20s:+93.61% 30s:+93.86% 60s:+85.99% 90s:+135.02%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:+93.92% 3s:+84.11% 5s:+84.32% 7s:+84.32% 10s:+84.82% 20s:+86.76% 30s:+85.99% 60s:+135.08% 90s:+86.47%
+  "BREAKING: Investors Betting on 'Mind-Con...": 1s:+107.57% 3s:+80.46% 5s:+80.17% 7s:+79.97% 10s:+80.13% 20s:+87.07% 30s:+86.38% 60s:+177.33% 90s:+201.85%
+  "BREAKING: Analysts Say Financial System ...": 1s:+110.82% 3s:+135.23% 5s:+134.50% 7s:+135.23% 10s:+135.61% 20s:+177.47% 30s:+177.37% 60s:+201.81% 90s:+247.70%
+  "BREAKING: Analysts Say Financial System ...": 1s:+244.08% 3s:+250.90% 5s:+251.06% 7s:+251.08% 10s:+250.64% 20s:+247.75% 30s:+247.35% 60s:+269.60% 90s:+276.06%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:+258.17% 3s:+269.44% 5s:+270.15% 7s:+269.96% 10s:+269.35% 20s:+270.03% 30s:+269.77% 60s:+275.97% 90s:+257.13%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:+272.69% 3s:+256.07% 5s:+256.72% 7s:+256.02% 10s:+256.62% 20s:+256.69% 30s:+256.82% 60s:+259.24% 90s:+104.13%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:+257.52% 3s:+258.88% 5s:+259.35% 7s:+258.81% 10s:+259.20% 20s:+258.89% 30s:+259.24% 60s:+104.04% 90s:+142.78%
+  "BREAKING: Investors Bet Big on Cryptocur...": 1s:+112.92% 3s:+114.01% 5s:+113.63% 7s:+114.07% 10s:+113.44% 20s:+142.80% 30s:+142.65% 60s:+155.44% 90s:+145.45%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:+143.63% 3s:+146.11% 5s:+146.31% 7s:+145.82% 10s:+146.97% 20s:+155.54% 30s:+155.38% 60s:+145.52% 90s:+173.14%
+  "BREAKING: Secret Crypto Trading Platform...": 1s:+164.06% 3s:+168.29% 5s:+168.26% 7s:+168.07% 10s:+168.04% 20s:+173.52% 30s:+173.29% 60s:+177.68% 90s:+137.34%
+  "BREAKING: Financial Guru Says ‘Bigfoot I...": 1s:+173.18% 3s:+173.34% 5s:+173.14% 7s:+172.83% 10s:+172.76% 20s:+177.18% 30s:+177.68% 60s:+137.34% 90s:+232.78%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:+173.84% 3s:+213.20% 5s:+213.90% 7s:+213.71% 10s:+213.37% 20s:+232.55% 30s:+232.87% 60s:+257.57% 90s:+276.52%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:+232.79% 3s:+223.40% 5s:+223.90% 7s:+223.90% 10s:+222.88% 20s:+257.76% 30s:+257.66% 60s:+276.45% 90s:+236.34%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:+276.28% 3s:+239.90% 5s:+239.81% 7s:+239.95% 10s:+240.04% 20s:+236.48% 30s:+236.18% 60s:+257.93% 90s:+349.15%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:+234.75% 3s:+232.76% 5s:+232.97% 7s:+231.92% 10s:+232.09% 20s:+257.92% 30s:+257.93% 60s:+348.99% 90s:+309.52%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:+342.53% 3s:+313.81% 5s:+313.82% 7s:+314.20% 10s:+313.39% 20s:+310.29% 30s:+309.42% 60s:+386.21% 90s:+380.90%
+  "﻿BREAKING: UFO Sighted Over Silicon Vall...": 1s:+338.12% 3s:+344.34% 5s:+343.92% 7s:+344.28% 10s:+343.95% 20s:+386.44% 30s:+386.37% 60s:+381.13% 90s:+206.58%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:+325.34% 3s:+267.03% 5s:+267.73% 7s:+267.31% 10s:+267.60% 20s:+206.28% 30s:+206.62% 60s:+190.27% 90s:+269.86%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:+247.73% 3s:+286.98% 5s:+287.42% 7s:+286.48% 10s:+287.11% 20s:+189.63% 30s:+190.32% 60s:+269.85% 90s:+244.59%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:+261.55% 3s:+248.79% 5s:+249.49% 7s:+249.29% 10s:+249.26% 20s:+245.16% 30s:+244.81% 60s:+268.62% 90s:+283.81%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:+244.69% 3s:+259.20% 5s:+258.66% 7s:+258.81% 10s:+258.97% 20s:+268.40% 30s:+268.49% 60s:+283.79% 90s:+252.55%
+  "BREAKING: Analyst Claims Time Travel Has...": 1s:+283.16% 3s:+236.21% 5s:+236.25% 7s:+235.99% 10s:+236.75% 20s:+252.76% 30s:+252.33% 60s:+286.64% 90s:+284.73%
+  "BREAKING: Investor Claims to Have Traded...": 1s:+269.92% 3s:+287.17% 5s:+286.13% 7s:+286.89% 10s:+286.89% 20s:+286.21% 30s:+286.80% 60s:+284.69% 90s:+303.38%
+  "BREAKING: Conspiracy Theory Says ‘Rich P...": 1s:+287.96% 3s:+302.13% 5s:+302.54% 7s:+302.01% 10s:+301.71% 20s:+302.83% 30s:+302.84% 60s:+359.39% 90s:+359.14%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:+330.53% 3s:+359.11% 5s:+359.11% 7s:+359.58% 10s:+359.70% 20s:+359.90% 30s:+359.49% 60s:+358.68% 90s:+185.86%
+  "BREAKING: Elon Tweets About New MemeCoin...": 1s:+291.44% 3s:+184.09% 5s:+184.69% 7s:+184.95% 10s:+185.05% 20s:+184.86% 30s:+185.55% 60s:+327.73% 90s:+104.40%
+  "BREAKING: Investor Claims to Have Traded...": 1s:+256.74% 3s:+327.12% 5s:+327.47% 7s:+327.17% 10s:+327.33% 20s:+327.44% 30s:+327.65% 60s:+104.32% 90s:+147.80%
+  "BREAKING: Investor Claims to Have Traded...": 1s:+120.55% 3s:+141.03% 5s:+141.35% 7s:+141.37% 10s:+141.09% 20s:+147.68% 30s:+147.27% 60s:+160.27% 90s:+158.08%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:+157.14% 3s:+158.79% 5s:+158.68% 7s:+158.28% 10s:+159.29% 20s:+161.01% 30s:+160.76% 60s:+158.37% 90s:+187.85%
+  "BREAKING: Alien-Inspired Blockchain Tech...": 1s:+174.50% 3s:+192.49% 5s:+192.77% 7s:+192.37% 10s:+192.90% 20s:+188.45% 30s:+187.88% 60s:+192.43% 90s:+144.90%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:+186.38% 3s:+184.75% 5s:+185.70% 7s:+184.85% 10s:+184.91% 20s:+192.42% 30s:+192.53% 60s:+144.85% 90s:+111.20%
+  "BREAKING: Analyst Claims Time Travel Has...": 1s:+138.66% 3s:+133.19% 5s:+132.75% 7s:+132.78% 10s:+133.97% 20s:+111.37% 30s:+111.29% 60s:-4.99% 90s:+10.31%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:+90.90% 3s:+24.42% 5s:+24.67% 7s:+24.21% 10s:+24.77% 20s:-4.68% 30s:-4.65% 60s:+10.57% 90s:+13.46%
+  "BREAKING: Alien Cryptocurrency Leaks on ...": 1s:+9.42% 3s:+4.65% 5s:+4.75% 7s:+4.53% 10s:+5.21% 20s:+14.23% 30s:+13.74% 60s:+26.54% 90s:+26.32%
+  "BREAKING: New MemeCoin Called ‘ToTheMoon...": 1s:+20.94% 3s:+28.94% 5s:+29.45% 7s:+29.66% 10s:+29.03% 20s:+26.82% 30s:+26.51% 60s:+26.51% 90s:+73.33%
+  "BREAKING: Time Traveler Advises Investor...": 1s:+41.35% 3s:+68.56% 5s:+68.88% 7s:+68.59% 10s:+68.87% 20s:+74.02% 30s:+73.55% 60s:+52.48% 90s:+78.87%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:+70.92% 3s:+67.19% 5s:+67.75% 7s:+67.34% 10s:+67.92% 20s:+52.51% 30s:+52.52% 60s:+78.83% 90s:+95.99%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:+74.60% 3s:+61.61% 5s:+61.33% 7s:+61.97% 10s:+61.65% 20s:+96.22% 30s:+95.96% 60s:+108.87% 90s:+128.38%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:+96.98% 3s:+95.57% 5s:+95.25% 7s:+95.10% 10s:+95.29% 20s:+109.83% 30s:+109.04% 60s:+128.38% 90s:+104.20%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:+121.71% 3s:+114.99% 5s:+115.44% 7s:+115.25% 10s:+114.76% 20s:+103.67% 30s:+103.91% 60s:+145.38% 90s:+156.59%
+  "BREAKING: Investors Use Quantum Computin...": 1s:+122.57% 3s:+142.13% 5s:+142.26% 7s:+142.13% 10s:+142.74% 20s:+145.49% 30s:+145.51% 60s:+156.55% 90s:+179.88%
+  "BREAKING: Investor Claims to Have Found ...": 1s:+168.94% 3s:+181.20% 5s:+181.29% 7s:+181.07% 10s:+181.36% 20s:+179.06% 30s:+180.02% 60s:+137.49% 90s:+136.44%
+  "BREAKING: Alien Investors Could Be Behin...": 1s:+175.04% 3s:+129.72% 5s:+130.43% 7s:+129.97% 10s:+130.58% 20s:+138.16% 30s:+137.74% 60s:+136.31% 90s:+161.14%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:+146.73% 3s:+156.11% 5s:+156.36% 7s:+155.73% 10s:+156.20% 20s:+160.80% 30s:+161.48% 60s:+152.06% 90s:+153.82%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:+161.23% 3s:+150.34% 5s:+150.42% 7s:+150.19% 10s:+151.18% 20s:+152.42% 30s:+152.03% 60s:+153.83% 90s:+126.70%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:+140.32% 3s:+126.10% 5s:+126.52% 7s:+126.60% 10s:+127.18% 20s:+126.67% 30s:+126.54% 60s:+157.06% 90s:+103.79%
+  "BREAKING: Stock Prices Expected to Rise ...": 1s:+126.98% 3s:+157.92% 5s:+157.25% 7s:+157.38% 10s:+157.06% 20s:+157.57% 30s:+157.00% 60s:+103.95% 90s:+99.15%
+  "BREAKING: Investor Claims UFO Technology...": 1s:+102.14% 3s:+95.39% 5s:+94.36% 7s:+95.63% 10s:+94.53% 20s:+98.76% 30s:+98.37% 60s:+72.66% 90s:+83.25%
+  "BREAKING: New Cryptocurrency Inspired by...": 1s:+98.25% 3s:+92.59% 5s:+92.32% 7s:+92.49% 10s:+92.11% 20s:+72.73% 30s:+72.66% 60s:+83.01% 90s:+95.92%
+  "BREAKING: Analyst Predicts Stock Market ...": 1s:+85.93% 3s:+89.09% 5s:+88.33% 7s:+89.01% 10s:+88.67% 20s:+96.21% 30s:+95.77% 60s:+87.85% 90s:+72.88%
+  "BREAKING: Investor Claims to Have Traded...": 1s:+100.57% 3s:+105.25% 5s:+105.69% 7s:+104.94% 10s:+105.42% 20s:+87.78% 30s:+87.94% 60s:+72.66% 90s:+52.73%
+  "BREAKING: Investors Buy Into ‘HologramCo...": 1s:+65.18% 3s:+57.16% 5s:+57.44% 7s:+57.07% 10s:+57.51% 20s:+52.62% 30s:+52.39% 60s:+76.13% 90s:+72.69%
+  "BREAKING: Expert Predicts Market Crash D...": 1s:+57.77% 3s:+64.54% 5s:+64.11% 7s:+63.91% 10s:+64.25% 20s:+75.81% 30s:+76.38% 60s:+72.70% 90s:+44.28%
+  "BREAKING: MemeCoin Based on Ancient Rune...": 1s:+62.79% 3s:+53.38% 5s:+53.60% 7s:+53.78% 10s:+54.05% 20s:+43.67% 30s:+44.07% 60s:+62.47% 90s:+76.96%
+  "BREAKING: Analysts Say Financial System ...": 1s:+43.79% 3s:+55.22% 5s:+54.64% 7s:+55.29% 10s:+55.58% 20s:+62.20% 30s:+62.06% 60s:+77.34% 90s:+87.72%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:+77.75% 3s:+77.46% 5s:+77.92% 7s:+77.57% 10s:+78.40% 20s:+87.53% 30s:+87.91% 60s:+85.10% 90s:+125.55%
+  "BREAKING: Analysts Say Financial System ...": 1s:+87.50% 3s:+85.83% 5s:+85.56% 7s:+86.13% 10s:+86.32% 20s:+84.86% 30s:+85.07% 60s:+125.46% 90s:+142.42%
+  "BREAKING: Analyst Claims That the Stock ...": 1s:+126.35% 3s:+146.38% 5s:+146.75% 7s:+146.19% 10s:+145.64% 20s:+142.56% 30s:+142.26% 60s:+150.82% 90s:+228.20%
+  "BREAKING: Local Investor Claims to Have ...": 1s:+142.07% 3s:+147.30% 5s:+147.00% 7s:+147.43% 10s:+146.84% 20s:+151.24% 30s:+150.86% 60s:+228.20% 90s:+163.27%
+  "BREAKING: MemeCoin Based on Famous Inter...": 1s:+215.51% 3s:+166.81% 5s:+166.36% 7s:+166.27% 10s:+166.11% 20s:+164.19% 30s:+163.66% 60s:+135.29% 90s:+177.53%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:+177.98% 3s:+192.94% 5s:+193.44% 7s:+192.74% 10s:+192.75% 20s:+135.19% 30s:+135.56% 60s:+177.49% 90s:+107.38%
+  "BREAKING: Time Traveler Advises Investor...": 1s:+176.93% 3s:+175.02% 5s:+175.62% 7s:+175.37% 10s:+175.52% 20s:+107.66% 30s:+108.09% 60s:+54.24% 90s:+58.66%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:+101.40% 3s:+94.09% 5s:+94.17% 7s:+94.94% 10s:+94.27% 20s:+54.26% 30s:+54.27% 60s:+58.53% 90s:+57.33%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:+59.61% 3s:+58.52% 5s:+58.75% 7s:+58.73% 10s:+58.09% 20s:+57.52% 30s:+57.86% 60s:+8.30% 90s:+18.45%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:+56.82% 3s:+55.48% 5s:+55.23% 7s:+55.31% 10s:+55.44% 20s:+8.09% 30s:+8.31% 60s:+18.46% 90s:-19.80%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:+18.58% 3s:-15.21% 5s:-15.21% 7s:-15.53% 10s:-14.61% 20s:-19.28% 30s:-19.00% 60s:-32.95% 90s:+104.24%
+  "BREAKING: Secret Billionaire Society Con...": 1s:+9.01% 3s:+36.63% 5s:+37.30% 7s:+37.26% 10s:+37.26% 20s:-32.43% 30s:-32.95% 60s:+104.51% 90s:+74.54%
+  "BREAKING: UFO-Influenced Coin Surges, Ex...": 1s:+84.05% 3s:+71.43% 5s:+70.84% 7s:+70.60% 10s:+71.61% 20s:+74.64% 30s:+74.99% 60s:+88.77% 90s:+84.76%
+  "BREAKING: Analyst Predicts Stock Price M...": 1s:+75.53% 3s:+78.83% 5s:+78.13% 7s:+78.67% 10s:+78.48% 20s:+89.09% 30s:+88.98% 60s:+84.84% 90s:+115.08%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:+100.76% 3s:+110.67% 5s:+110.50% 7s:+110.09% 10s:+110.21% 20s:+114.79% 30s:+115.12% 60s:+62.02% 90s:+57.23%
+  "BREAKING: Financial Experts Say the Stoc...": 1s:+106.94% 3s:+98.05% 5s:+97.80% 7s:+97.99% 10s:+98.32% 20s:+61.81% 30s:+62.04% 60s:+57.16% 90s:+43.06%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:+52.14% 3s:+48.73% 5s:+48.16% 7s:+48.56% 10s:+48.53% 20s:+43.23% 30s:+42.83% 60s:+38.66% 90s:+36.06%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:+38.55% 3s:+33.29% 5s:+33.30% 7s:+33.20% 10s:+33.16% 20s:+38.63% 30s:+38.47% 60s:+36.06% 90s:+37.66%
+  "BREAKING: Investors Turn to ‘GhostCurren...": 1s:+37.93% 3s:+38.47% 5s:+39.34% 7s:+38.23% 10s:+38.73% 20s:+38.07% 30s:+37.42% 60s:+35.27% 90s:+37.23%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:+37.53% 3s:+36.73% 5s:+37.04% 7s:+36.70% 10s:+36.79% 20s:+36.18% 30s:+35.58% 60s:+37.21% 90s:+45.57%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:+31.03% 3s:+30.68% 5s:+30.34% 7s:+30.36% 10s:+30.43% 20s:+45.06% 30s:+45.35% 60s:+39.43% 90s:+36.82%
+  "BREAKING: Man On Twitter Claims He Can P...": 1s:+46.69% 3s:+50.19% 5s:+50.52% 7s:+50.54% 10s:+50.80% 20s:+40.48% 30s:+39.68% 60s:+36.80% 90s:+42.45%
+  "BREAKING: Cryptocurrency Based on Time-T...": 1s:+40.62% 3s:+45.68% 5s:+45.73% 7s:+45.39% 10s:+46.06% 20s:+42.46% 30s:+42.99% 60s:+27.28% 90s:+17.21%
+  "BREAKING: Twitter User Claims ‘SpaceTime...": 1s:+37.12% 3s:+31.47% 5s:+31.66% 7s:+31.61% 10s:+32.11% 20s:+26.73% 30s:+26.92% 60s:+17.24% 90s:+19.55%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:+17.82% 3s:+20.79% 5s:+19.87% 7s:+20.18% 10s:+20.02% 20s:+19.28% 30s:+19.48% 60s:+26.19% 90s:+37.45%
+  "BREAKING: Analyst Predicts Stock Price M...": 1s:+19.54% 3s:+20.88% 5s:+20.52% 7s:+20.72% 10s:+20.84% 20s:+25.85% 30s:+26.12% 60s:+37.56% 90s:+67.79%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:+40.81% 3s:+47.14% 5s:+47.17% 7s:+46.56% 10s:+47.36% 20s:+67.22% 30s:+67.95% 60s:+79.41% 90s:+144.04%
+  "BREAKING: 10,000-Year-Old Artifact Found...": 1s:+71.97% 3s:+75.97% 5s:+76.79% 7s:+76.48% 10s:+76.48% 20s:+79.08% 30s:+79.41% 60s:+144.37% 90s:+21.01%
+  "BREAKING: Shark Tank Contestant Reveals ...": 1s:+104.96% 3s:+67.05% 5s:+66.00% 7s:+66.33% 10s:+66.74% 20s:+21.00% 30s:+21.35% 60s:+63.97% 90s:+25.58%
+  "BREAKING: UFO-Influenced Coin Surges, Ex...": 1s:+26.60% 3s:+32.08% 5s:+32.11% 7s:+32.14% 10s:+32.53% 20s:+64.65% 30s:+64.25% 60s:+25.52% 90s:+75.14%
+  "BREAKING: Investors Use Quantum Computin...": 1s:+23.20% 3s:+20.75% 5s:+20.92% 7s:+20.76% 10s:+20.62% 20s:+74.61% 30s:+75.55% 60s:-75.82% 90s:+103.79%
+  "BREAKING: Alien Stock Ticker Found in Ne...": 1s:+90.99% 3s:+107.03% 5s:+106.98% 7s:+106.68% 10s:+106.94% 20s:-75.98% 30s:-75.66% 60s:+103.78% 90s:+113.18%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:+97.83% 3s:+92.75% 5s:+91.91% 7s:+92.27% 10s:+92.32% 20s:+112.93% 30s:+113.07% 60s:+147.42% 90s:+114.30%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:+128.42% 3s:+143.04% 5s:+144.07% 7s:+143.31% 10s:+142.84% 20s:+146.63% 30s:+147.40% 60s:+114.35% 90s:+109.14%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:+115.28% 3s:+120.28% 5s:+120.47% 7s:+120.97% 10s:+120.24% 20s:+108.78% 30s:+108.82% 60s:+147.78% 90s:+126.44%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:+102.71% 3s:+96.33% 5s:+95.79% 7s:+95.95% 10s:+95.58% 20s:+147.68% 30s:+147.68% 60s:+126.44% 90s:+85.80%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:+119.10% 3s:+113.69% 5s:+113.30% 7s:+113.75% 10s:+114.13% 20s:+87.56% 30s:+85.65% 60s:+91.98% 90s:+84.12%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:+86.91% 3s:+118.94% 5s:+119.76% 7s:+119.35% 10s:+119.31% 20s:+91.98% 30s:+92.18% 60s:+83.97% 90s:+105.85%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:+80.11% 3s:+75.82% 5s:+75.93% 7s:+76.06% 10s:+76.41% 20s:+106.07% 30s:+105.89% 60s:+104.94% 90s:+102.44%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:+105.75% 3s:+90.46% 5s:+90.36% 7s:+90.30% 10s:+90.41% 20s:+105.31% 30s:+105.42% 60s:+102.45% 90s:+45.39%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:+95.61% 3s:+67.64% 5s:+68.90% 7s:+68.42% 10s:+68.49% 20s:+45.84% 30s:+45.36% 60s:+32.88% 90s:+42.04%
+  "BREAKING: Martians Appear on Reddit, Say...": 1s:+45.57% 3s:+5.32% 5s:+5.54% 7s:+5.35% 10s:+5.53% 20s:+32.09% 30s:+32.79% 60s:+42.04% 90s:+57.51%
+  "BREAKING: Investors Betting on Moon Land...": 1s:+42.55% 3s:+46.68% 5s:+46.54% 7s:+46.56% 10s:+46.78% 20s:+57.64% 30s:+57.36% 60s:+69.00% 90s:+51.55%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:+64.00% 3s:+69.98% 5s:+70.22% 7s:+69.74% 10s:+69.45% 20s:+68.99% 30s:+68.50% 60s:+51.60% 90s:+94.40%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:+51.39% 3s:+64.63% 5s:+64.76% 7s:+64.49% 10s:+64.67% 20s:+94.08% 30s:+93.89% 60s:+85.99% 90s:+135.02%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:+93.92% 3s:+84.11% 5s:+84.32% 7s:+84.32% 10s:+84.82% 20s:+86.50% 30s:+86.22% 60s:+135.08% 90s:+86.44%
+  "BREAKING: Investors Betting on 'Mind-Con...": 1s:+107.57% 3s:+80.48% 5s:+80.17% 7s:+79.97% 10s:+80.13% 20s:+87.07% 30s:+86.64% 60s:+177.37% 90s:+201.85%
+  "BREAKING: Analysts Say Financial System ...": 1s:+125.88% 3s:+135.21% 5s:+134.88% 7s:+135.05% 10s:+135.46% 20s:+177.47% 30s:+177.33% 60s:+201.81% 90s:+247.70%
+  "BREAKING: Analysts Say Financial System ...": 1s:+226.23% 3s:+251.04% 5s:+251.01% 7s:+251.09% 10s:+250.64% 20s:+247.75% 30s:+247.35% 60s:+269.77% 90s:+275.98%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:+257.33% 3s:+269.44% 5s:+270.15% 7s:+270.06% 10s:+269.35% 20s:+270.03% 30s:+269.86% 60s:+275.97% 90s:+257.19%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:+272.69% 3s:+256.07% 5s:+256.72% 7s:+256.02% 10s:+256.93% 20s:+256.69% 30s:+256.74% 60s:+259.24% 90s:+104.58%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:+257.52% 3s:+258.88% 5s:+259.35% 7s:+258.81% 10s:+259.20% 20s:+258.97% 30s:+259.11% 60s:+104.42% 90s:+112.04%
+  "BREAKING: Investors Invest in 'QuantumCo...": 1s:+99.18% 3s:+94.09% 5s:+93.50% 7s:+93.55% 10s:+93.37% 20s:+111.45% 30s:+111.01% 60s:+144.50% 90s:+150.42%
+  "BREAKING: New Cryptocurrency Launches Ba...": 1s:+119.06% 3s:+126.54% 5s:+126.29% 7s:+126.41% 10s:+126.36% 20s:+144.62% 30s:+144.24% 60s:+150.69% 90s:+124.41%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:+151.36% 3s:+144.77% 5s:+145.23% 7s:+145.07% 10s:+145.10% 20s:+124.39% 30s:+124.18% 60s:+134.88% 90s:+102.42%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:+124.37% 3s:+112.51% 5s:+112.38% 7s:+112.00% 10s:+112.66% 20s:+135.23% 30s:+134.67% 60s:+102.39% 90s:+122.54%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:+101.92% 3s:+99.99% 5s:+100.03% 7s:+99.74% 10s:+99.85% 20s:+123.10% 30s:+122.40% 60s:+134.44% 90s:+158.36%
+  "BREAKING: Cryptocurrency Based on Time-T...": 1s:+122.70% 3s:+119.32% 5s:+120.15% 7s:+120.21% 10s:+119.76% 20s:+134.02% 30s:+134.38% 60s:+158.30% 90s:+140.33%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:+154.07% 3s:+147.90% 5s:+148.34% 7s:+148.44% 10s:+149.05% 20s:+140.57% 30s:+140.07% 60s:+99.20% 90s:+105.58%
+  "BREAKING: Alien-Inspired Blockchain Tech...": 1s:+144.71% 3s:+149.42% 5s:+149.46% 7s:+148.91% 10s:+148.76% 20s:+99.80% 30s:+99.33% 60s:+105.58% 90s:+139.66%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:+102.39% 3s:+100.95% 5s:+101.46% 7s:+100.74% 10s:+101.22% 20s:+139.78% 30s:+140.33% 60s:+84.16% 90s:+82.21%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:+120.01% 3s:+117.15% 5s:+116.51% 7s:+116.49% 10s:+117.15% 20s:+84.51% 30s:+84.37% 60s:+82.11% 90s:+80.66%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:+82.01% 3s:+64.11% 5s:+63.60% 7s:+63.97% 10s:+63.52% 20s:+81.51% 30s:+81.03% 60s:+73.00% 90s:+52.84%
+  "BREAKING: Man On Twitter Claims He Can P...": 1s:+79.18% 3s:+75.84% 5s:+75.63% 7s:+75.84% 10s:+75.69% 20s:+72.89% 30s:+73.08% 60s:+53.06% 90s:+75.75%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:+53.65% 3s:+64.36% 5s:+65.02% 7s:+65.22% 10s:+64.73% 20s:+74.66% 30s:+75.47% 60s:+60.60% 90s:+53.85%
+  "BREAKING: Aliens Prefer Ethereum, Says ‘...": 1s:+55.99% 3s:+52.87% 5s:+52.01% 7s:+52.73% 10s:+52.64% 20s:+60.32% 30s:+60.41% 60s:+53.66% 90s:+60.79%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:+52.30% 3s:+50.04% 5s:+50.64% 7s:+50.44% 10s:+50.17% 20s:+61.37% 30s:+60.99% 60s:+52.09% 90s:+58.95%
+  "BREAKING: Alien Investors Could Be Behin...": 1s:+55.29% 3s:+52.03% 5s:+52.51% 7s:+51.94% 10s:+52.00% 20s:+52.01% 30s:+52.09% 60s:+59.04% 90s:+77.89%
+  "BREAKING: 10,000-Year-Old Artifact Found...": 1s:+60.21% 3s:+61.74% 5s:+61.65% 7s:+61.40% 10s:+62.35% 20s:+77.97% 30s:+77.92% 60s:+121.41% 90s:+209.68%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:+78.38% 3s:+77.28% 5s:+77.59% 7s:+77.78% 10s:+77.02% 20s:+121.25% 30s:+121.43% 60s:+209.22% 90s:+230.33%
+  "BREAKING: Secret Crypto Trading Platform...": 1s:+214.96% 3s:+219.64% 5s:+219.50% 7s:+219.63% 10s:+219.48% 20s:+231.54% 30s:+230.52% 60s:+235.83% 90s:+104.27%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:+230.74% 3s:+235.81% 5s:+236.42% 7s:+236.10% 10s:+235.84% 20s:+236.28% 30s:+235.94% 60s:+104.10% 90s:+155.32%
+  "BREAKING: Secret Society Behind Market M...": 1s:+122.00% 3s:+141.24% 5s:+140.68% 7s:+140.26% 10s:+140.42% 20s:+154.75% 30s:+155.16% 60s:+182.72% 90s:+192.56%
+  "BREAKING: Fortune Teller Claims to Have ...": 1s:+168.12% 3s:+181.77% 5s:+182.02% 7s:+182.33% 10s:+182.11% 20s:+183.25% 30s:+182.65% 60s:+192.48% 90s:+205.32%
+  "BREAKING: Investors Betting on Moon Land...": 1s:+192.27% 3s:+190.33% 5s:+190.01% 7s:+190.16% 10s:+190.41% 20s:+205.03% 30s:+205.57% 60s:+170.50% 90s:+179.35%
+  "BREAKING: Investor Claims to Have Found ...": 1s:+201.65% 3s:+196.46% 5s:+197.26% 7s:+197.35% 10s:+196.91% 20s:+170.38% 30s:+170.40% 60s:+179.02% 90s:+166.05%
+  "BREAKING: Conspiracy Theorists Predict G...": 1s:+186.85% 3s:+194.52% 5s:+194.90% 7s:+194.69% 10s:+194.44% 20s:+165.75% 30s:+165.60% 60s:+35.00% 90s:+56.56%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:+129.72% 3s:+91.02% 5s:+91.15% 7s:+91.38% 10s:+91.51% 20s:+35.17% 30s:+34.94% 60s:+57.19% 90s:+50.16%
+  "BREAKING: Secret Society Behind Market M...": 1s:+52.49% 3s:+47.07% 5s:+46.69% 7s:+46.78% 10s:+46.89% 20s:+50.69% 30s:+49.66% 60s:+24.00% 90s:+6.55%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:+49.69% 3s:+46.89% 5s:+47.83% 7s:+47.56% 10s:+47.56% 20s:+23.67% 30s:+24.02% 60s:+5.66% 90s:+10.60%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:+6.27% 3s:+17.56% 5s:+17.73% 7s:+17.69% 10s:+16.78% 20s:+10.45% 30s:+10.31% 60s:+4.71% 90s:+16.97%
+  "BREAKING: UFO Sighting Coin Inspired by ...": 1s:+10.24% 3s:+9.06% 5s:+9.13% 7s:+9.42% 10s:+9.00% 20s:+4.33% 30s:+4.99% 60s:+16.87% 90s:+26.70%
+  "BREAKING: Investors Buy Into ‘HologramCo...": 1s:+20.17% 3s:+24.72% 5s:+24.32% 7s:+23.90% 10s:+23.69% 20s:+26.54% 30s:+26.58% 60s:+43.03% 90s:+49.40%
+  "BREAKING: Conspiracy Theorist Claims to ...": 1s:+26.52% 3s:+26.22% 5s:+26.58% 7s:+25.93% 10s:+26.58% 20s:+42.68% 30s:+43.06% 60s:+49.50% 90s:+27.54%
+  "BREAKING: Investors Shift to LizardCoin ...": 1s:+50.12% 3s:+50.76% 5s:+50.76% 7s:+50.73% 10s:+51.36% 20s:+26.96% 30s:+28.07% 60s:+80.08% 90s:+65.15%
+  "BREAKING: Alien Cryptocurrency Leaks on ...": 1s:+27.24% 3s:+44.68% 5s:+45.03% 7s:+44.37% 10s:+44.55% 20s:+80.07% 30s:+80.48% 60s:+65.11% 90s:+86.76%
+  "BREAKING: New Cryptocurrency Inspired by...": 1s:+72.47% 3s:+78.70% 5s:+79.57% 7s:+79.12% 10s:+78.68% 20s:+87.02% 30s:+86.29% 60s:+124.29% 90s:+79.16%
+  "BREAKING: Alien Stock Ticker Found in Ne...": 1s:+92.20% 3s:+96.38% 5s:+96.44% 7s:+96.73% 10s:+96.63% 20s:+123.94% 30s:+124.06% 60s:+79.02% 90s:+124.09%
+  "BREAKING: Local Psychic Predicts Global ...": 1s:+110.29% 3s:+116.21% 5s:+116.00% 7s:+115.46% 10s:+116.30% 20s:+124.38% 30s:+124.21% 60s:+32.58% 90s:+75.66%
+  "BREAKING: Redditors Claim Secret Code Hi...": 1s:+94.90% 3s:+63.88% 5s:+64.00% 7s:+64.30% 10s:+63.52% 20s:+32.79% 30s:+32.60% 60s:+75.81% 90s:+103.69%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:+76.07% 3s:+102.13% 5s:+102.20% 7s:+102.20% 10s:+102.41% 20s:+104.08% 30s:+103.81%
+  "BREAKING: New Cryptocurrency Inspired by...":
+
+  --- Summary ---
+  Volatility (std dev % change):
+    1s: 82.72%
+    3s: 83.35%
+    5s: 83.40%
+    7s: 83.38%
+    10s: 83.35%
+    20s: 85.84%
+    30s: 84.72%
+    60s: 89.26%
+    90s: 81.91%
+  Directional Consistency (%% positive):
+    1s: 94.1%
+    3s: 93.7%
+    5s: 93.7%
+    7s: 93.7%
+    10s: 93.7%
+    20s: 92.2%
+    30s: 93.2%
+    60s: 92.2%
+    90s: 94.1%
+  Avg Max Impact Interval: 47.32s
+
+DLR:
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-24.73% 3s:-28.47% 5s:-28.41% 7s:-28.42% 10s:-28.24% 20s:-13.35% 30s:-13.40% 60s:-25.02% 90s:-18.84%
+  "BREAKING: Analyst Predicts Market’s Futu...": 1s:-14.67% 3s:-15.97% 5s:-15.84% 7s:-15.84% 10s:-15.69% 20s:-24.99% 30s:-24.99% 60s:-18.78% 90s:-11.40%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:-22.71% 3s:-23.32% 5s:-23.53% 7s:-23.46% 10s:-23.29% 20s:-11.30% 30s:-11.37% 60s:+2.39% 90s:-1.00%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-0.63% 3s:+7.95% 5s:+7.71% 7s:+7.83% 10s:+7.75% 20s:+2.58% 30s:+2.41% 60s:-1.00% 90s:+16.68%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:+7.16% 3s:+12.35% 5s:+12.60% 7s:+12.59% 10s:+12.41% 20s:+16.58% 30s:+16.70% 60s:+16.64% 90s:-41.44%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:+16.73% 3s:+16.71% 5s:+16.74% 7s:+16.88% 10s:+16.91% 20s:+16.74% 30s:+16.60% 60s:-41.65% 90s:-51.38%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:-43.44% 3s:-45.22% 5s:-45.09% 7s:-45.33% 10s:-45.27% 20s:-51.53% 30s:-51.53% 60s:-49.89% 90s:-46.05%
+  "BREAKING: Local Man Claims to Have Found...": 1s:-52.48% 3s:-53.33% 5s:-53.15% 7s:-53.34% 10s:-53.12% 20s:-49.84% 30s:-49.87% 60s:-46.04% 90s:-50.32%
+  "BREAKING: Investors Bet Big on Cryptocur...": 1s:-45.94% 3s:-49.47% 5s:-49.62% 7s:-49.83% 10s:-49.41% 20s:-50.22% 30s:-50.32% 60s:-49.51% 90s:-48.42%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:-45.94% 3s:-41.78% 5s:-41.65% 7s:-41.66% 10s:-41.79% 20s:-49.36% 30s:-49.56% 60s:-48.39% 90s:-71.59%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:-54.22% 3s:-59.99% 5s:-60.25% 7s:-60.01% 10s:-60.04% 20s:-71.71% 30s:-71.63% 60s:-79.21% 90s:-78.55%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-71.92% 3s:-72.34% 5s:-72.32% 7s:-72.46% 10s:-72.32% 20s:-79.13% 30s:-79.24% 60s:-78.48% 90s:-71.86%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-76.71% 3s:-75.01% 5s:-75.03% 7s:-74.91% 10s:-75.08% 20s:-71.86% 30s:-71.99% 60s:-59.32% 90s:-57.73%
+  "BREAKING: Investors Turn to ‘GhostCurren...": 1s:-71.85% 3s:-58.90% 5s:-58.77% 7s:-58.76% 10s:-58.99% 20s:-59.50% 30s:-59.32% 60s:-57.75% 90s:-39.98%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-51.98% 3s:-48.17% 5s:-48.44% 7s:-48.41% 10s:-48.25% 20s:-40.06% 30s:-39.99% 60s:-29.34% 90s:-34.94%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-34.34% 3s:-30.79% 5s:-30.75% 7s:-30.78% 10s:-30.85% 20s:-29.50% 30s:-29.34% 60s:-34.92% 90s:-55.53%
+  "BREAKING: Pyramids Decoded—Cryptocurrenc...": 1s:-34.93% 3s:-34.92% 5s:-34.78% 7s:-34.85% 10s:-34.91% 20s:-55.70% 30s:-55.58% 60s:-44.87% 90s:-30.29%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-55.45% 3s:-37.98% 5s:-38.14% 7s:-38.09% 10s:-38.00% 20s:-44.52% 30s:-44.87% 60s:-30.23% 90s:-68.00%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-37.61% 3s:-44.96% 5s:-44.94% 7s:-44.98% 10s:-45.03% 20s:-68.08% 30s:-68.06% 60s:-82.18% 90s:-81.19%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:-74.87% 3s:-81.45% 5s:-81.45% 7s:-81.49% 10s:-81.59% 20s:-82.42% 30s:-82.21% 60s:-81.25% 90s:-96.79%
+  "BREAKING: New MemeCoin Called ‘ToTheMoon...": 1s:-81.20% 3s:-93.36% 5s:-93.51% 7s:-93.46% 10s:-93.51% 20s:-96.73% 30s:-96.77% 60s:-95.10% 90s:-92.68%
+  "BREAKING: Expert Predicts Market Crash D...": 1s:-95.48% 3s:-94.61% 5s:-94.72% 7s:-94.45% 10s:-94.62% 20s:-94.89% 30s:-95.04% 60s:-92.63% 90s:-93.56%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:-94.62% 3s:-96.86% 5s:-96.94% 7s:-96.98% 10s:-96.94% 20s:-93.43% 30s:-93.51% 60s:-92.24% 90s:-94.30%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:-93.52% 3s:-89.27% 5s:-89.14% 7s:-89.25% 10s:-89.42% 20s:-92.40% 30s:-92.22% 60s:-94.31% 90s:-84.10%
+  "BREAKING: Secret Billionaire Society Con...": 1s:-95.74% 3s:-96.89% 5s:-96.78% 7s:-96.92% 10s:-96.71% 20s:-84.03% 30s:-84.05% 60s:-99.98% 90s:-41.68%
+  "BREAKING: Aliens Prefer Ethereum, Says ‘...": 1s:-83.49% 3s:-82.98% 5s:-82.91% 7s:-82.90% 10s:-82.87% 20s:-99.94% 30s:-70.81% 60s:-41.70% 90s:-38.62%
+  "BREAKING: The Yeti Is the New Hot Stock ...": 1s:-43.69% 3s:-45.41% 5s:-45.19% 7s:-45.07% 10s:-45.38% 20s:-38.72% 30s:-38.51% 60s:-40.76% 90s:-38.84%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:-36.33% 3s:-36.09% 5s:-35.92% 7s:-35.94% 10s:-35.99% 20s:-40.75% 30s:-40.74% 60s:-38.86% 90s:-25.17%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-37.05% 3s:-33.74% 5s:-33.77% 7s:-33.74% 10s:-33.71% 20s:-25.24% 30s:-25.13% 60s:-23.77% 90s:-17.64%
+  "BREAKING: Financial Experts Say the Stoc...": 1s:-25.13% 3s:-22.48% 5s:-22.66% 7s:-22.39% 10s:-22.45% 20s:-24.02% 30s:-23.76% 60s:-17.62% 90s:-15.84%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-16.01% 3s:-14.55% 5s:-14.60% 7s:-14.64% 10s:-14.71% 20s:-15.83% 30s:-15.74% 60s:-29.60% 90s:-19.65%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:-15.77% 3s:-13.86% 5s:-13.94% 7s:-13.82% 10s:-13.98% 20s:-29.60% 30s:-29.62% 60s:-19.65% 90s:-26.26%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-19.67% 3s:-31.24% 5s:-31.31% 7s:-31.15% 10s:-31.34% 20s:-26.27% 30s:-26.17% 60s:-39.42% 90s:-36.79%
+  "BREAKING: Investor Makes First Million T...": 1s:-34.13% 3s:-40.50% 5s:-40.59% 7s:-40.55% 10s:-40.50% 20s:-39.49% 30s:-39.40% 60s:-36.79% 90s:-37.10%
+  "BREAKING: Pyramids Decoded—Cryptocurrenc...": 1s:-40.16% 3s:-43.42% 5s:-43.62% 7s:-43.60% 10s:-43.71% 20s:-37.23% 30s:-37.16% 60s:-60.84% 90s:-66.29%
+  "BREAKING: MemeCoin Based on Ancient Rune...": 1s:-45.30% 3s:-53.82% 5s:-53.96% 7s:-53.66% 10s:-53.64% 20s:-60.86% 30s:-60.90% 60s:-66.28% 90s:-69.47%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:-66.22% 3s:-61.97% 5s:-62.14% 7s:-62.17% 10s:-61.98% 20s:-69.60% 30s:-69.40% 60s:-84.34% 90s:-75.91%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-76.50% 3s:-77.87% 5s:-77.79% 7s:-77.76% 10s:-77.72% 20s:-84.31% 30s:-84.32% 60s:-75.96% 90s:-57.96%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-71.82% 3s:-67.73% 5s:-67.78% 7s:-67.81% 10s:-67.72% 20s:-57.84% 30s:-57.96% 60s:-54.75% 90s:-48.67%
+  "BREAKING: Hedge Fund Invests in ‘GhostCo...": 1s:-58.10% 3s:-58.24% 5s:-58.00% 7s:-57.99% 10s:-58.10% 20s:-54.64% 30s:-54.67% 60s:-48.64% 90s:-42.57%
+  "BREAKING: Time Traveler Advises Investor...": 1s:-48.59% 3s:-48.41% 5s:-48.53% 7s:-48.41% 10s:-48.44% 20s:-42.45% 30s:-42.60% 60s:-15.75% 90s:-18.50%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-20.68% 3s:-17.19% 5s:-17.10% 7s:-17.08% 10s:-16.98% 20s:-15.61% 30s:-15.75% 60s:-18.52% 90s:+10.07%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:-8.53% 3s:+2.36% 5s:+2.23% 7s:+2.00% 10s:+2.15% 20s:+10.05% 30s:+10.09% 60s:+13.22% 90s:+10.37%
+  "BREAKING: Twitter Predicts That Cryptocu...": 1s:+10.01% 3s:+12.25% 5s:+12.24% 7s:+12.42% 10s:+12.22% 20s:+13.22% 30s:+13.22% 60s:+10.38% 90s:+16.73%
+  "BREAKING: Twitter User Claims ‘SpaceTime...": 1s:+15.70% 3s:+16.53% 5s:+16.60% 7s:+16.43% 10s:+16.62% 20s:+16.78% 30s:+16.58% 60s:+16.83% 90s:-41.66%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:+16.71% 3s:+16.74% 5s:+16.96% 7s:+16.62% 10s:+16.70% 20s:+16.70% 30s:+16.86% 60s:-41.66% 90s:-46.50%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:-41.55% 3s:-38.05% 5s:-37.91% 7s:-38.03% 10s:-38.20% 20s:-46.50% 30s:-46.68% 60s:-62.42% 90s:-53.84%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-53.49% 3s:-60.96% 5s:-61.06% 7s:-61.09% 10s:-61.08% 20s:-62.52% 30s:-62.48% 60s:-53.91% 90s:-47.20%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-53.87% 3s:-50.30% 5s:-50.23% 7s:-50.18% 10s:-50.39% 20s:-47.18% 30s:-47.20% 60s:-59.43% 90s:-54.10%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:-47.23% 3s:-46.33% 5s:-46.14% 7s:-46.14% 10s:-46.12% 20s:-59.50% 30s:-59.46% 60s:-54.15% 90s:-43.92%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-52.71% 3s:-51.19% 5s:-51.04% 7s:-50.93% 10s:-50.98% 20s:-43.91% 30s:-43.97% 60s:-46.11% 90s:-42.76%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-48.59% 3s:-53.06% 5s:-53.15% 7s:-53.09% 10s:-53.06% 20s:-46.00% 30s:-46.07% 60s:-42.76% 90s:-49.85%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:-38.51% 3s:-37.40% 5s:-37.52% 7s:-37.72% 10s:-37.54% 20s:-49.80% 30s:-49.83% 60s:-50.50% 90s:-49.66%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-45.47% 3s:-44.50% 5s:-44.62% 7s:-44.59% 10s:-44.59% 20s:-50.67% 30s:-50.46% 60s:-49.67% 90s:-25.41%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-41.70% 3s:-33.70% 5s:-33.66% 7s:-33.66% 10s:-33.57% 20s:-25.50% 30s:-25.35% 60s:-25.29% 90s:-32.56%
+  "BREAKING: Martians Appear on Reddit, Say...": 1s:-19.45% 3s:-15.37% 5s:-15.42% 7s:-15.58% 10s:-15.49% 20s:-25.26% 30s:-25.29% 60s:-32.62% 90s:-44.90%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-34.69% 3s:-36.78% 5s:-36.81% 7s:-36.80% 10s:-36.71% 20s:-44.93% 30s:-44.92% 60s:-51.90% 90s:-44.30%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-49.20% 3s:-52.66% 5s:-52.71% 7s:-52.59% 10s:-52.58% 20s:-51.83% 30s:-51.86% 60s:-44.35% 90s:-61.70%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-48.69% 3s:-49.46% 5s:-49.63% 7s:-49.56% 10s:-49.47% 20s:-61.79% 30s:-61.63% 60s:-56.94% 90s:-73.88%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:-56.77% 3s:-56.00% 5s:-56.09% 7s:-56.21% 10s:-56.03% 20s:-56.78% 30s:-56.98% 60s:-73.89% 90s:-62.83%
+  "BREAKING: Investors Betting on 'Mind-Con...": 1s:-73.71% 3s:-60.43% 5s:-60.51% 7s:-60.46% 10s:-60.53% 20s:-62.91% 30s:-62.81% 60s:-90.71% 90s:-93.60%
+  "BREAKING: Analysts Say Financial System ...": 1s:-62.83% 3s:-75.96% 5s:-75.91% 7s:-76.03% 10s:-75.83% 20s:-90.72% 30s:-90.69% 60s:-93.58% 90s:-98.05%
+  "BREAKING: Analysts Say Financial System ...": 1s:-96.01% 3s:-98.63% 5s:-98.74% 7s:-98.58% 10s:-98.69% 20s:-98.25% 30s:-98.14% 60s:-99.59% 90s:-99.92%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:-99.30% 3s:-99.52% 5s:-99.57% 7s:-99.74% 10s:-99.62% 20s:-99.56% 30s:-99.50% 60s:-99.98% 90s:-99.97%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-99.83% 3s:-99.98% 5s:-99.93% 7s:-99.97% 10s:-99.95% 20s:-99.96% 30s:-99.97% 60s:-99.92% 90s:-41.66%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-99.97% 3s:-99.97% 5s:-99.98% 7s:-99.92% 10s:-99.96% 20s:-99.96% 30s:-70.82% 60s:-41.65% 90s:-55.73%
+  "BREAKING: Investors Bet Big on Cryptocur...": 1s:-41.74% 3s:-44.44% 5s:-44.47% 7s:-44.21% 10s:-44.40% 20s:-55.83% 30s:-55.80% 60s:-64.64% 90s:-62.17%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:-57.99% 3s:-60.78% 5s:-60.81% 7s:-60.65% 10s:-60.75% 20s:-64.58% 30s:-64.61% 60s:-62.21% 90s:-66.23%
+  "BREAKING: Secret Crypto Trading Platform...": 1s:-62.65% 3s:-65.08% 5s:-65.00% 7s:-65.17% 10s:-64.96% 20s:-66.38% 30s:-66.28% 60s:-67.67% 90s:-59.50%
+  "BREAKING: Financial Guru Says ‘Bigfoot I...": 1s:-66.43% 3s:-66.42% 5s:-66.41% 7s:-66.50% 10s:-66.39% 20s:-67.50% 30s:-67.65% 60s:-59.44% 90s:-78.97%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:-66.54% 3s:-75.08% 5s:-75.20% 7s:-75.14% 10s:-75.08% 20s:-79.03% 30s:-78.95% 60s:-84.03% 90s:-86.09%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-79.03% 3s:-77.22% 5s:-77.25% 7s:-77.28% 10s:-77.24% 20s:-84.01% 30s:-83.99% 60s:-86.12% 90s:-81.34%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:-85.99% 3s:-81.95% 5s:-82.11% 7s:-82.05% 10s:-82.07% 20s:-81.59% 30s:-81.43% 60s:-81.55% 90s:-91.75%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-80.25% 3s:-78.84% 5s:-78.82% 7s:-78.86% 10s:-78.76% 20s:-81.80% 30s:-81.55% 60s:-91.73% 90s:-90.99%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:-91.58% 3s:-91.20% 5s:-91.08% 7s:-91.27% 10s:-91.09% 20s:-90.78% 30s:-90.99% 60s:-93.29% 90s:-92.93%
+  "﻿BREAKING: UFO Sighted Over Silicon Vall...": 1s:-89.56% 3s:-88.53% 5s:-88.49% 7s:-88.35% 10s:-88.62% 20s:-93.32% 30s:-93.29% 60s:-92.99% 90s:-91.50%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:-92.91% 3s:-94.73% 5s:-94.63% 7s:-94.74% 10s:-94.84% 20s:-91.47% 30s:-91.44% 60s:-87.38% 90s:-97.26%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-91.58% 3s:-92.25% 5s:-92.33% 7s:-92.14% 10s:-92.29% 20s:-87.13% 30s:-87.28% 60s:-97.24% 90s:-95.34%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:-97.31% 3s:-96.05% 5s:-96.04% 7s:-95.91% 10s:-95.89% 20s:-95.27% 30s:-95.31% 60s:-97.68% 90s:-98.86%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-95.84% 3s:-96.52% 5s:-96.40% 7s:-96.50% 10s:-96.45% 20s:-97.71% 30s:-97.65% 60s:-98.80% 90s:-99.36%
+  "BREAKING: Analyst Claims Time Travel Has...": 1s:-98.69% 3s:-98.30% 5s:-98.21% 7s:-98.23% 10s:-98.14% 20s:-99.44% 30s:-99.46% 60s:-99.90% 90s:-99.54%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-99.59% 3s:-99.84% 5s:-99.94% 7s:-99.74% 10s:-99.97% 20s:-99.81% 30s:-99.86% 60s:-99.56% 90s:-99.81%
+  "BREAKING: Conspiracy Theory Says ‘Rich P...": 1s:-99.71% 3s:-99.71% 5s:-99.68% 7s:-99.60% 10s:-99.64% 20s:-99.64% 30s:-99.85% 60s:-99.97% 90s:-99.98%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-99.77% 3s:-99.98% 5s:-99.98% 7s:-99.98% 10s:-99.98% 20s:-99.94% 30s:-99.97% 60s:-99.96% 90s:-99.95%
+  "BREAKING: Elon Tweets About New MemeCoin...": 1s:-99.95% 3s:-99.98% 5s:-99.96% 7s:-99.97% 10s:-99.95% 20s:-99.92% 30s:-99.95% 60s:-70.84% 90s:-41.77%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-99.89% 3s:-99.95% 5s:-99.97% 7s:-99.98% 10s:-99.98% 20s:-99.97% 30s:-70.84% 60s:-41.77% 90s:-59.04%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-41.54% 3s:-56.32% 5s:-56.45% 7s:-56.51% 10s:-56.49% 20s:-59.00% 30s:-58.96% 60s:-65.25% 90s:-64.67%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:-61.84% 3s:-64.55% 5s:-64.55% 7s:-64.61% 10s:-64.54% 20s:-65.21% 30s:-65.22% 60s:-64.68% 90s:-69.43%
+  "BREAKING: Alien-Inspired Blockchain Tech...": 1s:-67.32% 3s:-70.48% 5s:-70.42% 7s:-70.39% 10s:-70.23% 20s:-69.51% 30s:-69.36% 60s:-71.38% 90s:-62.75%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-69.38% 3s:-69.58% 5s:-69.63% 7s:-69.64% 10s:-69.65% 20s:-71.25% 30s:-71.41% 60s:-62.73% 90s:-55.52%
+  "BREAKING: Analyst Claims Time Travel Has...": 1s:-61.13% 3s:-59.32% 5s:-59.22% 7s:-59.29% 10s:-59.29% 20s:-55.54% 30s:-55.49% 60s:-35.94% 90s:-49.55%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:-48.35% 3s:-41.04% 5s:-41.09% 7s:-41.24% 10s:-40.96% 20s:-35.92% 30s:-36.00% 60s:-49.59% 90s:-52.18%
+  "BREAKING: Alien Cryptocurrency Leaks on ...": 1s:-48.59% 3s:-44.42% 5s:-44.26% 7s:-44.07% 10s:-44.33% 20s:-52.13% 30s:-52.19% 60s:-67.91% 90s:-67.65%
+  "BREAKING: New MemeCoin Called ‘ToTheMoon...": 1s:-61.13% 3s:-70.28% 5s:-70.23% 7s:-70.33% 10s:-70.44% 20s:-67.97% 30s:-67.91% 60s:-67.62% 90s:-87.03%
+  "BREAKING: Time Traveler Advises Investor...": 1s:-76.04% 3s:-84.72% 5s:-84.57% 7s:-84.42% 10s:-84.64% 20s:-86.98% 30s:-87.03% 60s:-73.03% 90s:-80.73%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:-81.10% 3s:-79.99% 5s:-80.04% 7s:-79.98% 10s:-80.10% 20s:-73.01% 30s:-73.07% 60s:-80.77% 90s:-90.36%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:-80.96% 3s:-79.65% 5s:-79.84% 7s:-79.80% 10s:-79.78% 20s:-90.18% 30s:-90.43% 60s:-92.49% 90s:-95.29%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:-89.69% 3s:-88.42% 5s:-88.23% 7s:-88.36% 10s:-88.30% 20s:-92.69% 30s:-92.49% 60s:-95.29% 90s:-96.30%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-95.22% 3s:-98.17% 5s:-98.09% 7s:-98.09% 10s:-97.99% 20s:-96.46% 30s:-96.33% 60s:-97.62% 90s:-98.60%
+  "BREAKING: Investors Use Quantum Computin...": 1s:-96.42% 3s:-96.99% 5s:-97.27% 7s:-97.17% 10s:-97.11% 20s:-97.72% 30s:-97.62% 60s:-98.60% 90s:-99.27%
+  "BREAKING: Investor Claims to Have Found ...": 1s:-98.64% 3s:-99.50% 5s:-99.39% 7s:-99.54% 10s:-99.41% 20s:-99.14% 30s:-99.26% 60s:-99.61% 90s:-99.60%
+  "BREAKING: Alien Investors Could Be Behin...": 1s:-98.84% 3s:-98.84% 5s:-98.84% 7s:-98.86% 10s:-99.12% 20s:-99.58% 30s:-99.71% 60s:-99.63% 90s:-99.64%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-99.37% 3s:-99.05% 5s:-98.98% 7s:-98.87% 10s:-99.11% 20s:-99.57% 30s:-99.64% 60s:-99.89% 90s:-99.98%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-99.71% 3s:-99.84% 5s:-99.66% 7s:-99.82% 10s:-99.70% 20s:-99.85% 30s:-99.86% 60s:-99.98% 90s:-99.89%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:-99.98% 3s:-99.98% 5s:-99.98% 7s:-99.96% 10s:-99.96% 20s:-99.94% 30s:-99.90% 60s:-70.81% 90s:-41.79%
+  "BREAKING: Stock Prices Expected to Rise ...": 1s:-99.98% 3s:-99.98% 5s:-99.96% 7s:-99.96% 10s:-99.95% 20s:-99.91% 30s:-70.81% 60s:-41.70% 90s:-37.67%
+  "BREAKING: Investor Claims UFO Technology...": 1s:-38.86% 3s:-35.87% 5s:-35.83% 7s:-35.96% 10s:-35.95% 20s:-37.67% 30s:-37.55% 60s:-28.83% 90s:-34.44%
+  "BREAKING: New Cryptocurrency Inspired by...": 1s:-37.18% 3s:-36.61% 5s:-36.33% 7s:-36.59% 10s:-36.57% 20s:-28.98% 30s:-28.88% 60s:-34.50% 90s:-42.59%
+  "BREAKING: Analyst Predicts Stock Market ...": 1s:-36.75% 3s:-38.70% 5s:-38.67% 7s:-38.67% 10s:-38.77% 20s:-42.72% 30s:-42.63% 60s:-36.44% 90s:-29.50%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-45.31% 3s:-45.94% 5s:-45.90% 7s:-45.79% 10s:-45.87% 20s:-36.32% 30s:-36.39% 60s:-29.49% 90s:-21.32%
+  "BREAKING: Investors Buy Into ‘HologramCo...": 1s:-26.63% 3s:-23.52% 5s:-23.51% 7s:-23.63% 10s:-23.48% 20s:-21.54% 30s:-21.32% 60s:-31.31% 90s:-29.52%
+  "BREAKING: Expert Predicts Market Crash D...": 1s:-23.60% 3s:-25.88% 5s:-26.08% 7s:-26.08% 10s:-26.14% 20s:-31.37% 30s:-31.33% 60s:-29.54% 90s:-17.00%
+  "BREAKING: MemeCoin Based on Ancient Rune...": 1s:-26.06% 3s:-22.04% 5s:-22.27% 7s:-22.40% 10s:-22.35% 20s:-17.23% 30s:-17.08% 60s:-25.86% 90s:-35.60%
+  "BREAKING: Analysts Say Financial System ...": 1s:-19.81% 3s:-22.46% 5s:-22.49% 7s:-22.43% 10s:-22.41% 20s:-25.98% 30s:-25.93% 60s:-35.54% 90s:-43.68%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-36.76% 3s:-37.64% 5s:-37.81% 7s:-37.63% 10s:-37.73% 20s:-43.54% 30s:-43.67% 60s:-40.51% 90s:-59.64%
+  "BREAKING: Analysts Say Financial System ...": 1s:-42.53% 3s:-41.40% 5s:-41.25% 7s:-41.24% 10s:-41.23% 20s:-40.49% 30s:-40.59% 60s:-59.64% 90s:-64.60%
+  "BREAKING: Analyst Claims That the Stock ...": 1s:-62.81% 3s:-66.14% 5s:-66.16% 7s:-66.26% 10s:-66.21% 20s:-64.51% 30s:-64.60% 60s:-69.61% 90s:-86.29%
+  "BREAKING: Local Investor Claims to Have ...": 1s:-65.27% 3s:-67.72% 5s:-67.71% 7s:-67.77% 10s:-67.82% 20s:-69.53% 30s:-69.60% 60s:-86.30% 90s:-71.98%
+  "BREAKING: MemeCoin Based on Famous Inter...": 1s:-79.67% 3s:-72.93% 5s:-72.87% 7s:-72.85% 10s:-72.96% 20s:-72.35% 30s:-71.90% 60s:-63.43% 90s:-73.87%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:-74.03% 3s:-76.04% 5s:-75.90% 7s:-76.05% 10s:-75.95% 20s:-63.47% 30s:-63.43% 60s:-73.74% 90s:-55.63%
+  "BREAKING: Time Traveler Advises Investor...": 1s:-73.40% 3s:-72.28% 5s:-72.36% 7s:-72.27% 10s:-72.19% 20s:-55.53% 30s:-55.70% 60s:-48.02% 90s:-50.61%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:-55.69% 3s:-57.63% 5s:-57.79% 7s:-57.73% 10s:-57.78% 20s:-47.99% 30s:-47.99% 60s:-50.66% 90s:-49.94%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-50.43% 3s:-50.39% 5s:-50.18% 7s:-50.44% 10s:-50.23% 20s:-49.80% 30s:-49.85% 60s:-21.70% 90s:-31.35%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:-46.32% 3s:-45.62% 5s:-45.72% 7s:-45.62% 10s:-45.70% 20s:-21.74% 30s:-21.67% 60s:-31.33% 90s:+1.54%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-25.58% 3s:-2.35% 5s:-2.41% 7s:-2.43% 10s:-2.22% 20s:+1.57% 30s:+1.47% 60s:+16.78% 90s:-41.61%
+  "BREAKING: Secret Billionaire Society Con...": 1s:+1.28% 3s:-48.19% 5s:-48.07% 7s:-48.29% 10s:-48.19% 20s:+16.63% 30s:+16.77% 60s:-41.77% 90s:-31.42%
+  "BREAKING: UFO-Influenced Coin Surges, Ex...": 1s:-35.83% 3s:-29.94% 5s:-30.04% 7s:-29.96% 10s:-30.06% 20s:-31.37% 30s:-31.54% 60s:-36.78% 90s:-35.01%
+  "BREAKING: Analyst Predicts Stock Price M...": 1s:-31.57% 3s:-32.53% 5s:-32.67% 7s:-32.82% 10s:-32.66% 20s:-36.90% 30s:-36.81% 60s:-35.01% 90s:-45.81%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-39.21% 3s:-43.75% 5s:-43.74% 7s:-43.73% 10s:-43.55% 20s:-45.73% 30s:-45.79% 60s:-21.50% 90s:-18.07%
+  "BREAKING: Financial Experts Say the Stoc...": 1s:-39.11% 3s:-37.97% 5s:-37.83% 7s:-37.79% 10s:-37.81% 20s:-21.32% 30s:-21.47% 60s:-18.03% 90s:-10.75%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:-17.89% 3s:-13.75% 5s:-13.63% 7s:-13.77% 10s:-13.63% 20s:-10.61% 30s:-10.64% 60s:-9.40% 90s:-7.12%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-8.32% 3s:-5.98% 5s:-6.19% 7s:-6.02% 10s:-5.92% 20s:-9.44% 30s:-9.35% 60s:-7.07% 90s:-9.93%
+  "BREAKING: Investors Turn to ‘GhostCurren...": 1s:-7.29% 3s:-10.94% 5s:-11.13% 7s:-10.88% 10s:-10.97% 20s:-10.01% 30s:-9.85% 60s:-6.33% 90s:-6.76%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-7.54% 3s:-6.99% 5s:-7.21% 7s:-7.13% 10s:-7.04% 20s:-6.36% 30s:-6.32% 60s:-6.78% 90s:-13.61%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-4.24% 3s:-1.69% 5s:-1.42% 7s:-1.61% 10s:-1.49% 20s:-13.78% 30s:-13.64% 60s:-12.36% 90s:-9.14%
+  "BREAKING: Man On Twitter Claims He Can P...": 1s:-13.74% 3s:-21.03% 5s:-21.05% 7s:-21.15% 10s:-20.93% 20s:-12.22% 30s:-12.36% 60s:-9.11% 90s:-11.24%
+  "BREAKING: Cryptocurrency Based on Time-T...": 1s:-9.03% 3s:-13.54% 5s:-13.75% 7s:-13.65% 10s:-13.57% 20s:-11.35% 30s:-11.17% 60s:-1.49% 90s:+7.36%
+  "BREAKING: Twitter User Claims ‘SpaceTime...": 1s:-8.53% 3s:-5.63% 5s:-5.76% 7s:-5.83% 10s:-5.69% 20s:-1.64% 30s:-1.44% 60s:+7.37% 90s:+9.01%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:+7.65% 3s:+8.04% 5s:+8.06% 7s:+8.10% 10s:+8.12% 20s:+8.98% 30s:+9.08% 60s:+1.61% 90s:-9.16%
+  "BREAKING: Analyst Predicts Stock Price M...": 1s:+9.12% 3s:+6.99% 5s:+6.97% 7s:+7.11% 10s:+6.89% 20s:+1.76% 30s:+1.65% 60s:-9.21% 90s:-37.25%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:-9.21% 3s:-16.85% 5s:-16.77% 7s:-16.88% 10s:-16.86% 20s:-37.22% 30s:-37.24% 60s:-47.95% 90s:-74.54%
+  "BREAKING: 10,000-Year-Old Artifact Found...": 1s:-37.24% 3s:-45.73% 5s:-45.53% 7s:-45.67% 10s:-45.66% 20s:-47.98% 30s:-47.95% 60s:-74.68% 90s:-27.41%
+  "BREAKING: Shark Tank Contestant Reveals ...": 1s:-61.59% 3s:-45.56% 5s:-45.51% 7s:-45.62% 10s:-45.69% 20s:-27.31% 30s:-27.41% 60s:-42.00% 90s:-23.31%
+  "BREAKING: UFO-Influenced Coin Surges, Ex...": 1s:-28.19% 3s:-29.15% 5s:-29.18% 7s:-28.93% 10s:-28.96% 20s:-42.22% 30s:-42.00% 60s:-23.30% 90s:-49.20%
+  "BREAKING: Investors Use Quantum Computin...": 1s:-23.33% 3s:-23.37% 5s:-23.21% 7s:-23.26% 10s:-23.34% 20s:-49.13% 30s:-49.14% 60s:+16.70% 90s:-41.63%
+  "BREAKING: Alien Stock Ticker Found in Ne...": 1s:-53.90% 3s:-70.11% 5s:-69.99% 7s:-70.18% 10s:-70.02% 20s:+16.65% 30s:+16.71% 60s:-41.65% 90s:-46.51%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:-41.55% 3s:-38.06% 5s:-37.91% 7s:-38.03% 10s:-38.20% 20s:-46.49% 30s:-46.68% 60s:-62.47% 90s:-53.87%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-49.80% 3s:-60.98% 5s:-61.04% 7s:-61.09% 10s:-61.08% 20s:-62.57% 30s:-62.47% 60s:-53.91% 90s:-47.20%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-53.84% 3s:-50.27% 5s:-50.22% 7s:-50.17% 10s:-50.39% 20s:-47.18% 30s:-47.20% 60s:-59.43% 90s:-54.10%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:-47.23% 3s:-46.33% 5s:-46.14% 7s:-46.14% 10s:-46.13% 20s:-59.57% 30s:-59.45% 60s:-54.15% 90s:-43.92%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-52.71% 3s:-51.16% 5s:-51.04% 7s:-50.93% 10s:-50.98% 20s:-43.91% 30s:-43.98% 60s:-46.11% 90s:-42.76%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-48.59% 3s:-53.06% 5s:-53.15% 7s:-53.09% 10s:-53.08% 20s:-46.00% 30s:-46.10% 60s:-42.76% 90s:-49.85%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:-40.23% 3s:-37.34% 5s:-37.57% 7s:-37.71% 10s:-37.54% 20s:-49.80% 30s:-49.85% 60s:-50.54% 90s:-49.66%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-45.47% 3s:-44.44% 5s:-44.51% 7s:-44.52% 10s:-44.59% 20s:-50.67% 30s:-50.46% 60s:-49.67% 90s:-25.41%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-41.70% 3s:-33.63% 5s:-33.66% 7s:-33.66% 10s:-33.57% 20s:-25.50% 30s:-25.37% 60s:-25.29% 90s:-32.56%
+  "BREAKING: Martians Appear on Reddit, Say...": 1s:-20.51% 3s:-15.38% 5s:-15.41% 7s:-15.58% 10s:-15.49% 20s:-25.26% 30s:-25.32% 60s:-32.62% 90s:-44.90%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-34.69% 3s:-36.77% 5s:-36.81% 7s:-36.80% 10s:-36.71% 20s:-44.93% 30s:-44.92% 60s:-51.90% 90s:-44.30%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-48.28% 3s:-52.64% 5s:-52.67% 7s:-52.56% 10s:-52.53% 20s:-51.83% 30s:-51.86% 60s:-44.35% 90s:-61.63%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-46.92% 3s:-49.45% 5s:-49.61% 7s:-49.56% 10s:-49.45% 20s:-61.79% 30s:-61.63% 60s:-56.94% 90s:-73.88%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:-58.76% 3s:-55.94% 5s:-56.07% 7s:-56.19% 10s:-56.03% 20s:-56.78% 30s:-56.98% 60s:-73.89% 90s:-62.83%
+  "BREAKING: Investors Betting on 'Mind-Con...": 1s:-73.72% 3s:-60.46% 5s:-60.51% 7s:-60.46% 10s:-60.53% 20s:-62.91% 30s:-62.81% 60s:-90.71% 90s:-93.60%
+  "BREAKING: Analysts Say Financial System ...": 1s:-62.86% 3s:-75.95% 5s:-75.96% 7s:-76.02% 10s:-75.88% 20s:-90.72% 30s:-90.69% 60s:-93.58% 90s:-98.05%
+  "BREAKING: Analysts Say Financial System ...": 1s:-96.01% 3s:-98.65% 5s:-98.68% 7s:-98.53% 10s:-98.62% 20s:-98.25% 30s:-98.10% 60s:-99.59% 90s:-99.89%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:-98.87% 3s:-99.53% 5s:-99.57% 7s:-99.60% 10s:-99.62% 20s:-99.56% 30s:-99.59% 60s:-99.92% 90s:-99.97%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-99.88% 3s:-99.98% 5s:-99.93% 7s:-99.97% 10s:-99.95% 20s:-99.96% 30s:-99.97% 60s:-99.92% 90s:-41.68%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-99.97% 3s:-99.97% 5s:-99.98% 7s:-99.92% 10s:-99.96% 20s:-99.96% 30s:-99.92% 60s:-41.68% 90s:-45.22%
+  "BREAKING: Investors Invest in 'QuantumCo...": 1s:-41.76% 3s:-37.93% 5s:-37.92% 7s:-37.88% 10s:-37.89% 20s:-45.01% 30s:-44.93% 60s:-55.51% 90s:-57.50%
+  "BREAKING: New Cryptocurrency Launches Ba...": 1s:-46.49% 3s:-48.44% 5s:-48.32% 7s:-48.49% 10s:-48.44% 20s:-55.64% 30s:-55.51% 60s:-57.55% 90s:-51.26%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-57.44% 3s:-57.05% 5s:-57.03% 7s:-56.89% 10s:-57.06% 20s:-51.38% 30s:-51.33% 60s:-55.23% 90s:-45.77%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:-50.20% 3s:-49.26% 5s:-49.05% 7s:-49.07% 10s:-48.91% 20s:-55.24% 30s:-55.23% 60s:-45.78% 90s:-50.86%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-45.15% 3s:-44.21% 5s:-44.31% 7s:-44.45% 10s:-44.25% 20s:-50.95% 30s:-50.81% 60s:-55.47% 90s:-62.66%
+  "BREAKING: Cryptocurrency Based on Time-T...": 1s:-50.92% 3s:-51.40% 5s:-51.18% 7s:-51.38% 10s:-51.37% 20s:-55.56% 30s:-55.48% 60s:-62.64% 90s:-55.91%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:-60.65% 3s:-58.32% 5s:-58.17% 7s:-58.28% 10s:-58.32% 20s:-55.93% 30s:-55.93% 60s:-43.70% 90s:-46.00%
+  "BREAKING: Alien-Inspired Blockchain Tech...": 1s:-56.94% 3s:-58.13% 5s:-58.18% 7s:-58.07% 10s:-58.07% 20s:-43.65% 30s:-43.66% 60s:-45.98% 90s:-62.64%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:-46.86% 3s:-47.65% 5s:-47.57% 7s:-47.68% 10s:-47.72% 20s:-62.55% 30s:-62.59% 60s:-36.53% 90s:-35.39%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:-62.50% 3s:-49.23% 5s:-49.29% 7s:-49.34% 10s:-49.36% 20s:-36.50% 30s:-36.47% 60s:-35.36% 90s:-38.11%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:-30.88% 3s:-30.34% 5s:-30.16% 7s:-30.03% 10s:-30.00% 20s:-38.08% 30s:-38.10% 60s:-31.50% 90s:-21.39%
+  "BREAKING: Man On Twitter Claims He Can P...": 1s:-38.08% 3s:-32.97% 5s:-33.02% 7s:-33.09% 10s:-33.23% 20s:-31.78% 30s:-31.51% 60s:-21.43% 90s:-34.69%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-25.46% 3s:-29.57% 5s:-29.44% 7s:-29.25% 10s:-29.66% 20s:-34.57% 30s:-34.68% 60s:-26.23% 90s:-21.82%
+  "BREAKING: Aliens Prefer Ethereum, Says ‘...": 1s:-24.42% 3s:-22.27% 5s:-22.46% 7s:-22.35% 10s:-22.42% 20s:-26.36% 30s:-26.28% 60s:-21.91% 90s:-24.44%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:-19.90% 3s:-17.97% 5s:-17.83% 7s:-17.91% 10s:-18.01% 20s:-24.40% 30s:-24.50% 60s:-21.38% 90s:-25.81%
+  "BREAKING: Alien Investors Could Be Behin...": 1s:-24.41% 3s:-21.28% 5s:-21.06% 7s:-20.96% 10s:-21.18% 20s:-21.30% 30s:-21.38% 60s:-25.79% 90s:-38.09%
+  "BREAKING: 10,000-Year-Old Artifact Found...": 1s:-26.39% 3s:-27.44% 5s:-27.46% 7s:-27.72% 10s:-27.50% 20s:-38.09% 30s:-38.03% 60s:-69.26% 90s:-91.52%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:-38.81% 3s:-39.79% 5s:-39.80% 7s:-39.81% 10s:-39.75% 20s:-69.24% 30s:-69.25% 60s:-91.48% 90s:-99.91%
+  "BREAKING: Secret Crypto Trading Platform...": 1s:-94.07% 3s:-96.91% 5s:-96.91% 7s:-97.06% 10s:-97.12% 20s:-99.82% 30s:-99.89% 60s:-99.96% 90s:-41.69%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:-99.77% 3s:-99.95% 5s:-99.97% 7s:-99.98% 10s:-99.98% 20s:-99.96% 30s:-99.96% 60s:-41.64% 90s:-62.04%
+  "BREAKING: Secret Society Behind Market M...": 1s:-44.55% 3s:-56.38% 5s:-56.26% 7s:-56.26% 10s:-56.29% 20s:-62.08% 30s:-62.27% 60s:-73.53% 90s:-75.26%
+  "BREAKING: Fortune Teller Claims to Have ...": 1s:-67.78% 3s:-73.32% 5s:-73.25% 7s:-73.27% 10s:-73.19% 20s:-73.56% 30s:-73.50% 60s:-75.27% 90s:-75.87%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-75.15% 3s:-73.38% 5s:-73.21% 7s:-73.22% 10s:-73.32% 20s:-75.95% 30s:-75.93% 60s:-71.33% 90s:-72.94%
+  "BREAKING: Investor Claims to Have Found ...": 1s:-76.04% 3s:-75.93% 5s:-76.01% 7s:-76.08% 10s:-76.13% 20s:-71.19% 30s:-71.31% 60s:-72.99% 90s:-68.04%
+  "BREAKING: Conspiracy Theorists Predict G...": 1s:-72.96% 3s:-73.70% 5s:-73.67% 7s:-73.40% 10s:-73.72% 20s:-68.11% 30s:-68.07% 60s:-44.83% 90s:-57.51%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-61.85% 3s:-55.60% 5s:-55.56% 7s:-55.67% 10s:-55.65% 20s:-44.54% 30s:-44.81% 60s:-57.48% 90s:-53.20%
+  "BREAKING: Secret Society Behind Market M...": 1s:-53.89% 3s:-51.03% 5s:-51.06% 7s:-50.96% 10s:-51.00% 20s:-53.49% 30s:-53.25% 60s:-36.85% 90s:-24.41%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-52.71% 3s:-50.58% 5s:-50.47% 7s:-50.37% 10s:-50.50% 20s:-36.91% 30s:-36.85% 60s:-24.34% 90s:-28.96%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-29.07% 3s:-33.44% 5s:-33.35% 7s:-33.47% 10s:-33.43% 20s:-29.03% 30s:-28.98% 60s:-23.01% 90s:-34.55%
+  "BREAKING: UFO Sighting Coin Inspired by ...": 1s:-28.96% 3s:-26.05% 5s:-25.70% 7s:-25.83% 10s:-25.91% 20s:-23.05% 30s:-23.07% 60s:-34.55% 90s:-43.70%
+  "BREAKING: Investors Buy Into ‘HologramCo...": 1s:-37.94% 3s:-41.41% 5s:-41.44% 7s:-41.34% 10s:-41.34% 20s:-43.70% 30s:-43.78% 60s:-60.53% 90s:-62.91%
+  "BREAKING: Conspiracy Theorist Claims to ...": 1s:-43.70% 3s:-45.04% 5s:-45.00% 7s:-44.93% 10s:-44.99% 20s:-60.41% 30s:-60.51% 60s:-62.90% 90s:-52.69%
+  "BREAKING: Investors Shift to LizardCoin ...": 1s:-63.05% 3s:-63.11% 5s:-63.11% 7s:-63.30% 10s:-63.06% 20s:-52.82% 30s:-52.67% 60s:-77.45% 90s:-73.61%
+  "BREAKING: Alien Cryptocurrency Leaks on ...": 1s:-60.45% 3s:-61.60% 5s:-61.51% 7s:-61.52% 10s:-61.87% 20s:-77.54% 30s:-77.51% 60s:-73.61% 90s:-78.97%
+  "BREAKING: New Cryptocurrency Inspired by...": 1s:-75.58% 3s:-77.13% 5s:-77.03% 7s:-77.09% 10s:-76.87% 20s:-78.94% 30s:-78.95% 60s:-86.95% 90s:-79.73%
+  "BREAKING: Alien Stock Ticker Found in Ne...": 1s:-79.26% 3s:-79.72% 5s:-79.71% 7s:-79.74% 10s:-79.67% 20s:-86.90% 30s:-86.93% 60s:-79.74% 90s:-88.47%
+  "BREAKING: Local Psychic Predicts Global ...": 1s:-83.54% 3s:-87.23% 5s:-87.36% 7s:-87.15% 10s:-87.19% 20s:-88.44% 30s:-88.54% 60s:-75.66% 90s:-91.61%
+  "BREAKING: Redditors Claim Secret Code Hi...": 1s:-81.73% 3s:-80.55% 5s:-80.49% 7s:-80.55% 10s:-80.42% 20s:-75.63% 30s:-75.71% 60s:-91.56%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-91.33% 3s:-99.46% 5s:-99.67% 7s:-99.46% 10s:-99.77% 20s:-99.96%
+  "BREAKING: New Cryptocurrency Inspired by...":
+
+  --- Summary ---
+  Volatility (std dev % change):
+    1s: 29.14%
+    3s: 29.63%
+    5s: 29.63%
+    7s: 29.62%
+    10s: 29.63%
+    20s: 30.75%
+    30s: 30.07%
+    60s: 29.74%
+    90s: 28.57%
+  Directional Consistency (%% positive):
+    1s: 3.9%
+    3s: 4.4%
+    5s: 4.4%
+    7s: 4.4%
+    10s: 4.4%
+    20s: 5.9%
+    30s: 5.9%
+    60s: 4.4%
+    90s: 3.4%
+  Avg Max Impact Interval: 48.6s
+
+AKAV:
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-21.57% 3s:-27.35% 5s:-27.25% 7s:-27.38% 10s:-27.24% 20s:-15.57% 30s:-15.45% 60s:-25.34% 90s:-20.52%
+  "BREAKING: Analyst Predicts Market’s Futu...": 1s:-16.79% 3s:-18.34% 5s:-18.40% 7s:-18.47% 10s:-18.29% 20s:-25.49% 30s:-25.34% 60s:-20.55% 90s:-10.86%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:-20.75% 3s:-20.42% 5s:-20.26% 7s:-20.32% 10s:-20.40% 20s:-10.77% 30s:-10.85% 60s:+1.74% 90s:-1.17%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:+2.99% 3s:+5.80% 5s:+5.66% 7s:+5.78% 10s:+5.96% 20s:+1.63% 30s:+1.67% 60s:-1.13% 90s:+11.80%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:+6.95% 3s:+8.79% 5s:+8.68% 7s:+8.80% 10s:+8.69% 20s:+11.83% 30s:+11.76% 60s:+13.23% 90s:-35.79%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:+13.20% 3s:+13.19% 5s:+13.44% 7s:+13.43% 10s:+13.36% 20s:+13.51% 30s:+13.17% 60s:-35.81% 90s:-41.41%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:-35.98% 3s:-36.83% 5s:-36.64% 7s:-36.55% 10s:-36.79% 20s:-41.40% 30s:-41.42% 60s:-42.28% 90s:-39.27%
+  "BREAKING: Local Man Claims to Have Found...": 1s:-43.27% 3s:-44.89% 5s:-44.89% 7s:-44.98% 10s:-45.00% 20s:-42.47% 30s:-42.28% 60s:-39.27% 90s:-41.88%
+  "BREAKING: Investors Bet Big on Cryptocur...": 1s:-39.22% 3s:-41.41% 5s:-41.39% 7s:-41.30% 10s:-41.23% 20s:-41.89% 30s:-41.80% 60s:-42.59% 90s:-41.87%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:-37.29% 3s:-36.21% 5s:-36.60% 7s:-36.47% 10s:-36.50% 20s:-42.79% 30s:-42.45% 60s:-41.78% 90s:-61.01%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:-46.69% 3s:-51.92% 5s:-52.03% 7s:-51.87% 10s:-51.75% 20s:-61.09% 30s:-60.84% 60s:-65.02% 90s:-64.55%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-60.99% 3s:-59.78% 5s:-59.80% 7s:-59.99% 10s:-60.06% 20s:-65.19% 30s:-65.05% 60s:-64.55% 90s:-61.31%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-64.37% 3s:-63.70% 5s:-63.83% 7s:-63.64% 10s:-63.72% 20s:-61.56% 30s:-61.19% 60s:-52.04% 90s:-50.91%
+  "BREAKING: Investors Turn to ‘GhostCurren...": 1s:-53.24% 3s:-51.75% 5s:-51.65% 7s:-51.70% 10s:-51.69% 20s:-52.14% 30s:-52.20% 60s:-50.95% 90s:-35.70%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-43.48% 3s:-41.87% 5s:-41.95% 7s:-42.22% 10s:-41.85% 20s:-35.41% 30s:-35.53% 60s:-26.40% 90s:-30.95%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-28.77% 3s:-27.39% 5s:-27.44% 7s:-27.24% 10s:-27.44% 20s:-26.31% 30s:-26.35% 60s:-30.80% 90s:-47.00%
+  "BREAKING: Pyramids Decoded—Cryptocurrenc...": 1s:-30.74% 3s:-30.52% 5s:-30.67% 7s:-30.77% 10s:-31.01% 20s:-47.24% 30s:-47.01% 60s:-39.91% 90s:-28.75%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-47.01% 3s:-34.68% 5s:-34.81% 7s:-34.88% 10s:-34.84% 20s:-40.00% 30s:-40.03% 60s:-28.73% 90s:-56.59%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-35.20% 3s:-38.44% 5s:-38.51% 7s:-38.40% 10s:-38.28% 20s:-56.49% 30s:-56.56% 60s:-67.02% 90s:-66.08%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:-61.20% 3s:-66.30% 5s:-66.34% 7s:-66.50% 10s:-66.48% 20s:-67.19% 30s:-67.02% 60s:-66.08% 90s:-78.64%
+  "BREAKING: New MemeCoin Called ‘ToTheMoon...": 1s:-70.68% 3s:-76.02% 5s:-76.10% 7s:-75.98% 10s:-76.00% 20s:-78.66% 30s:-78.65% 60s:-77.86% 90s:-76.10%
+  "BREAKING: Expert Predicts Market Crash D...": 1s:-78.21% 3s:-77.62% 5s:-77.44% 7s:-77.61% 10s:-77.61% 20s:-77.88% 30s:-77.86% 60s:-76.11% 90s:-77.97%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:-76.77% 3s:-80.86% 5s:-80.66% 7s:-80.77% 10s:-80.62% 20s:-77.83% 30s:-77.93% 60s:-74.33% 90s:-75.89%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:-74.35% 3s:-71.77% 5s:-71.99% 7s:-71.92% 10s:-72.04% 20s:-74.43% 30s:-74.53% 60s:-75.73% 90s:-69.27%
+  "BREAKING: Secret Billionaire Society Con...": 1s:-78.99% 3s:-79.26% 5s:-79.25% 7s:-79.38% 10s:-79.32% 20s:-69.35% 30s:-69.17% 60s:-81.02% 90s:-35.65%
+  "BREAKING: Aliens Prefer Ethereum, Says ‘...": 1s:-68.12% 3s:-67.39% 5s:-67.37% 7s:-67.60% 10s:-67.44% 20s:-80.82% 30s:-58.39% 60s:-35.68% 90s:-35.15%
+  "BREAKING: The Yeti Is the New Hot Stock ...": 1s:-35.59% 3s:-40.23% 5s:-40.32% 7s:-40.20% 10s:-40.45% 20s:-35.11% 30s:-34.73% 60s:-35.19% 90s:-33.63%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:-34.81% 3s:-31.74% 5s:-31.34% 7s:-31.57% 10s:-31.45% 20s:-35.15% 30s:-35.27% 60s:-33.63% 90s:-21.02%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-30.14% 3s:-27.77% 5s:-27.73% 7s:-27.98% 10s:-27.82% 20s:-21.23% 30s:-21.01% 60s:-19.37% 90s:-14.36%
+  "BREAKING: Financial Experts Say the Stoc...": 1s:-18.79% 3s:-18.16% 5s:-18.19% 7s:-18.17% 10s:-18.36% 20s:-19.27% 30s:-19.40% 60s:-14.23% 90s:-16.29%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-14.32% 3s:-15.37% 5s:-15.51% 7s:-15.24% 10s:-15.27% 20s:-16.30% 30s:-16.38% 60s:-26.19% 90s:-18.17%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:-16.45% 3s:-13.71% 5s:-13.90% 7s:-13.74% 10s:-13.77% 20s:-25.90% 30s:-26.14% 60s:-18.14% 90s:-22.76%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-25.55% 3s:-26.91% 5s:-26.95% 7s:-26.78% 10s:-26.78% 20s:-22.75% 30s:-22.75% 60s:-31.43% 90s:-29.46%
+  "BREAKING: Investor Makes First Million T...": 1s:-31.11% 3s:-32.40% 5s:-32.38% 7s:-32.39% 10s:-32.71% 20s:-31.75% 30s:-31.52% 60s:-29.43% 90s:-33.36%
+  "BREAKING: Pyramids Decoded—Cryptocurrenc...": 1s:-33.73% 3s:-38.58% 5s:-38.32% 7s:-38.68% 10s:-38.28% 20s:-33.49% 30s:-33.41% 60s:-48.43% 90s:-52.67%
+  "BREAKING: MemeCoin Based on Ancient Rune...": 1s:-37.93% 3s:-42.60% 5s:-42.79% 7s:-42.91% 10s:-42.75% 20s:-48.37% 30s:-48.35% 60s:-52.66% 90s:-58.84%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:-52.63% 3s:-53.17% 5s:-53.53% 7s:-53.27% 10s:-53.20% 20s:-59.29% 30s:-59.03% 60s:-69.89% 90s:-63.02%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-62.54% 3s:-64.53% 5s:-64.54% 7s:-64.40% 10s:-64.49% 20s:-69.74% 30s:-69.78% 60s:-63.01% 90s:-47.68%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-58.32% 3s:-55.42% 5s:-55.38% 7s:-55.40% 10s:-55.36% 20s:-47.54% 30s:-47.53% 60s:-44.83% 90s:-40.20%
+  "BREAKING: Hedge Fund Invests in ‘GhostCo...": 1s:-47.56% 3s:-47.66% 5s:-47.81% 7s:-47.59% 10s:-47.94% 20s:-44.93% 30s:-44.94% 60s:-40.20% 90s:-35.60%
+  "BREAKING: Time Traveler Advises Investor...": 1s:-40.18% 3s:-40.20% 5s:-40.24% 7s:-40.17% 10s:-40.16% 20s:-35.41% 30s:-35.63% 60s:-15.60% 90s:-17.80%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-19.90% 3s:-16.67% 5s:-16.54% 7s:-16.64% 10s:-16.64% 20s:-15.70% 30s:-15.65% 60s:-17.80% 90s:+5.80%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:-3.09% 3s:-0.31% 5s:-0.46% 7s:-0.36% 10s:-0.28% 20s:+5.92% 30s:+5.80% 60s:+5.49% 90s:+3.32%
+  "BREAKING: Twitter Predicts That Cryptocu...": 1s:+5.42% 3s:+4.86% 5s:+4.80% 7s:+4.84% 10s:+4.71% 20s:+5.66% 30s:+5.60% 60s:+3.42% 90s:+9.75%
+  "BREAKING: Twitter User Claims ‘SpaceTime...": 1s:+8.82% 3s:+9.70% 5s:+10.00% 7s:+9.58% 10s:+9.56% 20s:+9.64% 30s:+9.63% 60s:+12.04% 90s:-35.57%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:+10.90% 3s:+12.08% 5s:+12.01% 7s:+11.97% 10s:+11.83% 20s:+12.06% 30s:+12.09% 60s:-35.62% 90s:-38.60%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:-34.10% 3s:-31.96% 5s:-32.12% 7s:-32.12% 10s:-32.16% 20s:-38.71% 30s:-38.76% 60s:-49.29% 90s:-42.13%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-43.48% 3s:-48.04% 5s:-48.02% 7s:-47.98% 10s:-48.06% 20s:-49.08% 30s:-49.20% 60s:-42.32% 90s:-41.21%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-43.04% 3s:-43.78% 5s:-43.48% 7s:-43.68% 10s:-43.64% 20s:-41.49% 30s:-41.21% 60s:-49.45% 90s:-45.00%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:-40.57% 3s:-38.64% 5s:-38.62% 7s:-38.64% 10s:-38.68% 20s:-49.14% 30s:-49.42% 60s:-44.69% 90s:-37.00%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-44.86% 3s:-42.19% 5s:-42.41% 7s:-42.47% 10s:-42.38% 20s:-36.82% 30s:-36.88% 60s:-38.03% 90s:-35.18%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-40.20% 3s:-43.57% 5s:-43.50% 7s:-43.60% 10s:-43.53% 20s:-37.98% 30s:-38.08% 60s:-35.18% 90s:-42.46%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:-33.83% 3s:-32.68% 5s:-32.76% 7s:-32.73% 10s:-32.89% 20s:-42.63% 30s:-42.60% 60s:-42.26% 90s:-41.49%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-40.10% 3s:-37.42% 5s:-37.47% 7s:-37.38% 10s:-37.31% 20s:-42.08% 30s:-42.29% 60s:-41.46% 90s:-25.68%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-36.62% 3s:-32.03% 5s:-31.81% 7s:-31.77% 10s:-31.76% 20s:-25.41% 30s:-25.68% 60s:-21.81% 90s:-27.58%
+  "BREAKING: Martians Appear on Reddit, Say...": 1s:-25.49% 3s:-13.98% 5s:-14.07% 7s:-13.97% 10s:-14.03% 20s:-21.50% 30s:-21.80% 60s:-27.57% 90s:-36.74%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-27.59% 3s:-30.24% 5s:-30.17% 7s:-30.35% 10s:-30.39% 20s:-36.66% 30s:-36.85% 60s:-43.24% 90s:-37.50%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-38.50% 3s:-44.07% 5s:-44.05% 7s:-44.02% 10s:-43.89% 20s:-43.50% 30s:-43.30% 60s:-37.52% 90s:-51.70%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-38.70% 3s:-42.25% 5s:-41.87% 7s:-41.90% 10s:-42.13% 20s:-51.53% 30s:-51.71% 60s:-49.20% 90s:-62.46%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:-50.45% 3s:-48.43% 5s:-48.54% 7s:-48.80% 10s:-48.54% 20s:-49.50% 30s:-49.16% 60s:-62.53% 90s:-49.33%
+  "BREAKING: Investors Betting on 'Mind-Con...": 1s:-54.98% 3s:-47.64% 5s:-47.85% 7s:-47.82% 10s:-47.46% 20s:-49.37% 30s:-49.03% 60s:-74.26% 90s:-76.33%
+  "BREAKING: Analysts Say Financial System ...": 1s:-49.28% 3s:-62.57% 5s:-62.50% 7s:-62.38% 10s:-62.63% 20s:-73.97% 30s:-74.25% 60s:-76.23% 90s:-80.58%
+  "BREAKING: Analysts Say Financial System ...": 1s:-78.63% 3s:-80.95% 5s:-80.79% 7s:-81.02% 10s:-80.90% 20s:-80.62% 30s:-80.40% 60s:-82.60% 90s:-82.99%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:-81.26% 3s:-82.64% 5s:-82.74% 7s:-82.68% 10s:-82.60% 20s:-82.71% 30s:-82.61% 60s:-82.98% 90s:-82.01%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-82.64% 3s:-82.08% 5s:-82.17% 7s:-82.00% 10s:-82.24% 20s:-82.06% 30s:-82.02% 60s:-82.39% 90s:-35.48%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-82.15% 3s:-82.30% 5s:-82.17% 7s:-82.17% 10s:-82.20% 20s:-82.11% 30s:-82.31% 60s:-35.58% 90s:-47.75%
+  "BREAKING: Investors Bet Big on Cryptocur...": 1s:-37.79% 3s:-38.74% 5s:-38.77% 7s:-38.79% 10s:-38.89% 20s:-47.78% 30s:-47.93% 60s:-51.91% 90s:-49.93%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:-49.01% 3s:-49.25% 5s:-49.15% 7s:-48.87% 10s:-49.08% 20s:-51.96% 30s:-51.94% 60s:-50.13% 90s:-55.14%
+  "BREAKING: Secret Crypto Trading Platform...": 1s:-50.00% 3s:-54.37% 5s:-54.24% 7s:-54.09% 10s:-54.35% 20s:-55.35% 30s:-55.21% 60s:-56.16% 90s:-49.83%
+  "BREAKING: Financial Guru Says ‘Bigfoot I...": 1s:-55.16% 3s:-55.32% 5s:-55.25% 7s:-55.26% 10s:-55.18% 20s:-55.97% 30s:-56.16% 60s:-49.83% 90s:-64.78%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:-55.52% 3s:-61.77% 5s:-61.96% 7s:-61.77% 10s:-61.84% 20s:-64.55% 30s:-64.74% 60s:-68.48% 90s:-70.32%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-63.79% 3s:-63.28% 5s:-63.26% 7s:-63.20% 10s:-63.38% 20s:-68.70% 30s:-68.55% 60s:-70.32% 90s:-66.90%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:-68.31% 3s:-67.33% 5s:-67.05% 7s:-67.09% 10s:-67.28% 20s:-66.90% 30s:-66.96% 60s:-68.64% 90s:-76.73%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-66.93% 3s:-66.44% 5s:-66.36% 7s:-66.40% 10s:-66.46% 20s:-68.81% 30s:-68.70% 60s:-76.66% 90s:-73.18%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:-74.11% 3s:-73.65% 5s:-73.69% 7s:-73.58% 10s:-73.45% 20s:-73.09% 30s:-73.23% 60s:-79.77% 90s:-79.68%
+  "﻿BREAKING: UFO Sighted Over Silicon Vall...": 1s:-75.01% 3s:-76.40% 5s:-76.08% 7s:-76.29% 10s:-76.16% 20s:-79.82% 30s:-79.95% 60s:-79.68% 90s:-72.71%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:-77.49% 3s:-75.04% 5s:-74.97% 7s:-75.14% 10s:-75.13% 20s:-72.56% 30s:-72.64% 60s:-71.84% 90s:-79.68%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-74.16% 3s:-75.76% 5s:-75.62% 7s:-75.84% 10s:-75.88% 20s:-71.97% 30s:-71.66% 60s:-79.71% 90s:-77.26%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:-78.89% 3s:-77.49% 5s:-77.67% 7s:-77.75% 10s:-77.53% 20s:-77.27% 30s:-77.30% 60s:-79.39% 90s:-80.13%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-78.05% 3s:-78.70% 5s:-78.50% 7s:-78.50% 10s:-78.66% 20s:-79.54% 30s:-79.39% 60s:-80.13% 90s:-78.59%
+  "BREAKING: Analyst Claims Time Travel Has...": 1s:-79.11% 3s:-77.75% 5s:-77.68% 7s:-77.60% 10s:-77.88% 20s:-78.76% 30s:-78.63% 60s:-80.82% 90s:-80.39%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-79.50% 3s:-80.60% 5s:-80.55% 7s:-80.35% 10s:-80.51% 20s:-80.63% 30s:-80.53% 60s:-80.43% 90s:-81.08%
+  "BREAKING: Conspiracy Theory Says ‘Rich P...": 1s:-80.66% 3s:-81.30% 5s:-81.25% 7s:-81.39% 10s:-81.28% 20s:-81.37% 30s:-81.25% 60s:-84.25% 90s:-84.35%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-81.17% 3s:-84.27% 5s:-84.19% 7s:-84.02% 10s:-84.20% 20s:-84.08% 30s:-84.24% 60s:-84.34% 90s:-78.15%
+  "BREAKING: Elon Tweets About New MemeCoin...": 1s:-83.06% 3s:-78.22% 5s:-78.32% 7s:-78.11% 10s:-78.10% 20s:-78.03% 30s:-78.12% 60s:-83.05% 90s:-35.50%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-80.91% 3s:-83.13% 5s:-82.95% 7s:-83.05% 10s:-83.02% 20s:-83.14% 30s:-83.09% 60s:-35.53% 90s:-49.39%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-41.70% 3s:-47.09% 5s:-47.32% 7s:-47.40% 10s:-47.36% 20s:-49.38% 30s:-49.45% 60s:-53.74% 90s:-52.87%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:-49.22% 3s:-53.15% 5s:-53.12% 7s:-53.04% 10s:-53.04% 20s:-53.59% 30s:-53.74% 60s:-52.92% 90s:-58.35%
+  "BREAKING: Alien-Inspired Blockchain Tech...": 1s:-56.94% 3s:-59.21% 5s:-59.15% 7s:-59.26% 10s:-59.05% 20s:-58.30% 30s:-58.45% 60s:-59.22% 90s:-52.70%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-58.05% 3s:-57.91% 5s:-57.90% 7s:-57.90% 10s:-58.04% 20s:-59.10% 30s:-59.33% 60s:-52.79% 90s:-47.81%
+  "BREAKING: Analyst Claims Time Travel Has...": 1s:-51.86% 3s:-50.90% 5s:-50.90% 7s:-51.13% 10s:-50.94% 20s:-47.93% 30s:-47.80% 60s:-31.71% 90s:-42.40%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:-41.70% 3s:-35.76% 5s:-35.74% 7s:-35.68% 10s:-35.91% 20s:-31.69% 30s:-31.79% 60s:-42.40% 90s:-44.75%
+  "BREAKING: Alien Cryptocurrency Leaks on ...": 1s:-40.47% 3s:-38.62% 5s:-38.48% 7s:-38.79% 10s:-38.42% 20s:-44.67% 30s:-44.89% 60s:-54.47% 90s:-54.08%
+  "BREAKING: New MemeCoin Called ‘ToTheMoon...": 1s:-44.95% 3s:-56.11% 5s:-56.28% 7s:-56.03% 10s:-56.12% 20s:-54.25% 30s:-54.37% 60s:-54.08% 90s:-71.39%
+  "BREAKING: Time Traveler Advises Investor...": 1s:-61.52% 3s:-69.60% 5s:-69.46% 7s:-69.38% 10s:-69.35% 20s:-71.34% 30s:-71.26% 60s:-63.70% 90s:-69.88%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:-70.49% 3s:-69.12% 5s:-69.10% 7s:-69.24% 10s:-69.13% 20s:-63.56% 30s:-63.80% 60s:-69.95% 90s:-74.35%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:-69.89% 3s:-65.60% 5s:-65.92% 7s:-65.70% 10s:-65.66% 20s:-74.21% 30s:-74.22% 60s:-77.25% 90s:-79.15%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:-74.03% 3s:-73.84% 5s:-73.83% 7s:-73.97% 10s:-73.61% 20s:-77.24% 30s:-77.33% 60s:-79.10% 90s:-76.50%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-79.23% 3s:-77.82% 5s:-77.83% 7s:-77.74% 10s:-77.94% 20s:-76.73% 30s:-76.57% 60s:-81.10% 90s:-81.87%
+  "BREAKING: Investors Use Quantum Computin...": 1s:-78.71% 3s:-80.66% 5s:-80.72% 7s:-80.76% 10s:-80.70% 20s:-81.12% 30s:-81.07% 60s:-81.87% 90s:-83.63%
+  "BREAKING: Investor Claims to Have Found ...": 1s:-82.63% 3s:-83.89% 5s:-83.63% 7s:-83.85% 10s:-83.98% 20s:-83.54% 30s:-83.59% 60s:-80.56% 90s:-80.45%
+  "BREAKING: Alien Investors Could Be Behin...": 1s:-83.35% 3s:-79.87% 5s:-79.93% 7s:-79.95% 10s:-79.97% 20s:-80.58% 30s:-80.68% 60s:-80.57% 90s:-82.35%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-80.53% 3s:-82.01% 5s:-82.00% 7s:-82.13% 10s:-81.92% 20s:-82.65% 30s:-82.31% 60s:-81.77% 90s:-81.87%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-82.27% 3s:-81.76% 5s:-81.55% 7s:-81.50% 10s:-81.59% 20s:-81.73% 30s:-81.77% 60s:-81.74% 90s:-79.85%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:-80.77% 3s:-79.78% 5s:-79.67% 7s:-79.92% 10s:-79.82% 20s:-79.83% 30s:-79.89% 60s:-82.17% 90s:-35.79%
+  "BREAKING: Stock Prices Expected to Rise ...": 1s:-81.19% 3s:-82.07% 5s:-82.13% 7s:-82.12% 10s:-81.96% 20s:-82.14% 30s:-82.06% 60s:-35.78% 90s:-33.86%
+  "BREAKING: Investor Claims UFO Technology...": 1s:-34.53% 3s:-32.85% 5s:-32.83% 7s:-32.69% 10s:-32.95% 20s:-33.86% 30s:-34.01% 60s:-25.73% 90s:-30.26%
+  "BREAKING: New Cryptocurrency Inspired by...": 1s:-32.91% 3s:-31.67% 5s:-31.93% 7s:-31.83% 10s:-31.74% 20s:-25.74% 30s:-25.79% 60s:-30.18% 90s:-35.75%
+  "BREAKING: Analyst Predicts Stock Market ...": 1s:-32.40% 3s:-32.85% 5s:-32.79% 7s:-32.77% 10s:-32.73% 20s:-35.71% 30s:-35.69% 60s:-32.24% 90s:-26.87%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-35.70% 3s:-39.52% 5s:-39.74% 7s:-39.76% 10s:-39.63% 20s:-32.20% 30s:-32.20% 60s:-26.86% 90s:-19.78%
+  "BREAKING: Investors Buy Into ‘HologramCo...": 1s:-24.31% 3s:-21.29% 5s:-21.13% 7s:-21.35% 10s:-21.30% 20s:-19.70% 30s:-19.75% 60s:-28.09% 90s:-26.69%
+  "BREAKING: Expert Predicts Market Crash D...": 1s:-21.76% 3s:-23.93% 5s:-23.83% 7s:-23.86% 10s:-23.71% 20s:-28.10% 30s:-28.08% 60s:-26.61% 90s:-14.94%
+  "BREAKING: MemeCoin Based on Ancient Rune...": 1s:-26.67% 3s:-19.05% 5s:-19.19% 7s:-19.27% 10s:-19.15% 20s:-15.04% 30s:-14.84% 60s:-22.08% 90s:-29.72%
+  "BREAKING: Analysts Say Financial System ...": 1s:-18.91% 3s:-19.62% 5s:-19.57% 7s:-19.39% 10s:-19.64% 20s:-22.27% 30s:-22.21% 60s:-30.10% 90s:-34.71%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-29.88% 3s:-30.04% 5s:-30.00% 7s:-29.94% 10s:-29.88% 20s:-34.45% 30s:-34.87% 60s:-33.14% 90s:-48.23%
+  "BREAKING: Analysts Say Financial System ...": 1s:-34.35% 3s:-33.70% 5s:-33.71% 7s:-33.78% 10s:-33.85% 20s:-32.96% 30s:-32.96% 60s:-48.27% 90s:-54.31%
+  "BREAKING: Analyst Claims That the Stock ...": 1s:-48.14% 3s:-55.77% 5s:-55.73% 7s:-55.74% 10s:-55.57% 20s:-54.38% 30s:-54.34% 60s:-57.21% 90s:-70.20%
+  "BREAKING: Local Investor Claims to Have ...": 1s:-54.65% 3s:-55.79% 5s:-56.06% 7s:-56.02% 10s:-55.88% 20s:-57.38% 30s:-57.14% 60s:-70.21% 90s:-59.56%
+  "BREAKING: MemeCoin Based on Famous Inter...": 1s:-65.27% 3s:-59.93% 5s:-59.92% 7s:-59.82% 10s:-59.69% 20s:-59.38% 30s:-59.48% 60s:-54.51% 90s:-62.69%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:-61.75% 3s:-64.32% 5s:-64.26% 7s:-64.43% 10s:-64.44% 20s:-54.64% 30s:-54.51% 60s:-62.68% 90s:-49.31%
+  "BREAKING: Time Traveler Advises Investor...": 1s:-62.72% 3s:-62.28% 5s:-62.31% 7s:-62.35% 10s:-62.49% 20s:-49.08% 30s:-49.35% 60s:-39.04% 90s:-40.92%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:-49.34% 3s:-46.74% 5s:-46.49% 7s:-46.70% 10s:-46.66% 20s:-38.69% 30s:-38.97% 60s:-40.86% 90s:-40.19%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-40.91% 3s:-40.68% 5s:-40.71% 7s:-40.86% 10s:-40.55% 20s:-40.32% 30s:-40.20% 60s:-20.96% 90s:-28.22%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:-40.29% 3s:-39.56% 5s:-39.52% 7s:-39.46% 10s:-39.60% 20s:-20.84% 30s:-20.96% 60s:-28.13% 90s:-0.78%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-15.77% 3s:-3.86% 5s:-3.78% 7s:-3.52% 10s:-3.78% 20s:-0.76% 30s:-0.80% 60s:+9.05% 90s:-35.87%
+  "BREAKING: Secret Billionaire Society Con...": 1s:-21.23% 3s:-41.94% 5s:-42.00% 7s:-41.83% 10s:-42.00% 20s:+9.40% 30s:+9.03% 60s:-35.87% 90s:-26.46%
+  "BREAKING: UFO-Influenced Coin Surges, Ex...": 1s:-30.47% 3s:-25.32% 5s:-25.43% 7s:-25.50% 10s:-25.31% 20s:-26.40% 30s:-26.31% 60s:-31.02% 90s:-29.20%
+  "BREAKING: Analyst Predicts Stock Price M...": 1s:-26.24% 3s:-27.61% 5s:-27.64% 7s:-27.53% 10s:-27.63% 20s:-31.07% 30s:-31.02% 60s:-29.41% 90s:-40.40%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-31.64% 3s:-38.63% 5s:-38.57% 7s:-38.79% 10s:-38.87% 20s:-40.46% 30s:-40.49% 60s:-21.06% 90s:-18.70%
+  "BREAKING: Financial Experts Say the Stoc...": 1s:-40.34% 3s:-34.38% 5s:-34.17% 7s:-34.20% 10s:-34.27% 20s:-21.03% 30s:-21.06% 60s:-18.80% 90s:-12.05%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:-16.50% 3s:-14.50% 5s:-14.36% 7s:-14.38% 10s:-14.40% 20s:-11.84% 30s:-12.06% 60s:-9.73% 90s:-8.02%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-9.47% 3s:-7.17% 5s:-6.97% 7s:-7.09% 10s:-6.98% 20s:-9.75% 30s:-9.73% 60s:-8.02% 90s:-8.97%
+  "BREAKING: Investors Turn to ‘GhostCurren...": 1s:-8.32% 3s:-9.68% 5s:-9.53% 7s:-9.78% 10s:-9.68% 20s:-8.98% 30s:-9.05% 60s:-8.18% 90s:-8.30%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-8.96% 3s:-8.55% 5s:-8.63% 7s:-8.64% 10s:-8.58% 20s:-7.92% 30s:-8.18% 60s:-8.24% 90s:-14.27%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-6.37% 3s:-4.61% 5s:-4.62% 7s:-4.54% 10s:-4.63% 20s:-14.07% 30s:-14.25% 60s:-10.66% 90s:-8.50%
+  "BREAKING: Man On Twitter Claims He Can P...": 1s:-14.73% 3s:-17.83% 5s:-17.68% 7s:-17.73% 10s:-17.69% 20s:-10.51% 30s:-10.84% 60s:-8.43% 90s:-12.54%
+  "BREAKING: Cryptocurrency Based on Time-T...": 1s:-8.31% 3s:-14.58% 5s:-14.52% 7s:-14.44% 10s:-14.41% 20s:-12.43% 30s:-12.63% 60s:-2.19% 90s:+4.91%
+  "BREAKING: Twitter User Claims ‘SpaceTime...": 1s:-12.41% 3s:-5.38% 5s:-5.65% 7s:-5.38% 10s:-5.33% 20s:-2.19% 30s:-2.16% 60s:+4.83% 90s:+3.78%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:+3.83% 3s:+2.89% 5s:+2.81% 7s:+2.89% 10s:+3.06% 20s:+3.57% 30s:+3.76% 60s:-1.54% 90s:-10.31%
+  "BREAKING: Analyst Predicts Stock Price M...": 1s:+3.54% 3s:+2.36% 5s:+2.19% 7s:+2.27% 10s:+2.30% 20s:-1.88% 30s:-1.53% 60s:-10.27% 90s:-33.95%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:-14.18% 3s:-17.88% 5s:-17.91% 7s:-18.05% 10s:-17.72% 20s:-34.03% 30s:-33.83% 60s:-42.86% 90s:-63.83%
+  "BREAKING: 10,000-Year-Old Artifact Found...": 1s:-34.04% 3s:-41.32% 5s:-41.03% 7s:-41.31% 10s:-41.30% 20s:-43.14% 30s:-42.98% 60s:-63.85% 90s:-24.72%
+  "BREAKING: Shark Tank Contestant Reveals ...": 1s:-51.46% 3s:-39.01% 5s:-39.26% 7s:-39.01% 10s:-39.24% 20s:-24.62% 30s:-24.66% 60s:-38.51% 90s:-23.87%
+  "BREAKING: UFO-Influenced Coin Surges, Ex...": 1s:-26.24% 3s:-28.06% 5s:-28.15% 7s:-28.13% 10s:-28.33% 20s:-38.34% 30s:-38.50% 60s:-23.80% 90s:-41.99%
+  "BREAKING: Investors Use Quantum Computin...": 1s:-22.94% 3s:-21.97% 5s:-21.98% 7s:-21.97% 10s:-21.97% 20s:-42.32% 30s:-42.33% 60s:+14.09% 90s:-35.62%
+  "BREAKING: Alien Stock Ticker Found in Ne...": 1s:-47.84% 3s:-54.14% 5s:-54.44% 7s:-54.25% 10s:-54.14% 20s:+14.04% 30s:+14.14% 60s:-35.59% 90s:-38.60%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:-34.10% 3s:-31.93% 5s:-32.12% 7s:-32.12% 10s:-32.16% 20s:-38.71% 30s:-37.11% 60s:-49.29% 90s:-42.27%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-38.78% 3s:-48.07% 5s:-48.00% 7s:-47.98% 10s:-48.06% 20s:-49.08% 30s:-49.33% 60s:-42.27% 90s:-41.21%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-42.59% 3s:-43.80% 5s:-43.56% 7s:-43.68% 10s:-43.64% 20s:-41.49% 30s:-41.21% 60s:-49.45% 90s:-44.69%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:-40.58% 3s:-38.64% 5s:-38.62% 7s:-38.64% 10s:-38.78% 20s:-49.14% 30s:-49.45% 60s:-44.69% 90s:-37.00%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-44.86% 3s:-42.19% 5s:-42.41% 7s:-42.47% 10s:-42.38% 20s:-36.82% 30s:-36.90% 60s:-36.62% 90s:-35.18%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-38.51% 3s:-43.52% 5s:-43.48% 7s:-43.46% 10s:-43.53% 20s:-37.98% 30s:-38.03% 60s:-35.15% 90s:-42.46%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:-33.94% 3s:-32.68% 5s:-32.76% 7s:-32.73% 10s:-32.89% 20s:-42.61% 30s:-42.46% 60s:-42.26% 90s:-41.49%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-40.10% 3s:-37.42% 5s:-37.54% 7s:-37.38% 10s:-37.31% 20s:-42.08% 30s:-42.29% 60s:-41.46% 90s:-25.68%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-36.62% 3s:-32.03% 5s:-31.81% 7s:-31.77% 10s:-31.76% 20s:-25.41% 30s:-25.67% 60s:-21.81% 90s:-27.58%
+  "BREAKING: Martians Appear on Reddit, Say...": 1s:-25.39% 3s:-13.98% 5s:-14.07% 7s:-13.97% 10s:-14.03% 20s:-21.50% 30s:-21.75% 60s:-27.60% 90s:-36.74%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-27.61% 3s:-30.27% 5s:-30.17% 7s:-30.35% 10s:-30.40% 20s:-36.66% 30s:-36.81% 60s:-43.24% 90s:-37.50%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-38.50% 3s:-44.07% 5s:-44.05% 7s:-44.02% 10s:-43.89% 20s:-43.50% 30s:-43.30% 60s:-37.52% 90s:-51.71%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-37.56% 3s:-42.25% 5s:-41.87% 7s:-41.90% 10s:-42.13% 20s:-51.53% 30s:-51.79% 60s:-49.16% 90s:-62.46%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:-50.45% 3s:-48.43% 5s:-48.54% 7s:-48.80% 10s:-48.54% 20s:-49.50% 30s:-49.16% 60s:-62.50% 90s:-49.20%
+  "BREAKING: Investors Betting on 'Mind-Con...": 1s:-54.98% 3s:-47.64% 5s:-47.85% 7s:-47.79% 10s:-47.46% 20s:-49.33% 30s:-49.03% 60s:-74.16% 90s:-76.23%
+  "BREAKING: Analysts Say Financial System ...": 1s:-49.28% 3s:-62.65% 5s:-62.58% 7s:-62.38% 10s:-62.63% 20s:-73.97% 30s:-74.06% 60s:-76.24% 90s:-80.48%
+  "BREAKING: Analysts Say Financial System ...": 1s:-78.63% 3s:-80.95% 5s:-80.79% 7s:-81.02% 10s:-80.90% 20s:-80.62% 30s:-80.41% 60s:-82.60% 90s:-82.98%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:-81.27% 3s:-82.64% 5s:-82.74% 7s:-82.74% 10s:-82.60% 20s:-82.67% 30s:-82.61% 60s:-83.00% 90s:-82.01%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-82.64% 3s:-82.08% 5s:-82.17% 7s:-82.00% 10s:-82.24% 20s:-82.06% 30s:-81.99% 60s:-82.31% 90s:-35.70%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-82.15% 3s:-82.30% 5s:-82.17% 7s:-82.17% 10s:-82.20% 20s:-82.11% 30s:-82.29% 60s:-35.82% 90s:-37.59%
+  "BREAKING: Investors Invest in 'QuantumCo...": 1s:-34.05% 3s:-32.15% 5s:-32.40% 7s:-32.11% 10s:-32.34% 20s:-38.04% 30s:-38.06% 60s:-48.26% 90s:-49.72%
+  "BREAKING: New Cryptocurrency Launches Ba...": 1s:-39.84% 3s:-42.70% 5s:-42.79% 7s:-42.73% 10s:-42.78% 20s:-48.42% 30s:-48.26% 60s:-49.72% 90s:-44.00%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-49.66% 3s:-48.43% 5s:-48.53% 7s:-48.53% 10s:-48.36% 20s:-44.02% 30s:-44.00% 60s:-46.52% 90s:-38.98%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:-42.78% 3s:-41.57% 5s:-41.66% 7s:-41.73% 10s:-41.72% 20s:-46.48% 30s:-46.48% 60s:-38.98% 90s:-43.83%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-38.79% 3s:-38.46% 5s:-38.43% 7s:-38.34% 10s:-38.61% 20s:-43.76% 30s:-43.66% 60s:-46.28% 90s:-51.80%
+  "BREAKING: Cryptocurrency Based on Time-T...": 1s:-43.61% 3s:-43.01% 5s:-43.01% 7s:-42.99% 10s:-43.12% 20s:-46.24% 30s:-46.32% 60s:-51.87% 90s:-47.73%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:-51.24% 3s:-49.27% 5s:-49.45% 7s:-49.33% 10s:-49.50% 20s:-47.53% 30s:-47.74% 60s:-38.25% 90s:-40.13%
+  "BREAKING: Alien-Inspired Blockchain Tech...": 1s:-47.67% 3s:-49.66% 5s:-49.83% 7s:-49.70% 10s:-49.64% 20s:-38.26% 30s:-38.24% 60s:-40.17% 90s:-50.65%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:-39.37% 3s:-38.88% 5s:-38.76% 7s:-38.57% 10s:-38.96% 20s:-50.54% 30s:-50.67% 60s:-33.62% 90s:-32.53%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:-50.63% 3s:-43.62% 5s:-43.53% 7s:-43.61% 10s:-43.58% 20s:-33.36% 30s:-33.52% 60s:-32.56% 90s:-32.12%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:-32.75% 3s:-26.21% 5s:-26.07% 7s:-25.99% 10s:-26.06% 20s:-32.40% 30s:-32.22% 60s:-29.47% 90s:-21.44%
+  "BREAKING: Man On Twitter Claims He Can P...": 1s:-31.57% 3s:-30.74% 5s:-30.36% 7s:-30.43% 10s:-30.57% 20s:-29.59% 30s:-29.38% 60s:-21.53% 90s:-30.29%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-21.64% 3s:-26.00% 5s:-26.28% 7s:-26.25% 10s:-26.08% 20s:-30.18% 30s:-30.31% 60s:-24.34% 90s:-20.86%
+  "BREAKING: Aliens Prefer Ethereum, Says ‘...": 1s:-24.61% 3s:-21.14% 5s:-21.14% 7s:-21.04% 10s:-21.28% 20s:-24.18% 30s:-24.44% 60s:-20.81% 90s:-24.60%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:-20.20% 3s:-19.79% 5s:-19.70% 7s:-19.62% 10s:-19.54% 20s:-24.70% 30s:-24.63% 60s:-20.38% 90s:-24.00%
+  "BREAKING: Alien Investors Could Be Behin...": 1s:-22.65% 3s:-20.42% 5s:-20.23% 7s:-20.40% 10s:-20.36% 20s:-20.49% 30s:-20.38% 60s:-23.92% 90s:-34.02%
+  "BREAKING: 10,000-Year-Old Artifact Found...": 1s:-24.92% 3s:-25.67% 5s:-25.63% 7s:-25.72% 10s:-25.65% 20s:-33.93% 30s:-34.01% 60s:-56.36% 90s:-73.77%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:-33.97% 3s:-33.44% 5s:-33.44% 7s:-33.55% 10s:-33.43% 20s:-56.54% 30s:-56.61% 60s:-73.90% 90s:-77.99%
+  "BREAKING: Secret Crypto Trading Platform...": 1s:-74.03% 3s:-75.78% 5s:-75.82% 7s:-75.95% 10s:-75.98% 20s:-78.09% 30s:-78.00% 60s:-79.14% 90s:-35.62%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:-78.38% 3s:-78.97% 5s:-78.90% 7s:-79.09% 10s:-79.07% 20s:-79.04% 30s:-79.08% 60s:-35.59% 90s:-51.70%
+  "BREAKING: Secret Society Behind Market M...": 1s:-41.34% 3s:-47.00% 5s:-47.18% 7s:-47.06% 10s:-47.05% 20s:-51.77% 30s:-51.87% 60s:-60.45% 90s:-61.80%
+  "BREAKING: Fortune Teller Claims to Have ...": 1s:-53.49% 3s:-60.29% 5s:-60.16% 7s:-60.37% 10s:-60.13% 20s:-60.44% 30s:-60.48% 60s:-61.87% 90s:-63.49%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-61.76% 3s:-61.36% 5s:-61.44% 7s:-61.47% 10s:-61.41% 20s:-63.83% 30s:-63.51% 60s:-58.91% 90s:-60.09%
+  "BREAKING: Investor Claims to Have Found ...": 1s:-63.45% 3s:-62.42% 5s:-62.39% 7s:-62.40% 10s:-62.51% 20s:-58.92% 30s:-58.89% 60s:-60.14% 90s:-58.17%
+  "BREAKING: Conspiracy Theorists Predict G...": 1s:-60.09% 3s:-62.46% 5s:-62.55% 7s:-62.42% 10s:-62.34% 20s:-58.25% 30s:-58.10% 60s:-38.16% 90s:-48.02%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-51.63% 3s:-46.76% 5s:-46.76% 7s:-46.76% 10s:-46.69% 20s:-38.38% 30s:-38.15% 60s:-47.99% 90s:-45.07%
+  "BREAKING: Secret Society Behind Market M...": 1s:-45.91% 3s:-43.19% 5s:-43.31% 7s:-43.41% 10s:-43.52% 20s:-45.44% 30s:-45.04% 60s:-32.96% 90s:-23.26%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-44.62% 3s:-43.70% 5s:-43.68% 7s:-43.83% 10s:-44.03% 20s:-32.80% 30s:-32.89% 60s:-23.10% 90s:-26.09%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-26.36% 3s:-29.53% 5s:-29.36% 7s:-29.41% 10s:-29.41% 20s:-25.87% 30s:-26.04% 60s:-22.87% 90s:-31.91%
+  "BREAKING: UFO Sighting Coin Inspired by ...": 1s:-26.07% 3s:-25.26% 5s:-25.11% 7s:-24.97% 10s:-24.97% 20s:-23.02% 30s:-22.91% 60s:-31.90% 90s:-38.71%
+  "BREAKING: Investors Buy Into ‘HologramCo...": 1s:-32.04% 3s:-36.90% 5s:-37.09% 7s:-36.81% 10s:-36.91% 20s:-38.79% 30s:-38.86% 60s:-50.73% 90s:-52.78%
+  "BREAKING: Conspiracy Theorist Claims to ...": 1s:-38.64% 3s:-38.72% 5s:-38.53% 7s:-38.57% 10s:-38.62% 20s:-50.78% 30s:-50.77% 60s:-52.59% 90s:-45.43%
+  "BREAKING: Investors Shift to LizardCoin ...": 1s:-53.13% 3s:-53.45% 5s:-53.47% 7s:-53.45% 10s:-53.31% 20s:-45.48% 30s:-45.51% 60s:-63.66% 90s:-60.61%
+  "BREAKING: Alien Cryptocurrency Leaks on ...": 1s:-49.14% 3s:-51.09% 5s:-51.31% 7s:-51.22% 10s:-51.31% 20s:-63.57% 30s:-63.62% 60s:-60.49% 90s:-64.95%
+  "BREAKING: New Cryptocurrency Inspired by...": 1s:-60.49% 3s:-63.44% 5s:-63.33% 7s:-63.43% 10s:-63.28% 20s:-65.01% 30s:-64.81% 60s:-72.53% 90s:-66.96%
+  "BREAKING: Alien Stock Ticker Found in Ne...": 1s:-66.02% 3s:-66.58% 5s:-66.85% 7s:-66.66% 10s:-66.71% 20s:-72.40% 30s:-72.59% 60s:-67.12% 90s:-72.67%
+  "BREAKING: Local Psychic Predicts Global ...": 1s:-69.04% 3s:-71.40% 5s:-71.53% 7s:-71.46% 10s:-71.37% 20s:-72.46% 30s:-72.54% 60s:-61.26% 90s:-73.82%
+  "BREAKING: Redditors Claim Secret Code Hi...": 1s:-66.19% 3s:-65.31% 5s:-65.15% 7s:-65.04% 10s:-65.01% 20s:-61.31% 30s:-61.25% 60s:-73.68% 90s:-81.95%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-76.82% 3s:-81.53% 5s:-81.60% 7s:-81.64% 10s:-81.70% 20s:-81.77% 30s:-81.87%
+  "BREAKING: New Cryptocurrency Inspired by...":
+
+  --- Summary ---
+  Volatility (std dev % change):
+    1s: 22.84%
+    3s: 23.41%
+    5s: 23.41%
+    7s: 23.42%
+    10s: 23.41%
+    20s: 24.33%
+    30s: 24.20%
+    60s: 23.91%
+    90s: 22.61%
+  Directional Consistency (%% positive):
+    1s: 3.9%
+    3s: 3.9%
+    5s: 3.9%
+    7s: 3.9%
+    10s: 3.9%
+    20s: 4.9%
+    30s: 4.9%
+    60s: 3.9%
+    90s: 2.9%
+  Avg Max Impact Interval: 47.52s
+
+APT:
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-12.14% 3s:-23.33% 5s:-23.21% 7s:-23.50% 10s:-23.80% 20s:-23.55% 30s:-23.93% 60s:-25.73% 90s:-27.39%
+  "BREAKING: Analyst Predicts Market’s Futu...": 1s:-23.80% 3s:-26.79% 5s:-26.37% 7s:-26.50% 10s:-27.35% 20s:-26.62% 30s:-25.73% 60s:-27.39% 90s:-1.58%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:-14.49% 3s:-2.09% 5s:-1.45% 7s:-0.85% 10s:-1.62% 20s:-2.05% 30s:-1.71% 60s:-5.13% 90s:-5.09%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-1.79% 3s:-5.56% 5s:-5.47% 7s:-5.47% 10s:-5.51% 20s:-6.97% 30s:-5.21% 60s:-4.96% 90s:-13.33%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:-4.87% 3s:-13.42% 5s:-13.76% 7s:-14.44% 10s:-14.36% 20s:-14.57% 30s:-13.72% 60s:-7.61% 90s:-14.53%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:-12.39% 3s:-7.69% 5s:-8.63% 7s:-7.86% 10s:-8.33% 20s:-6.92% 30s:-7.61% 60s:-14.70% 90s:-10.43%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:-12.61% 3s:-10.77% 5s:-10.34% 7s:-9.62% 10s:-9.66% 20s:-10.81% 30s:-10.85% 60s:-3.59% 90s:-5.38%
+  "BREAKING: Local Man Claims to Have Found...": 1s:-10.21% 3s:-4.44% 5s:-6.07% 7s:-5.04% 10s:-4.44% 20s:-4.49% 30s:-3.85% 60s:-5.43% 90s:-3.25%
+  "BREAKING: Investors Bet Big on Cryptocur...": 1s:-4.70% 3s:-4.44% 5s:-3.97% 7s:-3.93% 10s:-3.72% 20s:-2.91% 30s:-3.42% 60s:-29.19% 90s:-28.80%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:-16.50% 3s:-29.91% 5s:-29.79% 7s:-30.13% 10s:-30.04% 20s:-29.53% 30s:-29.15% 60s:-28.80% 90s:-31.79%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:-29.23% 3s:-31.54% 5s:-31.79% 7s:-31.75% 10s:-31.11% 20s:-33.03% 30s:-31.71% 60s:-10.98% 90s:-11.11%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-22.31% 3s:-10.47% 5s:-10.85% 7s:-11.37% 10s:-10.43% 20s:-10.85% 30s:-10.94% 60s:-10.98% 90s:-25.60%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-10.60% 3s:-24.49% 5s:-24.10% 7s:-25.04% 10s:-24.70% 20s:-25.13% 30s:-25.56% 60s:-27.48% 90s:-27.44%
+  "BREAKING: Investors Turn to ‘GhostCurren...": 1s:-25.68% 3s:-28.50% 5s:-28.16% 7s:-28.93% 10s:-28.16% 20s:-27.78% 30s:-27.61% 60s:-27.69% 90s:-16.58%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-18.03% 3s:-16.20% 5s:-16.41% 7s:-15.73% 10s:-16.50% 20s:-16.92% 30s:-17.05% 60s:-7.05% 90s:-7.35%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-9.02% 3s:-6.67% 5s:-6.20% 7s:-7.99% 10s:-7.26% 20s:-7.91% 30s:-7.01% 60s:-7.22% 90s:-16.07%
+  "BREAKING: Pyramids Decoded—Cryptocurrenc...": 1s:-11.28% 3s:-15.04% 5s:-15.64% 7s:-15.73% 10s:-14.79% 20s:-15.38% 30s:-15.77% 60s:-28.46% 90s:-28.50%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-26.88% 3s:-28.46% 5s:-28.38% 7s:-28.46% 10s:-27.95% 20s:-27.74% 30s:-28.63% 60s:-28.68% 90s:-7.69%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-15.68% 3s:-7.52% 5s:-8.16% 7s:-8.25% 10s:-8.59% 20s:-6.88% 30s:-7.44% 60s:-13.21% 90s:-13.21%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:-12.86% 3s:-13.80% 5s:-13.80% 7s:-13.68% 10s:-14.62% 20s:-12.39% 30s:-13.08% 60s:-13.12% 90s:-14.27%
+  "BREAKING: New MemeCoin Called ‘ToTheMoon...": 1s:-13.42% 3s:-13.85% 5s:-13.08% 7s:-13.33% 10s:-12.91% 20s:-14.49% 30s:-14.36% 60s:-20.26% 90s:-20.47%
+  "BREAKING: Expert Predicts Market Crash D...": 1s:-15.21% 3s:-22.14% 5s:-20.64% 7s:-20.51% 10s:-20.60% 20s:-20.17% 30s:-20.30% 60s:-20.73% 90s:-21.54%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:-20.73% 3s:-21.88% 5s:-22.35% 7s:-21.67% 10s:-21.92% 20s:-22.65% 30s:-21.11% 60s:-4.44% 90s:-4.40%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:-20.56% 3s:-3.76% 5s:-4.10% 7s:-4.44% 10s:-4.70% 20s:-5.56% 30s:-4.74% 60s:-4.32% 90s:-9.57%
+  "BREAKING: Secret Billionaire Society Con...": 1s:-6.50% 3s:-9.87% 5s:-9.74% 7s:-9.53% 10s:-9.19% 20s:-10.47% 30s:-9.32% 60s:-17.86% 90s:-13.68%
+  "BREAKING: Aliens Prefer Ethereum, Says ‘...": 1s:-9.62% 3s:-18.50% 5s:-18.63% 7s:-19.02% 10s:-17.74% 20s:-17.86% 30s:-16.24% 60s:-13.55% 90s:-16.15%
+  "BREAKING: The Yeti Is the New Hot Stock ...": 1s:-13.42% 3s:-14.32% 5s:-14.79% 7s:-15.68% 10s:-15.34% 20s:-16.58% 30s:-15.73% 60s:-11.88% 90s:-11.03%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:-14.91% 3s:-11.79% 5s:-11.71% 7s:-12.18% 10s:-11.97% 20s:-10.85% 30s:-11.97% 60s:-11.03% 90s:+3.85%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:+1.92% 3s:+4.62% 5s:+3.93% 7s:+4.10% 10s:+4.44% 20s:+3.16% 30s:+3.85% 60s:-1.07% 90s:-0.94%
+  "BREAKING: Financial Experts Say the Stoc...": 1s:+3.76% 3s:-1.07% 5s:-0.60% 7s:-0.09% 10s:-0.68% 20s:-0.56% 30s:-0.98% 60s:-0.90% 90s:-21.45%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-19.32% 3s:-22.39% 5s:-22.35% 7s:-22.69% 10s:-22.44% 20s:-22.95% 30s:-21.58% 60s:-16.97% 90s:-17.09%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:-21.71% 3s:-16.62% 5s:-16.62% 7s:-17.44% 10s:-16.75% 20s:-16.88% 30s:-16.97% 60s:-17.35% 90s:-22.31%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-17.26% 3s:-23.25% 5s:-23.50% 7s:-23.16% 10s:-22.91% 20s:-22.74% 30s:-22.56% 60s:-2.86% 90s:-3.16%
+  "BREAKING: Investor Makes First Million T...": 1s:-12.69% 3s:-3.03% 5s:-2.78% 7s:-2.39% 10s:-3.46% 20s:-3.97% 30s:-2.82% 60s:-3.42% 90s:-20.68%
+  "BREAKING: Pyramids Decoded—Cryptocurrenc...": 1s:-10.94% 3s:-20.00% 5s:-20.00% 7s:-19.70% 10s:-19.91% 20s:-20.68% 30s:-20.68% 60s:+5.90% 90s:+5.81%
+  "BREAKING: MemeCoin Based on Ancient Rune...": 1s:-21.62% 3s:+5.26% 5s:+5.21% 7s:+5.56% 10s:+6.24% 20s:+6.24% 30s:+5.73% 60s:+5.64% 90s:-10.04%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:+5.81% 3s:-11.03% 5s:-11.50% 7s:-10.47% 10s:-10.26% 20s:-9.49% 30s:-10.00% 60s:-11.07% 90s:-12.56%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-10.26% 3s:-11.54% 5s:-11.28% 7s:-10.98% 10s:-10.90% 20s:-10.85% 30s:-10.90% 60s:-12.52% 90s:-14.62%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-13.29% 3s:-14.19% 5s:-13.29% 7s:-14.32% 10s:-13.42% 20s:-14.87% 30s:-14.62% 60s:-13.25% 90s:-13.29%
+  "BREAKING: Hedge Fund Invests in ‘GhostCo...": 1s:-13.50% 3s:-12.56% 5s:-12.56% 7s:-12.78% 10s:-12.99% 20s:-12.44% 30s:-13.21% 60s:-12.91% 90s:-13.68%
+  "BREAKING: Time Traveler Advises Investor...": 1s:-13.63% 3s:-13.68% 5s:-13.38% 7s:-13.63% 10s:-14.49% 20s:-14.57% 30s:-13.68% 60s:-14.40% 90s:-14.53%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-13.76% 3s:-13.85% 5s:-14.36% 7s:-13.59% 10s:-13.85% 20s:-14.74% 30s:-14.27% 60s:-14.62% 90s:-14.36%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:-14.70% 3s:-13.97% 5s:-13.33% 7s:-13.08% 10s:-14.27% 20s:-14.62% 30s:-14.19% 60s:-29.36% 90s:-29.32%
+  "BREAKING: Twitter Predicts That Cryptocu...": 1s:-14.19% 3s:-28.55% 5s:-28.97% 7s:-28.89% 10s:-28.59% 20s:-28.89% 30s:-29.10% 60s:-29.57% 90s:-10.04%
+  "BREAKING: Twitter User Claims ‘SpaceTime...": 1s:-12.31% 3s:-9.23% 5s:-9.02% 7s:-9.27% 10s:-10.56% 20s:-9.27% 30s:-10.00% 60s:-7.05% 90s:-15.21%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:-8.25% 3s:-8.46% 5s:-8.38% 7s:-8.63% 10s:-7.95% 20s:-8.12% 30s:-7.09% 60s:-15.21% 90s:-10.47%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:-13.42% 3s:-11.58% 5s:-10.94% 7s:-11.11% 10s:-10.09% 20s:-10.17% 30s:-10.43% 60s:+8.12% 90s:+8.46%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-5.94% 3s:+8.38% 5s:+7.86% 7s:+7.14% 10s:+7.35% 20s:+6.92% 30s:+8.03% 60s:+8.33% 90s:-23.89%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-5.51% 3s:-23.16% 5s:-23.42% 7s:-23.85% 10s:-23.63% 20s:-23.72% 30s:-23.63% 60s:-8.89% 90s:-7.95%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:-16.41% 3s:-8.68% 5s:-8.29% 7s:-8.33% 10s:-8.68% 20s:-9.15% 30s:-8.89% 60s:-8.03% 90s:-9.83%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-8.72% 3s:-10.17% 5s:-9.83% 7s:-10.26% 10s:-9.57% 20s:-9.06% 30s:-9.66% 60s:-9.49% 90s:-9.49%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-8.80% 3s:-9.19% 5s:-9.87% 7s:-9.91% 10s:-9.70% 20s:-10.04% 30s:-9.36% 60s:-9.40% 90s:-23.33%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:-22.01% 3s:-23.42% 5s:-24.27% 7s:-23.89% 10s:-23.85% 20s:-23.42% 30s:-23.46% 60s:-16.32% 90s:-16.32%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-17.09% 3s:-15.38% 5s:-15.30% 7s:-15.00% 10s:-15.98% 20s:-14.32% 30s:-16.15% 60s:-16.58% 90s:-20.98%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-17.09% 3s:-20.94% 5s:-20.81% 7s:-20.68% 10s:-18.93% 20s:-20.34% 30s:-21.03% 60s:+0.68% 90s:-0.38%
+  "BREAKING: Martians Appear on Reddit, Say...": 1s:-21.24% 3s:-0.43% 5s:-0.64% 7s:-0.04% 10s:+1.20% 20s:+0.64% 30s:+1.24% 60s:-0.64% 90s:-2.52%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-1.54% 3s:-3.08% 5s:-3.33% 7s:-2.61% 10s:-2.99% 20s:-2.74% 30s:-2.26% 60s:-8.72% 90s:-8.25%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-5.04% 3s:-8.29% 5s:-8.21% 7s:-8.03% 10s:-7.86% 20s:-9.02% 30s:-9.15% 60s:-8.16% 90s:-20.85%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-13.80% 3s:-20.68% 5s:-20.64% 7s:-20.56% 10s:-20.94% 20s:-20.47% 30s:-20.56% 60s:-11.92% 90s:-12.31%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:-15.90% 3s:-11.71% 5s:-12.14% 7s:-11.50% 10s:-11.84% 20s:-11.54% 30s:-11.88% 60s:-12.14% 90s:-10.98%
+  "BREAKING: Investors Betting on 'Mind-Con...": 1s:-10.94% 3s:-10.34% 5s:-10.13% 7s:-10.94% 10s:-10.04% 20s:-9.19% 30s:-11.07% 60s:-11.45% 90s:-11.03%
+  "BREAKING: Analysts Say Financial System ...": 1s:-10.81% 3s:-11.37% 5s:-11.15% 7s:-10.68% 10s:-10.81% 20s:-10.00% 30s:-11.37% 60s:-11.03% 90s:-10.85%
+  "BREAKING: Analysts Say Financial System ...": 1s:-11.20% 3s:-11.45% 5s:-11.62% 7s:-11.97% 10s:-11.20% 20s:-11.88% 30s:-10.85% 60s:-19.40% 90s:-19.79%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:-15.64% 3s:-19.57% 5s:-20.34% 7s:-20.64% 10s:-19.32% 20s:-19.70% 30s:-19.53% 60s:-19.74% 90s:-22.48%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-20.64% 3s:-22.74% 5s:-22.95% 7s:-22.52% 10s:-22.65% 20s:-22.48% 30s:-22.26% 60s:-26.75% 90s:-14.62%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-22.09% 3s:-25.21% 5s:-25.64% 7s:-26.07% 10s:-26.11% 20s:-25.47% 30s:-26.75% 60s:-14.96% 90s:-21.54%
+  "BREAKING: Investors Bet Big on Cryptocur...": 1s:-17.14% 3s:-21.62% 5s:-21.84% 7s:-21.88% 10s:-22.05% 20s:-21.54% 30s:-22.14% 60s:-12.99% 90s:-13.03%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:-21.92% 3s:-13.33% 5s:-12.31% 7s:-13.08% 10s:-12.56% 20s:-12.22% 30s:-13.08% 60s:-12.74% 90s:-20.94%
+  "BREAKING: Secret Crypto Trading Platform...": 1s:-17.56% 3s:-19.49% 5s:-19.66% 7s:-19.91% 10s:-20.09% 20s:-21.11% 30s:-21.20% 60s:-17.69% 90s:-18.76%
+  "BREAKING: Financial Guru Says ‘Bigfoot I...": 1s:-19.96% 3s:-19.83% 5s:-20.00% 7s:-19.36% 10s:-18.68% 20s:-18.93% 30s:-17.78% 60s:-18.68% 90s:-15.04%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:-16.79% 3s:-14.19% 5s:-15.21% 7s:-14.44% 10s:-14.87% 20s:-15.21% 30s:-15.13% 60s:-10.26% 90s:-9.87%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-13.50% 3s:-9.57% 5s:-9.74% 7s:-9.57% 10s:-9.06% 20s:-9.62% 30s:-10.26% 60s:-9.74% 90s:-18.21%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:-13.38% 3s:-18.08% 5s:-18.42% 7s:-17.61% 10s:-18.76% 20s:-18.42% 30s:-18.29% 60s:-29.91% 90s:-29.62%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-23.80% 3s:-29.27% 5s:-28.59% 7s:-28.21% 10s:-29.40% 20s:-29.66% 30s:-29.91% 60s:-29.62% 90s:-11.37%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:-28.68% 3s:-10.73% 5s:-10.77% 7s:-10.60% 10s:-11.07% 20s:-10.56% 30s:-11.41% 60s:-29.10% 90s:-29.40%
+  "﻿BREAKING: UFO Sighted Over Silicon Vall...": 1s:-10.85% 3s:-29.36% 5s:-29.36% 7s:-28.55% 10s:-29.23% 20s:-28.38% 30s:-29.02% 60s:-29.44% 90s:-6.03%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:-16.88% 3s:-4.53% 5s:-4.44% 7s:-4.44% 10s:-5.77% 20s:-5.90% 30s:-5.94% 60s:-22.48% 90s:-22.35%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-13.16% 3s:-22.18% 5s:-21.67% 7s:-21.79% 10s:-21.71% 20s:-21.20% 30s:-22.22% 60s:-22.65% 90s:-17.14%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:-22.69% 3s:-16.92% 5s:-16.84% 7s:-16.32% 10s:-16.37% 20s:-16.15% 30s:-17.22% 60s:-16.07% 90s:-16.67%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-15.85% 3s:-14.70% 5s:-15.47% 7s:-16.07% 10s:-15.30% 20s:-15.04% 30s:-15.94% 60s:-16.45% 90s:-5.68%
+  "BREAKING: Analyst Claims Time Travel Has...": 1s:-13.68% 3s:-6.32% 5s:-6.50% 7s:-5.90% 10s:-5.51% 20s:-5.30% 30s:-5.81% 60s:-3.97% 90s:-3.76%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-6.28% 3s:-3.33% 5s:-3.42% 7s:-3.85% 10s:-4.44% 20s:-3.08% 30s:-4.02% 60s:-3.85% 90s:-15.64%
+  "BREAKING: Conspiracy Theory Says ‘Rich P...": 1s:-4.10% 3s:-15.64% 5s:-15.85% 7s:-16.15% 10s:-15.64% 20s:-15.90% 30s:-15.64% 60s:-29.23% 90s:-29.15%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-15.38% 3s:-30.09% 5s:-29.66% 7s:-29.49% 10s:-29.40% 20s:-29.91% 30s:-29.27% 60s:-29.19% 90s:+14.79%
+  "BREAKING: Elon Tweets About New MemeCoin...": 1s:-11.75% 3s:+14.79% 5s:+15.47% 7s:+14.87% 10s:+14.10% 20s:+14.70% 30s:+15.13% 60s:-17.52% 90s:-14.70%
+  "BREAKING: Investor Claims to Have Traded...": 1s:+13.93% 3s:-17.69% 5s:-16.67% 7s:-16.50% 10s:-17.05% 20s:-17.78% 30s:-16.07% 60s:-14.62% 90s:-12.22%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-13.55% 3s:-12.18% 5s:-11.67% 7s:-11.84% 10s:-11.75% 20s:-12.05% 30s:-11.88% 60s:-11.20% 90s:-12.31%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:-11.32% 3s:-11.54% 5s:-11.37% 7s:-11.41% 10s:-10.56% 20s:-11.58% 30s:-11.28% 60s:-12.31% 90s:-24.70%
+  "BREAKING: Alien-Inspired Blockchain Tech...": 1s:-12.48% 3s:-23.97% 5s:-23.72% 7s:-23.80% 10s:-23.85% 20s:-23.25% 30s:-24.53% 60s:-8.33% 90s:-8.12%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-17.05% 3s:-9.70% 5s:-9.74% 7s:-9.19% 10s:-8.25% 20s:-9.44% 30s:-8.29% 60s:-8.16% 90s:-19.83%
+  "BREAKING: Analyst Claims Time Travel Has...": 1s:-12.52% 3s:-17.69% 5s:-18.80% 7s:-19.19% 10s:-19.66% 20s:-18.21% 30s:-19.74% 60s:-26.67% 90s:-25.17%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:-19.40% 3s:-25.38% 5s:-25.38% 7s:-25.30% 10s:-25.21% 20s:-25.90% 30s:-26.54% 60s:-25.21% 90s:-15.30%
+  "BREAKING: Alien Cryptocurrency Leaks on ...": 1s:-19.96% 3s:-14.49% 5s:-13.33% 7s:-14.10% 10s:-14.40% 20s:-15.00% 30s:-15.30% 60s:-4.79% 90s:-4.70%
+  "BREAKING: New MemeCoin Called ‘ToTheMoon...": 1s:-10.81% 3s:-5.38% 5s:-5.21% 7s:-4.70% 10s:-3.33% 20s:-3.59% 30s:-4.87% 60s:-4.62% 90s:-11.54%
+  "BREAKING: Time Traveler Advises Investor...": 1s:-8.55% 3s:-11.50% 5s:-12.48% 7s:-12.31% 10s:-11.67% 20s:-12.09% 30s:-11.24% 60s:-33.38% 90s:-33.21%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:-20.81% 3s:-32.35% 5s:-33.38% 7s:-33.68% 10s:-33.16% 20s:-32.82% 30s:-33.42% 60s:-33.08% 90s:-15.38%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:-32.48% 3s:-15.38% 5s:-15.09% 7s:-15.81% 10s:-15.60% 20s:-16.15% 30s:-15.38% 60s:-10.64% 90s:-9.83%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:-14.40% 3s:-9.70% 5s:-9.57% 7s:-9.74% 10s:-10.00% 20s:-10.56% 30s:-10.68% 60s:-9.83% 90s:-1.03%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-6.41% 3s:-1.84% 5s:-1.07% 7s:-1.97% 10s:-1.41% 20s:-1.88% 30s:-1.07% 60s:-17.61% 90s:-18.03%
+  "BREAKING: Investors Use Quantum Computin...": 1s:-1.11% 3s:-17.69% 5s:-17.91% 7s:-18.89% 10s:-17.78% 20s:-17.69% 30s:-17.78% 60s:-17.86% 90s:-30.51%
+  "BREAKING: Investor Claims to Have Found ...": 1s:-23.08% 3s:-28.97% 5s:-29.49% 7s:-29.66% 10s:-29.32% 20s:-29.96% 30s:-30.60% 60s:-12.56% 90s:-11.54%
+  "BREAKING: Alien Investors Could Be Behin...": 1s:-9.02% 3s:-12.48% 5s:-12.56% 7s:-12.82% 10s:-11.88% 20s:-11.97% 30s:-12.91% 60s:-11.45% 90s:-17.82%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-14.62% 3s:-17.78% 5s:-17.78% 7s:-17.44% 10s:-18.29% 20s:-18.33% 30s:-17.82% 60s:-16.24% 90s:-15.98%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-17.91% 3s:-15.47% 5s:-16.07% 7s:-16.54% 10s:-16.37% 20s:-15.21% 30s:-16.32% 60s:-15.85% 90s:-6.20%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:-15.56% 3s:-6.54% 5s:-5.85% 7s:-5.77% 10s:-6.07% 20s:-6.32% 30s:-5.98% 60s:-21.88% 90s:-14.62%
+  "BREAKING: Stock Prices Expected to Rise ...": 1s:-13.80% 3s:-21.62% 5s:-21.11% 7s:-20.68% 10s:-21.54% 20s:-21.79% 30s:-21.84% 60s:-14.79% 90s:-23.16%
+  "BREAKING: Investor Claims UFO Technology...": 1s:-17.86% 3s:-23.16% 5s:-23.42% 7s:-24.10% 10s:-23.72% 20s:-23.08% 30s:-22.82% 60s:-16.75% 90s:-17.09%
+  "BREAKING: New Cryptocurrency Inspired by...": 1s:-23.16% 3s:-16.15% 5s:-15.43% 7s:-15.21% 10s:-15.81% 20s:-16.58% 30s:-16.75% 60s:-17.09% 90s:-16.75%
+  "BREAKING: Analyst Predicts Stock Market ...": 1s:-17.01% 3s:-17.09% 5s:-17.18% 7s:-17.44% 10s:-17.78% 20s:-16.92% 30s:-17.14% 60s:-32.61% 90s:-33.12%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-21.11% 3s:-32.56% 5s:-31.97% 7s:-32.14% 10s:-33.42% 20s:-32.14% 30s:-32.86% 60s:-33.16% 90s:-20.00%
+  "BREAKING: Investors Buy Into ‘HologramCo...": 1s:-27.65% 3s:-21.03% 5s:-21.15% 7s:-20.51% 10s:-20.26% 20s:-19.83% 30s:-19.91% 60s:-13.42% 90s:-13.50%
+  "BREAKING: Expert Predicts Market Crash D...": 1s:-20.17% 3s:-14.40% 5s:-15.21% 7s:-14.44% 10s:-14.53% 20s:-14.02% 30s:-13.59% 60s:-13.42% 90s:-1.03%
+  "BREAKING: MemeCoin Based on Ancient Rune...": 1s:-7.31% 3s:-1.37% 5s:-1.28% 7s:-0.30% 10s:-0.85% 20s:-1.24% 30s:-1.03% 60s:-19.06% 90s:-19.74%
+  "BREAKING: Analysts Say Financial System ...": 1s:-0.85% 3s:-18.89% 5s:-18.38% 7s:-18.72% 10s:-18.97% 20s:-19.15% 30s:-19.15% 60s:-19.79% 90s:+0.43%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-9.15% 3s:+0.34% 5s:-0.21% 7s:+0.64% 10s:+0.77% 20s:+1.45% 30s:+0.43% 60s:-4.44% 90s:-3.42%
+  "BREAKING: Analysts Say Financial System ...": 1s:-1.20% 3s:-5.51% 5s:-5.73% 7s:-5.47% 10s:-5.81% 20s:-4.49% 30s:-4.36% 60s:-3.42% 90s:-19.83%
+  "BREAKING: Analyst Claims That the Stock ...": 1s:-11.50% 3s:-19.32% 5s:-20.60% 7s:-19.96% 10s:-20.26% 20s:-19.49% 30s:-20.04% 60s:-9.49% 90s:-9.66%
+  "BREAKING: Local Investor Claims to Have ...": 1s:-20.00% 3s:-9.06% 5s:-9.91% 7s:-9.32% 10s:-8.63% 20s:-9.74% 30s:-9.53% 60s:-9.79% 90s:-11.54%
+  "BREAKING: MemeCoin Based on Famous Inter...": 1s:-10.00% 3s:-10.51% 5s:-10.85% 7s:-11.50% 10s:-10.90% 20s:-11.97% 30s:-11.62% 60s:-9.27% 90s:-9.23%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:-12.22% 3s:-10.00% 5s:-9.74% 7s:-8.85% 10s:-9.44% 20s:-8.93% 30s:-9.23% 60s:-9.23% 90s:-26.88%
+  "BREAKING: Time Traveler Advises Investor...": 1s:-17.61% 3s:-26.75% 5s:-25.13% 7s:-25.98% 10s:-25.81% 20s:-25.73% 30s:-26.50% 60s:-3.85% 90s:-3.63%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:-21.32% 3s:-4.53% 5s:-4.27% 7s:-4.66% 10s:-4.15% 20s:-4.10% 30s:-3.93% 60s:-3.50% 90s:+3.85%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:+0.68% 3s:+4.10% 5s:+3.93% 7s:+3.08% 10s:+3.80% 20s:+4.70% 30s:+3.68% 60s:-11.71% 90s:-11.84%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:+3.42% 3s:-11.97% 5s:-12.22% 7s:-12.39% 10s:-12.05% 20s:-12.01% 30s:-11.97% 60s:-11.62% 90s:-11.62%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-11.41% 3s:-11.54% 5s:-11.88% 7s:-11.97% 10s:-12.78% 20s:-11.62% 30s:-11.71% 60s:-16.15% 90s:-15.81%
+  "BREAKING: Secret Billionaire Society Con...": 1s:-11.79% 3s:-17.05% 5s:-17.78% 7s:-17.86% 10s:-18.25% 20s:-17.09% 30s:-16.15% 60s:-15.73% 90s:-10.34%
+  "BREAKING: UFO-Influenced Coin Surges, Ex...": 1s:-12.65% 3s:-10.94% 5s:-10.34% 7s:-9.96% 10s:-9.91% 20s:-10.04% 30s:-11.03% 60s:-16.75% 90s:-16.67%
+  "BREAKING: Analyst Predicts Stock Price M...": 1s:-9.83% 3s:-15.73% 5s:-15.73% 7s:-15.98% 10s:-16.50% 20s:-16.20% 30s:-16.75% 60s:-16.67% 90s:-17.35%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-16.84% 3s:-16.67% 5s:-16.58% 7s:-17.52% 10s:-17.09% 20s:-16.41% 30s:-17.26% 60s:-22.99% 90s:-22.82%
+  "BREAKING: Financial Experts Say the Stoc...": 1s:-19.91% 3s:-23.50% 5s:-23.59% 7s:-24.10% 10s:-23.59% 20s:-24.06% 30s:-22.99% 60s:-22.82% 90s:-20.85%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:-21.97% 3s:-20.00% 5s:-19.83% 7s:-20.17% 10s:-19.70% 20s:-19.87% 30s:-20.94% 60s:-22.31% 90s:-21.75%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-21.50% 3s:-22.74% 5s:-22.56% 7s:-21.71% 10s:-22.26% 20s:-22.31% 30s:-22.18% 60s:-21.97% 90s:-2.14%
+  "BREAKING: Investors Turn to ‘GhostCurren...": 1s:-22.44% 3s:-1.75% 5s:-1.97% 7s:-2.05% 10s:-2.61% 20s:-3.03% 30s:-1.97% 60s:-19.74% 90s:-18.68%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-2.22% 3s:-18.80% 5s:-18.89% 7s:-18.97% 10s:-18.72% 20s:-19.57% 30s:-19.66% 60s:-19.15% 90s:-9.83%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-13.72% 3s:-9.79% 5s:-9.57% 7s:-9.32% 10s:-9.49% 20s:-9.19% 30s:-9.79% 60s:+0.13% 90s:+0.98%
+  "BREAKING: Man On Twitter Claims He Can P...": 1s:-7.22% 3s:+0.85% 5s:+0.38% 7s:+0.30% 10s:+0.60% 20s:+0.94% 30s:+0.17% 60s:+1.07% 90s:-17.61%
+  "BREAKING: Cryptocurrency Based on Time-T...": 1s:-3.08% 3s:-17.61% 5s:-17.95% 7s:-17.65% 10s:-18.25% 20s:-18.38% 30s:-17.22% 60s:+4.36% 90s:+3.16%
+  "BREAKING: Twitter User Claims ‘SpaceTime...": 1s:-5.98% 3s:+4.27% 5s:+4.15% 7s:+4.19% 10s:+3.85% 20s:+3.76% 30s:+4.44% 60s:+3.29% 90s:-16.62%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:-0.47% 3s:-15.98% 5s:-16.15% 7s:-15.81% 10s:-15.81% 20s:-16.92% 30s:-16.45% 60s:-18.72% 90s:-18.16%
+  "BREAKING: Analyst Predicts Stock Price M...": 1s:-16.67% 3s:-19.32% 5s:-19.79% 7s:-19.15% 10s:-18.68% 20s:-19.74% 30s:-18.72% 60s:-18.03% 90s:-34.36%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:-24.70% 3s:-32.65% 5s:-33.08% 7s:-33.21% 10s:-33.38% 20s:-33.42% 30s:-34.66% 60s:-22.18% 90s:-22.74%
+  "BREAKING: 10,000-Year-Old Artifact Found...": 1s:-29.79% 3s:-23.29% 5s:-23.76% 7s:-25.13% 10s:-24.32% 20s:-22.78% 30s:-22.01% 60s:-22.82% 90s:-12.95%
+  "BREAKING: Shark Tank Contestant Reveals ...": 1s:-22.74% 3s:-13.59% 5s:-13.63% 7s:-12.39% 10s:-12.35% 20s:-13.12% 30s:-12.61% 60s:-22.74% 90s:-24.44%
+  "BREAKING: UFO-Influenced Coin Surges, Ex...": 1s:-15.09% 3s:-23.63% 5s:-24.23% 7s:-24.36% 10s:-24.32% 20s:-24.32% 30s:-22.74% 60s:-24.62% 90s:-10.60%
+  "BREAKING: Investors Use Quantum Computin...": 1s:-18.21% 3s:-11.28% 5s:-10.68% 7s:-10.77% 10s:-11.07% 20s:-10.43% 30s:-10.94% 60s:-0.77% 90s:-15.04%
+  "BREAKING: Alien Stock Ticker Found in Ne...": 1s:-9.06% 3s:-2.65% 5s:-2.39% 7s:-1.84% 10s:-1.97% 20s:-0.73% 30s:-0.77% 60s:-15.09% 90s:-10.85%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:-13.42% 3s:-11.58% 5s:-10.94% 7s:-11.11% 10s:-10.09% 20s:-10.17% 30s:-10.43% 60s:+8.12% 90s:+8.38%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-5.94% 3s:+8.38% 5s:+7.86% 7s:+7.14% 10s:+7.35% 20s:+7.26% 30s:+8.03% 60s:+8.29% 90s:-23.89%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-5.51% 3s:-23.21% 5s:-23.42% 7s:-23.85% 10s:-23.63% 20s:-23.76% 30s:-23.63% 60s:-8.89% 90s:-7.95%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:-16.41% 3s:-8.68% 5s:-8.29% 7s:-8.33% 10s:-8.68% 20s:-9.23% 30s:-9.02% 60s:-8.03% 90s:-9.83%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-8.38% 3s:-10.21% 5s:-9.62% 7s:-10.13% 10s:-9.57% 20s:-9.06% 30s:-9.74% 60s:-9.70% 90s:-9.49%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-9.02% 3s:-9.15% 5s:-9.87% 7s:-9.91% 10s:-9.79% 20s:-10.00% 30s:-9.49% 60s:-9.40% 90s:-23.33%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:-17.14% 3s:-23.55% 5s:-24.10% 7s:-23.93% 10s:-23.85% 20s:-23.33% 30s:-23.33% 60s:-16.50% 90s:-16.32%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-21.58% 3s:-15.21% 5s:-15.30% 7s:-14.70% 10s:-15.98% 20s:-14.32% 30s:-16.24% 60s:-16.58% 90s:-20.98%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-17.74% 3s:-20.94% 5s:-20.81% 7s:-20.68% 10s:-18.93% 20s:-20.34% 30s:-21.03% 60s:+0.68% 90s:-0.38%
+  "BREAKING: Martians Appear on Reddit, Say...": 1s:-21.54% 3s:-0.17% 5s:-0.51% 7s:-0.21% 10s:+1.20% 20s:+0.64% 30s:+0.68% 60s:-0.26% 90s:-2.52%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-1.54% 3s:-2.86% 5s:-3.25% 7s:-2.56% 10s:-2.99% 20s:-2.74% 30s:-2.26% 60s:-8.72% 90s:-8.25%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-6.54% 3s:-8.29% 5s:-8.12% 7s:-7.95% 10s:-7.86% 20s:-9.02% 30s:-8.80% 60s:-8.16% 90s:-20.85%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-13.80% 3s:-20.68% 5s:-20.64% 7s:-20.56% 10s:-20.94% 20s:-20.47% 30s:-20.56% 60s:-11.92% 90s:-12.31%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:-15.90% 3s:-11.71% 5s:-12.14% 7s:-11.50% 10s:-11.84% 20s:-11.54% 30s:-11.88% 60s:-12.14% 90s:-10.94%
+  "BREAKING: Investors Betting on 'Mind-Con...": 1s:-10.77% 3s:-10.30% 5s:-10.09% 7s:-10.94% 10s:-10.04% 20s:-9.19% 30s:-11.03% 60s:-11.37% 90s:-10.81%
+  "BREAKING: Analysts Say Financial System ...": 1s:-11.07% 3s:-11.41% 5s:-11.54% 7s:-10.60% 10s:-10.77% 20s:-9.96% 30s:-11.24% 60s:-10.81% 90s:-11.03%
+  "BREAKING: Analysts Say Financial System ...": 1s:-11.20% 3s:-11.45% 5s:-11.62% 7s:-11.97% 10s:-11.20% 20s:-11.88% 30s:-10.73% 60s:-19.49% 90s:-19.79%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:-14.66% 3s:-19.57% 5s:-20.34% 7s:-20.85% 10s:-19.32% 20s:-19.83% 30s:-19.53% 60s:-19.79% 90s:-22.48%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-20.04% 3s:-22.74% 5s:-22.95% 7s:-22.52% 10s:-22.65% 20s:-22.48% 30s:-22.35% 60s:-26.84% 90s:-14.44%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-22.14% 3s:-25.21% 5s:-25.64% 7s:-26.07% 10s:-26.11% 20s:-25.47% 30s:-26.75% 60s:-14.36% 90s:-4.27%
+  "BREAKING: Investors Invest in 'QuantumCo...": 1s:-12.14% 3s:-5.13% 5s:-5.43% 7s:-4.36% 10s:-4.19% 20s:-3.85% 30s:-5.51% 60s:-27.09% 90s:-27.26%
+  "BREAKING: New Cryptocurrency Launches Ba...": 1s:-10.56% 3s:-28.25% 5s:-28.25% 7s:-27.65% 10s:-27.52% 20s:-27.39% 30s:-27.39% 60s:-27.56% 90s:-23.68%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-27.74% 3s:-24.91% 5s:-25.09% 7s:-23.93% 10s:-24.27% 20s:-24.19% 30s:-23.68% 60s:-15.04% 90s:-14.27%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:-24.02% 3s:-14.74% 5s:-14.10% 7s:-14.40% 10s:-14.32% 20s:-14.44% 30s:-15.04% 60s:-14.40% 90s:-14.70%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-14.79% 3s:-15.13% 5s:-15.13% 7s:-15.30% 10s:-15.21% 20s:-15.04% 30s:-14.57% 60s:-6.37% 90s:-6.15%
+  "BREAKING: Cryptocurrency Based on Time-T...": 1s:-9.79% 3s:-5.30% 5s:-5.56% 7s:-5.94% 10s:-5.56% 20s:-5.68% 30s:-6.24% 60s:-6.28% 90s:-16.32%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:-8.80% 3s:-16.84% 5s:-17.26% 7s:-17.22% 10s:-17.05% 20s:-18.50% 30s:-16.37% 60s:-6.28% 90s:-6.32%
+  "BREAKING: Alien-Inspired Blockchain Tech...": 1s:-14.15% 3s:-6.58% 5s:-6.92% 7s:-7.01% 10s:-6.54% 20s:-7.35% 30s:-6.24% 60s:-6.41% 90s:+2.48%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:-6.45% 3s:+2.56% 5s:+2.44% 7s:+1.79% 10s:+1.92% 20s:+2.26% 30s:+2.22% 60s:-19.57% 90s:-20.09%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:+1.88% 3s:-20.21% 5s:-20.43% 7s:-20.30% 10s:-20.60% 20s:-21.20% 30s:-19.40% 60s:-20.00% 90s:-11.28%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:-12.78% 3s:-10.94% 5s:-10.77% 7s:-10.26% 10s:-10.47% 20s:-10.34% 30s:-11.28% 60s:-27.69% 90s:-27.39%
+  "BREAKING: Man On Twitter Claims He Can P...": 1s:-20.94% 3s:-28.03% 5s:-27.78% 7s:-27.26% 10s:-27.61% 20s:-26.79% 30s:-27.69% 60s:-27.35% 90s:-11.45%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-14.23% 3s:-11.37% 5s:-10.77% 7s:-11.32% 10s:-11.50% 20s:-11.45% 30s:-11.62% 60s:-14.96% 90s:-14.44%
+  "BREAKING: Aliens Prefer Ethereum, Says ‘...": 1s:-12.91% 3s:-14.53% 5s:-14.53% 7s:-15.56% 10s:-15.64% 20s:-15.43% 30s:-15.21% 60s:-14.70% 90s:-28.80%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:-24.91% 3s:-27.18% 5s:-27.18% 7s:-26.45% 10s:-27.35% 20s:-27.31% 30s:-28.55% 60s:-24.10% 90s:-24.70%
+  "BREAKING: Alien Investors Could Be Behin...": 1s:-26.03% 3s:-24.15% 5s:-23.97% 7s:-24.36% 10s:-23.76% 20s:-24.36% 30s:-23.97% 60s:-24.57% 90s:-19.83%
+  "BREAKING: 10,000-Year-Old Artifact Found...": 1s:-22.86% 3s:-20.09% 5s:-19.57% 7s:-18.89% 10s:-18.59% 20s:-19.66% 30s:-20.00% 60s:-13.42% 90s:-10.98%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:-17.65% 3s:-12.74% 5s:-12.91% 7s:-13.25% 10s:-12.78% 20s:-12.09% 30s:-13.42% 60s:-11.28% 90s:-10.09%
+  "BREAKING: Secret Crypto Trading Platform...": 1s:-11.11% 3s:-9.53% 5s:-10.26% 7s:-10.51% 10s:-10.13% 20s:-10.47% 30s:-10.17% 60s:+2.82% 90s:-14.83%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:-4.02% 3s:+1.45% 5s:+1.54% 7s:+0.81% 10s:+0.43% 20s:+1.54% 30s:+2.82% 60s:-14.83% 90s:-7.69%
+  "BREAKING: Secret Society Behind Market M...": 1s:-12.78% 3s:-7.99% 5s:-8.16% 7s:-7.78% 10s:-7.18% 20s:-7.82% 30s:-7.99% 60s:-15.34% 90s:-15.51%
+  "BREAKING: Fortune Teller Claims to Have ...": 1s:-11.75% 3s:-15.90% 5s:-15.56% 7s:-15.30% 10s:-14.19% 20s:-15.30% 30s:-15.30% 60s:-15.51% 90s:-17.61%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-16.07% 3s:-17.74% 5s:-17.74% 7s:-17.05% 10s:-17.44% 20s:-17.26% 30s:-17.35% 60s:-16.37% 90s:-15.00%
+  "BREAKING: Investor Claims to Have Found ...": 1s:-16.45% 3s:-15.38% 5s:-16.20% 7s:-16.24% 10s:-17.09% 20s:-16.62% 30s:-16.24% 60s:-15.04% 90s:-10.21%
+  "BREAKING: Conspiracy Theorists Predict G...": 1s:-13.08% 3s:-10.17% 5s:-9.96% 7s:-9.32% 10s:-10.30% 20s:-9.91% 30s:-10.51% 60s:-16.75% 90s:-18.25%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-15.13% 3s:-19.32% 5s:-18.21% 7s:-18.12% 10s:-18.21% 20s:-18.03% 30s:-16.92% 60s:-18.21% 90s:-11.03%
+  "BREAKING: Secret Society Behind Market M...": 1s:-18.55% 3s:-12.14% 5s:-11.75% 7s:-11.07% 10s:-11.28% 20s:-10.68% 30s:-11.20% 60s:-23.29% 90s:-22.86%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-11.62% 3s:-23.03% 5s:-22.39% 7s:-22.05% 10s:-22.26% 20s:-21.92% 30s:-23.25% 60s:-22.74% 90s:-14.53%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-19.74% 3s:-13.85% 5s:-12.82% 7s:-12.65% 10s:-13.38% 20s:-12.69% 30s:-14.53% 60s:-26.62% 90s:-25.90%
+  "BREAKING: UFO Sighting Coin Inspired by ...": 1s:-20.90% 3s:-26.67% 5s:-27.05% 7s:-27.61% 10s:-26.41% 20s:-25.60% 30s:-26.71% 60s:-25.90% 90s:-13.85%
+  "BREAKING: Investors Buy Into ‘HologramCo...": 1s:-23.76% 3s:-14.44% 5s:-14.06% 7s:-14.19% 10s:-14.70% 20s:-14.74% 30s:-14.19% 60s:-14.87% 90s:-13.12%
+  "BREAKING: Conspiracy Theorist Claims to ...": 1s:-14.27% 3s:-13.08% 5s:-13.03% 7s:-13.08% 10s:-13.16% 20s:-13.72% 30s:-14.87% 60s:-13.03% 90s:-26.67%
+  "BREAKING: Investors Shift to LizardCoin ...": 1s:-12.99% 3s:-27.48% 5s:-27.65% 7s:-26.75% 10s:-26.58% 20s:-27.86% 30s:-26.71% 60s:-7.22% 90s:-8.12%
+  "BREAKING: Alien Cryptocurrency Leaks on ...": 1s:-9.49% 3s:-6.41% 5s:-6.32% 7s:-7.05% 10s:-6.92% 20s:-6.92% 30s:-7.09% 60s:-7.95% 90s:-24.70%
+  "BREAKING: New Cryptocurrency Inspired by...": 1s:-7.95% 3s:-25.60% 5s:-26.58% 7s:-26.03% 10s:-25.47% 20s:-25.56% 30s:-24.79% 60s:-21.71% 90s:-21.62%
+  "BREAKING: Alien Stock Ticker Found in Ne...": 1s:-22.69% 3s:-21.88% 5s:-21.97% 7s:-21.79% 10s:-22.35% 20s:-22.05% 30s:-22.01% 60s:-21.88% 90s:-1.07%
+  "BREAKING: Local Psychic Predicts Global ...": 1s:-9.02% 3s:-0.09% 5s:-0.77% 7s:-0.60% 10s:-0.51% 20s:-0.60% 30s:-1.11% 60s:-6.15% 90s:-7.18%
+  "BREAKING: Redditors Claim Secret Code Hi...": 1s:-4.87% 3s:-6.92% 5s:-6.45% 7s:-5.64% 10s:-5.73% 20s:-6.71% 30s:-6.24% 60s:-7.14% 90s:-14.40%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-6.97% 3s:-15.47% 5s:-14.62% 7s:-13.80% 10s:-15.09% 20s:-14.96% 30s:-14.10%
+  "BREAKING: New Cryptocurrency Inspired by...":
+
+  --- Summary ---
+  Volatility (std dev % change):
+    1s: 7.22%
+    3s: 8.81%
+    5s: 8.81%
+    7s: 8.82%
+    10s: 8.83%
+    20s: 8.83%
+    30s: 8.89%
+    60s: 9.10%
+    90s: 8.63%
+  Directional Consistency (%% positive):
+    1s: 3.4%
+    3s: 5.4%
+    5s: 4.9%
+    7s: 5.4%
+    10s: 6.3%
+    20s: 6.3%
+    30s: 6.3%
+    60s: 6.4%
+    90s: 4.9%
+  Avg Max Impact Interval: 40.55s
+
+MKJ:
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-4.43% 3s:-23.37% 5s:-23.41% 7s:-23.37% 10s:-23.63% 20s:-23.20% 30s:-23.41% 60s:-27.89% 90s:-27.89%
+  "BREAKING: Analyst Predicts Market’s Futu...": 1s:-25.20% 3s:-27.76% 5s:-27.50% 7s:-28.06% 10s:-27.98% 20s:-27.89% 30s:-27.89% 60s:-27.98% 90s:-15.99%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:-25.02% 3s:-16.64% 5s:-16.59% 7s:-16.51% 10s:-16.33% 20s:-16.07% 30s:-16.07% 60s:+2.56% 90s:+2.78%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-11.56% 3s:+3.17% 5s:+3.87% 7s:+3.21% 10s:+2.87% 20s:+2.95% 30s:+2.61% 60s:+2.61% 90s:+2.95%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:+2.26% 3s:+2.35% 5s:+3.56% 7s:+3.30% 10s:+2.30% 20s:+4.43% 30s:+3.17% 60s:+10.56% 90s:-12.64%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:+3.26% 3s:+9.56% 5s:+9.38% 7s:+9.64% 10s:+9.56% 20s:+10.34% 30s:+10.69% 60s:-12.51% 90s:+1.74%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:-6.13% 3s:+1.91% 5s:+1.39% 7s:+1.48% 10s:+1.74% 20s:+1.74% 30s:+0.78% 60s:-24.67% 90s:-24.93%
+  "BREAKING: Local Man Claims to Have Found...": 1s:-10.60% 3s:-25.28% 5s:-25.28% 7s:-24.67% 10s:-25.46% 20s:-24.76% 30s:-24.93% 60s:-24.85% 90s:-18.07%
+  "BREAKING: Investors Bet Big on Cryptocur...": 1s:-24.07% 3s:-17.90% 5s:-18.25% 7s:-18.29% 10s:-18.38% 20s:-18.68% 30s:-17.90% 60s:-5.95% 90s:-4.78%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:-14.77% 3s:-4.87% 5s:-5.21% 7s:-5.30% 10s:-4.87% 20s:-5.04% 30s:-5.73% 60s:-4.69% 90s:-11.60%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:-7.82% 3s:-11.69% 5s:-12.03% 7s:-11.90% 10s:-11.29% 20s:-11.90% 30s:-12.08% 60s:-16.25% 90s:-15.25%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-13.12% 3s:-15.55% 5s:-16.16% 7s:-15.29% 10s:-16.38% 20s:-16.77% 30s:-16.12% 60s:-15.20% 90s:-21.11%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-17.25% 3s:-19.50% 5s:-19.81% 7s:-20.16% 10s:-18.94% 20s:-20.68% 30s:-20.85% 60s:-22.28% 90s:-21.98%
+  "BREAKING: Investors Turn to ‘GhostCurren...": 1s:-21.29% 3s:-23.07% 5s:-23.02% 7s:-23.33% 10s:-23.11% 20s:-23.07% 30s:-22.28% 60s:-21.98% 90s:-19.64%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-20.11% 3s:-19.85% 5s:-19.11% 7s:-19.98% 10s:-19.42% 20s:-19.33% 30s:-19.68% 60s:-23.54% 90s:-22.11%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-20.59% 3s:-23.37% 5s:-22.81% 7s:-23.02% 10s:-22.94% 20s:-23.50% 30s:-23.41% 60s:-22.07% 90s:-14.60%
+  "BREAKING: Pyramids Decoded—Cryptocurrenc...": 1s:-22.50% 3s:-15.46% 5s:-14.94% 7s:-15.38% 10s:-15.68% 20s:-15.46% 30s:-14.73% 60s:-16.46% 90s:-16.25%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-14.99% 3s:-16.42% 5s:-16.94% 7s:-17.68% 10s:-16.99% 20s:-17.42% 30s:-16.42% 60s:-16.20% 90s:-21.81%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-18.07% 3s:-19.77% 5s:-20.59% 7s:-20.46% 10s:-20.85% 20s:-21.29% 30s:-21.59% 60s:-8.08% 90s:-7.38%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:-14.64% 3s:-6.95% 5s:-7.30% 7s:-7.69% 10s:-7.12% 20s:-7.38% 30s:-7.95% 60s:-7.52% 90s:-9.12%
+  "BREAKING: New MemeCoin Called ‘ToTheMoon...": 1s:-7.47% 3s:-9.30% 5s:-9.30% 7s:-9.82% 10s:-9.73% 20s:-10.30% 30s:-9.25% 60s:-8.69% 90s:-8.91%
+  "BREAKING: Expert Predicts Market Crash D...": 1s:-8.86% 3s:-9.21% 5s:-9.21% 7s:-8.77% 10s:-8.77% 20s:-9.21% 30s:-8.69% 60s:-8.95% 90s:-20.24%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:-9.04% 3s:-20.07% 5s:-19.72% 7s:-19.72% 10s:-19.03% 20s:-19.24% 30s:-20.07% 60s:-10.34% 90s:-12.34%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:-18.16% 3s:-11.90% 5s:-10.86% 7s:-11.69% 10s:-11.47% 20s:-11.16% 30s:-10.34% 60s:-12.38% 90s:-18.07%
+  "BREAKING: Secret Billionaire Society Con...": 1s:-11.73% 3s:-18.94% 5s:-18.98% 7s:-19.37% 10s:-19.24% 20s:-19.46% 30s:-18.42% 60s:-1.26% 90s:-11.86%
+  "BREAKING: Aliens Prefer Ethereum, Says ‘...": 1s:-9.82% 3s:-1.65% 5s:-1.22% 7s:-1.22% 10s:-1.00% 20s:-2.61% 30s:-1.22% 60s:-11.90% 90s:-27.85%
+  "BREAKING: The Yeti Is the New Hot Stock ...": 1s:-16.46% 3s:-27.50% 5s:-27.11% 7s:-27.54% 10s:-28.11% 20s:-27.41% 30s:-27.72% 60s:-16.94% 90s:-17.25%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:-22.94% 3s:-17.94% 5s:-17.38% 7s:-17.77% 10s:-18.29% 20s:-17.55% 30s:-17.12% 60s:-17.29% 90s:-14.94%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-17.16% 3s:-16.20% 5s:-16.68% 7s:-16.77% 10s:-17.68% 20s:-16.59% 30s:-15.03% 60s:-4.47% 90s:-3.30%
+  "BREAKING: Financial Experts Say the Stoc...": 1s:-9.17% 3s:-3.43% 5s:-4.47% 7s:-4.13% 10s:-4.17% 20s:-4.74% 30s:-4.00% 60s:-3.43% 90s:-12.42%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-7.73% 3s:-12.60% 5s:-13.64% 7s:-13.47% 10s:-13.03% 20s:-13.51% 30s:-12.73% 60s:-9.30% 90s:-8.91%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:-12.60% 3s:-8.77% 5s:-8.95% 7s:-8.91% 10s:-9.90% 20s:-9.30% 30s:-9.30% 60s:-8.91% 90s:+3.30%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-2.48% 3s:+3.21% 5s:+3.56% 7s:+3.65% 10s:+3.26% 20s:+3.91% 30s:+3.21% 60s:-1.56% 90s:-2.13%
+  "BREAKING: Investor Makes First Million T...": 1s:+1.61% 3s:-1.52% 5s:-1.65% 7s:-0.78% 10s:-1.13% 20s:-1.74% 30s:-1.56% 60s:-2.00% 90s:-18.94%
+  "BREAKING: Pyramids Decoded—Cryptocurrenc...": 1s:-2.43% 3s:-19.72% 5s:-18.77% 7s:-18.33% 10s:-18.68% 20s:-18.77% 30s:-19.11% 60s:-9.56% 90s:-9.86%
+  "BREAKING: MemeCoin Based on Ancient Rune...": 1s:-14.42% 3s:-9.82% 5s:-10.17% 7s:-10.30% 10s:-10.12% 20s:-10.03% 30s:-9.56% 60s:-9.64% 90s:-30.19%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:-17.72% 3s:-30.67% 5s:-30.93% 7s:-30.89% 10s:-30.76% 20s:-31.41% 30s:-30.15% 60s:-21.37% 90s:-19.72%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-25.50% 3s:-20.68% 5s:-21.37% 7s:-20.89% 10s:-21.37% 20s:-21.37% 30s:-21.50% 60s:-19.81% 90s:-4.60%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-12.21% 3s:-3.48% 5s:-3.65% 7s:-3.21% 10s:-4.43% 20s:-3.91% 30s:-4.21% 60s:-6.69% 90s:-5.95%
+  "BREAKING: Hedge Fund Invests in ‘GhostCo...": 1s:-4.95% 3s:-6.08% 5s:-6.56% 7s:-5.73% 10s:-4.60% 20s:-6.39% 30s:-6.65% 60s:-6.17% 90s:-4.69%
+  "BREAKING: Time Traveler Advises Investor...": 1s:-6.08% 3s:-5.21% 5s:-4.08% 7s:-4.17% 10s:-5.21% 20s:-4.47% 30s:-4.69% 60s:-15.03% 90s:-14.68%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-6.86% 3s:-15.07% 5s:-14.64% 7s:-14.77% 10s:-15.68% 20s:-15.81% 30s:-14.99% 60s:-14.60% 90s:-3.74%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:-9.56% 3s:-3.34% 5s:-3.74% 7s:-4.30% 10s:-4.43% 20s:-4.60% 30s:-3.82% 60s:-13.64% 90s:-14.25%
+  "BREAKING: Twitter Predicts That Cryptocu...": 1s:-10.34% 3s:-15.68% 5s:-15.16% 7s:-14.68% 10s:-14.64% 20s:-13.99% 30s:-13.55% 60s:-14.25% 90s:-22.81%
+  "BREAKING: Twitter User Claims ‘SpaceTime...": 1s:-14.34% 3s:-21.89% 5s:-22.59% 7s:-22.28% 10s:-22.76% 20s:-22.59% 30s:-22.76% 60s:-2.91% 90s:-13.21%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:-23.11% 3s:-3.69% 5s:-3.65% 7s:-2.82% 10s:-2.65% 20s:-3.91% 30s:-2.95% 60s:-13.34% 90s:-7.82%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:-11.16% 3s:-8.38% 5s:-8.95% 7s:-8.91% 10s:-8.25% 20s:-8.12% 30s:-7.82% 60s:-6.73% 90s:-7.30%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-7.73% 3s:-7.21% 5s:-7.21% 7s:-6.17% 10s:-6.34% 20s:-6.86% 30s:-6.60% 60s:-7.17% 90s:-15.07%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-10.60% 3s:-15.90% 5s:-15.73% 7s:-15.73% 10s:-14.81% 20s:-15.73% 30s:-14.94% 60s:-13.60% 90s:-14.60%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:-14.55% 3s:-13.64% 5s:-13.55% 7s:-13.25% 10s:-14.12% 20s:-14.29% 30s:-13.47% 60s:-14.60% 90s:-11.25%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-13.60% 3s:-11.12% 5s:-11.29% 7s:-10.69% 10s:-10.82% 20s:-11.99% 30s:-11.64% 60s:-5.13% 90s:-6.08%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-10.90% 3s:-6.21% 5s:-6.34% 7s:-6.52% 10s:-6.34% 20s:-5.39% 30s:-5.13% 60s:-6.08% 90s:-7.04%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:-5.78% 3s:-6.17% 5s:-6.78% 7s:-6.56% 10s:-6.52% 20s:-6.08% 30s:-6.91% 60s:-5.73% 90s:-6.08%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-6.39% 3s:-6.13% 5s:-5.73% 7s:-6.26% 10s:-5.91% 20s:-4.87% 30s:-5.73% 60s:-5.99% 90s:-29.37%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-12.03% 3s:-30.80% 5s:-30.15% 7s:-29.63% 10s:-29.37% 20s:-29.71% 30s:-29.63% 60s:-18.29% 90s:-17.72%
+  "BREAKING: Martians Appear on Reddit, Say...": 1s:-23.37% 3s:-17.81% 5s:-18.81% 7s:-17.81% 10s:-18.55% 20s:-18.42% 30s:-18.33% 60s:-17.55% 90s:-11.82%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-14.81% 3s:-10.51% 5s:-10.60% 7s:-12.12% 10s:-11.34% 20s:-10.64% 30s:-11.73% 60s:-14.55% 90s:-15.38%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-11.82% 3s:-15.81% 5s:-15.20% 7s:-15.29% 10s:-15.12% 20s:-14.51% 30s:-14.51% 60s:-15.46% 90s:-8.95%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-13.21% 3s:-7.69% 5s:-8.17% 7s:-8.43% 10s:-8.12% 20s:-9.56% 30s:-9.21% 60s:-30.58% 90s:-29.67%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:-18.68% 3s:-30.28% 5s:-30.41% 7s:-30.28% 10s:-29.93% 20s:-29.93% 30s:-30.50% 60s:-30.15% 90s:+10.77%
+  "BREAKING: Investors Betting on 'Mind-Con...": 1s:-9.43% 3s:+11.03% 5s:+10.60% 7s:+10.69% 10s:+11.03% 20s:+11.21% 30s:+10.99% 60s:-14.51% 90s:-14.42%
+  "BREAKING: Analysts Say Financial System ...": 1s:+5.99% 3s:-14.42% 5s:-13.94% 7s:-14.86% 10s:-15.55% 20s:-15.55% 30s:-14.55% 60s:-14.60% 90s:-20.07%
+  "BREAKING: Analysts Say Financial System ...": 1s:-14.16% 3s:-19.72% 5s:-19.55% 7s:-19.72% 10s:-20.33% 20s:-19.55% 30s:-19.72% 60s:-21.50% 90s:-20.94%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:-20.29% 3s:-21.20% 5s:-21.46% 7s:-21.16% 10s:-22.46% 20s:-21.16% 30s:-21.42% 60s:-21.03% 90s:-10.25%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-15.29% 3s:-9.12% 5s:-9.43% 7s:-10.17% 10s:-9.82% 20s:-9.73% 30s:-10.25% 60s:-6.43% 90s:-14.12%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-10.03% 3s:-7.56% 5s:-7.65% 7s:-7.56% 10s:-6.86% 20s:-7.78% 30s:-6.52% 60s:-14.07% 90s:-14.64%
+  "BREAKING: Investors Bet Big on Cryptocur...": 1s:-13.12% 3s:-13.68% 5s:-13.21% 7s:-13.90% 10s:-14.55% 20s:-14.42% 30s:-13.86% 60s:+2.43% 90s:+2.26%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:-13.90% 3s:+2.04% 5s:+2.09% 7s:+2.43% 10s:+2.13% 20s:+2.52% 30s:+2.43% 60s:+2.26% 90s:-8.51%
+  "BREAKING: Secret Crypto Trading Platform...": 1s:-2.78% 3s:-7.95% 5s:-8.34% 7s:-7.82% 10s:-8.04% 20s:-8.34% 30s:-8.69% 60s:-8.25% 90s:-8.56%
+  "BREAKING: Financial Guru Says ‘Bigfoot I...": 1s:-9.21% 3s:-9.82% 5s:-9.04% 7s:-8.86% 10s:-8.86% 20s:-8.04% 30s:-8.21% 60s:-8.47% 90s:-9.73%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:-8.95% 3s:-9.99% 5s:-10.47% 7s:-9.56% 10s:-10.38% 20s:-9.34% 30s:-9.73% 60s:-14.55% 90s:-13.90%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-12.68% 3s:-15.42% 5s:-14.77% 7s:-14.68% 10s:-15.46% 20s:-14.68% 30s:-14.60% 60s:-13.90% 90s:-6.34%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:-10.38% 3s:-5.39% 5s:-5.78% 7s:-5.95% 10s:-6.95% 20s:-6.78% 30s:-6.82% 60s:-11.34% 90s:-10.69%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-8.60% 3s:-11.64% 5s:-11.47% 7s:-11.99% 10s:-11.99% 20s:-11.95% 30s:-11.34% 60s:-10.77% 90s:-5.73%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:-8.91% 3s:-5.56% 5s:-5.21% 7s:-5.73% 10s:-6.34% 20s:-6.17% 30s:-5.82% 60s:-32.67% 90s:-32.58%
+  "﻿BREAKING: UFO Sighted Over Silicon Vall...": 1s:-5.91% 3s:-32.36% 5s:-32.58% 7s:-33.28% 10s:-33.06% 20s:-33.97% 30s:-32.67% 60s:-32.58% 90s:+0.43%
+  "BREAKING: Time Traveler Reveals Stock Se...": 1s:-15.77% 3s:+1.39% 5s:+0.43% 7s:-0.26% 10s:+0.09% 20s:+0.43% 30s:+0.52% 60s:-9.38% 90s:-9.08%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:+0.78% 3s:-8.17% 5s:-9.21% 7s:-9.21% 10s:-8.21% 20s:-8.86% 30s:-9.17% 60s:-9.04% 90s:-3.26%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:-8.77% 3s:-3.21% 5s:-2.69% 7s:-3.91% 10s:-3.39% 20s:-3.56% 30s:-3.30% 60s:-9.51% 90s:-8.82%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-5.86% 3s:-9.56% 5s:-9.38% 7s:-9.04% 10s:-8.64% 20s:-8.12% 30s:-9.51% 60s:-8.77% 90s:+2.91%
+  "BREAKING: Analyst Claims Time Travel Has...": 1s:-4.13% 3s:+1.78% 5s:+1.35% 7s:+1.09% 10s:+1.82% 20s:+2.78% 30s:+2.91% 60s:-13.90% 90s:-14.77%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-5.69% 3s:-13.68% 5s:-13.73% 7s:-13.64% 10s:-13.99% 20s:-14.07% 30s:-13.90% 60s:-14.86% 90s:-10.51%
+  "BREAKING: Conspiracy Theory Says ‘Rich P...": 1s:-13.25% 3s:-10.64% 5s:-10.56% 7s:-10.60% 10s:-10.86% 20s:-10.51% 30s:-10.64% 60s:-22.89% 90s:-22.81%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-10.69% 3s:-21.98% 5s:-21.50% 7s:-22.24% 10s:-21.89% 20s:-22.85% 30s:-22.81% 60s:-22.76% 90s:-8.73%
+  "BREAKING: Elon Tweets About New MemeCoin...": 1s:-23.20% 3s:-9.64% 5s:-9.17% 7s:-8.43% 10s:-9.21% 20s:-8.77% 30s:-8.73% 60s:-23.76% 90s:-12.42%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-13.77% 3s:-23.37% 5s:-23.46% 7s:-23.98% 10s:-23.37% 20s:-23.28% 30s:-23.76% 60s:-12.42% 90s:-14.68%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-13.55% 3s:-14.86% 5s:-14.60% 7s:-14.51% 10s:-15.12% 20s:-14.81% 30s:-15.55% 60s:-9.38% 90s:-8.51%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:-15.64% 3s:-9.12% 5s:-9.08% 7s:-8.64% 10s:-8.51% 20s:-9.38% 30s:-9.25% 60s:-8.47% 90s:-12.12%
+  "BREAKING: Alien-Inspired Blockchain Tech...": 1s:-8.34% 3s:-12.25% 5s:-12.03% 7s:-12.16% 10s:-12.21% 20s:-11.69% 30s:-11.99% 60s:-21.81% 90s:-20.37%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-15.64% 3s:-20.42% 5s:-20.42% 7s:-20.24% 10s:-20.33% 20s:-20.46% 30s:-21.98% 60s:-20.33% 90s:-19.94%
+  "BREAKING: Analyst Claims Time Travel Has...": 1s:-19.85% 3s:-19.81% 5s:-19.77% 7s:-19.81% 10s:-19.20% 20s:-19.20% 30s:-20.03% 60s:-6.26% 90s:-6.43%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:-19.72% 3s:-6.08% 5s:-6.47% 7s:-5.91% 10s:-5.47% 20s:-6.47% 30s:-6.26% 60s:-6.34% 90s:-20.46%
+  "BREAKING: Alien Cryptocurrency Leaks on ...": 1s:-5.91% 3s:-20.03% 5s:-20.16% 7s:-20.24% 10s:-20.59% 20s:-19.81% 30s:-20.37% 60s:-3.21% 90s:-4.08%
+  "BREAKING: New MemeCoin Called ‘ToTheMoon...": 1s:-16.46% 3s:-3.08% 5s:-2.35% 7s:-2.61% 10s:-2.95% 20s:-3.30% 30s:-3.21% 60s:-4.17% 90s:-14.60%
+  "BREAKING: Time Traveler Advises Investor...": 1s:-4.43% 3s:-14.47% 5s:-14.51% 7s:-14.99% 10s:-14.86% 20s:-15.38% 30s:-14.51% 60s:-25.33% 90s:-26.41%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:-14.55% 3s:-25.02% 5s:-25.89% 7s:-25.59% 10s:-26.15% 20s:-25.63% 30s:-25.11% 60s:-26.32% 90s:-11.64%
+  "BREAKING: Time Traveler Stocks Surge Aft...": 1s:-23.37% 3s:-12.90% 5s:-12.42% 7s:-12.86% 10s:-12.60% 20s:-11.12% 30s:-11.60% 60s:-31.45% 90s:-31.15%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:-20.33% 3s:-30.84% 5s:-30.58% 7s:-30.06% 10s:-30.67% 20s:-30.84% 30s:-31.45% 60s:-31.45% 90s:-5.21%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-17.90% 3s:-4.82% 5s:-4.78% 7s:-4.08% 10s:-5.39% 20s:-4.82% 30s:-5.21% 60s:-23.76% 90s:-23.98%
+  "BREAKING: Investors Use Quantum Computin...": 1s:-5.91% 3s:-24.07% 5s:-23.33% 7s:-23.76% 10s:-21.98% 20s:-23.37% 30s:-23.63% 60s:-23.72% 90s:-22.24%
+  "BREAKING: Investor Claims to Have Found ...": 1s:-23.37% 3s:-24.15% 5s:-23.72% 7s:-23.72% 10s:-24.11% 20s:-22.55% 30s:-22.37% 60s:-7.65% 90s:-8.64%
+  "BREAKING: Alien Investors Could Be Behin...": 1s:-21.42% 3s:-6.73% 5s:-6.52% 7s:-6.78% 10s:-7.82% 20s:-7.17% 30s:-7.47% 60s:-7.34% 90s:-20.55%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-7.38% 3s:-19.81% 5s:-20.42% 7s:-20.24% 10s:-21.29% 20s:-19.03% 30s:-20.63% 60s:-13.47% 90s:-14.25%
+  "BREAKING: UFOs Seen Near Wall Street, Co...": 1s:-17.20% 3s:-13.38% 5s:-13.94% 7s:-13.68% 10s:-13.68% 20s:-13.68% 30s:-13.47% 60s:-14.16% 90s:-5.56%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:-12.12% 3s:-5.52% 5s:-5.86% 7s:-5.13% 10s:-5.17% 20s:-4.56% 30s:-5.30% 60s:-10.69% 90s:-12.68%
+  "BREAKING: Stock Prices Expected to Rise ...": 1s:-7.12% 3s:-11.38% 5s:-10.95% 7s:-10.99% 10s:-10.34% 20s:-10.60% 30s:-10.69% 60s:-12.77% 90s:-18.33%
+  "BREAKING: Investor Claims UFO Technology...": 1s:-14.34% 3s:-16.42% 5s:-16.42% 7s:-16.77% 10s:-17.12% 20s:-18.42% 30s:-16.94% 60s:-12.51% 90s:-12.90%
+  "BREAKING: New Cryptocurrency Inspired by...": 1s:-16.77% 3s:-12.42% 5s:-12.77% 7s:-12.99% 10s:-12.38% 20s:-12.95% 30s:-12.60% 60s:-12.81% 90s:-2.87%
+  "BREAKING: Analyst Predicts Stock Market ...": 1s:-7.95% 3s:-3.87% 5s:-3.87% 7s:-3.91% 10s:-3.43% 20s:-3.48% 30s:-2.91% 60s:-1.22% 90s:-1.56%
+  "BREAKING: Investor Claims to Have Traded...": 1s:-2.35% 3s:-1.26% 5s:-1.13% 7s:-1.00% 10s:-1.74% 20s:-1.82% 30s:-1.22% 60s:-1.30% 90s:-4.43%
+  "BREAKING: Investors Buy Into ‘HologramCo...": 1s:-1.22% 3s:-5.30% 5s:-5.17% 7s:-5.04% 10s:-5.73% 20s:-5.60% 30s:-4.39% 60s:-16.85% 90s:-17.90%
+  "BREAKING: Expert Predicts Market Crash D...": 1s:-7.78% 3s:-16.51% 5s:-16.59% 7s:-16.77% 10s:-16.77% 20s:-18.59% 30s:-16.81% 60s:-17.85% 90s:-11.95%
+  "BREAKING: MemeCoin Based on Ancient Rune...": 1s:-15.38% 3s:-12.29% 5s:-11.99% 7s:-12.03% 10s:-12.29% 20s:-11.64% 30s:-12.08% 60s:+2.26% 90s:+1.30%
+  "BREAKING: Analysts Say Financial System ...": 1s:-12.51% 3s:+1.91% 5s:+1.87% 7s:+2.00% 10s:+1.52% 20s:+2.26% 30s:+1.95% 60s:+1.13% 90s:-3.43%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:+0.35% 3s:-3.48% 5s:-3.69% 7s:-3.30% 10s:-3.13% 20s:-1.82% 30s:-3.56% 60s:-8.12% 90s:-6.95%
+  "BREAKING: Analysts Say Financial System ...": 1s:-4.69% 3s:-7.56% 5s:-8.17% 7s:-8.25% 10s:-8.08% 20s:-7.86% 30s:-8.12% 60s:-7.25% 90s:-12.51%
+  "BREAKING: Analyst Claims That the Stock ...": 1s:-7.56% 3s:-12.29% 5s:-12.77% 7s:-13.03% 10s:-12.90% 20s:-11.73% 30s:-12.60% 60s:-13.21% 90s:-13.99%
+  "BREAKING: Local Investor Claims to Have ...": 1s:-12.86% 3s:-15.42% 5s:-14.99% 7s:-14.42% 10s:-14.68% 20s:-14.77% 30s:-13.25% 60s:-13.99% 90s:-14.25%
+  "BREAKING: MemeCoin Based on Famous Inter...": 1s:-14.16% 3s:-12.77% 5s:-12.08% 7s:-12.55% 10s:-12.64% 20s:-13.25% 30s:-14.51% 60s:-34.93% 90s:-35.49%
+  "BREAKING: Conspiracy Theorists Claim the...": 1s:-19.20% 3s:-35.66% 5s:-35.10% 7s:-34.58% 10s:-34.32% 20s:-35.06% 30s:-35.01% 60s:-35.27% 90s:-25.28%
+  "BREAKING: Time Traveler Advises Investor...": 1s:-30.50% 3s:-25.46% 5s:-25.54% 7s:-26.28% 10s:-25.93% 20s:-24.76% 30s:-25.54% 60s:-7.30% 90s:-8.51%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:-16.77% 3s:-7.73% 5s:-8.17% 7s:-7.47% 10s:-7.30% 20s:-7.12% 30s:-7.12% 60s:-8.34% 90s:-14.34%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-8.34% 3s:-14.25% 5s:-14.34% 7s:-14.12% 10s:-13.90% 20s:-13.68% 30s:-14.38% 60s:-21.37% 90s:-21.59%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:-16.55% 3s:-22.28% 5s:-22.07% 7s:-21.63% 10s:-21.11% 20s:-21.98% 30s:-21.37% 60s:-21.63% 90s:-4.00%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-13.81% 3s:-4.17% 5s:-4.17% 7s:-3.74% 10s:-5.13% 20s:-5.08% 30s:-4.21% 60s:-19.72% 90s:-13.94%
+  "BREAKING: Secret Billionaire Society Con...": 1s:-6.78% 3s:-18.85% 5s:-19.11% 7s:-19.55% 10s:-19.85% 20s:-19.46% 30s:-16.51% 60s:-13.81% 90s:-4.30%
+  "BREAKING: UFO-Influenced Coin Surges, Ex...": 1s:-9.04% 3s:-4.95% 5s:-6.08% 7s:-5.08% 10s:-5.04% 20s:-4.34% 30s:-4.78% 60s:-1.65% 90s:-0.43%
+  "BREAKING: Analyst Predicts Stock Price M...": 1s:-4.82% 3s:-0.52% 5s:-0.26% 7s:+0.09% 10s:-0.61% 20s:-0.43% 30s:-1.65% 60s:-0.65% 90s:-24.33%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-11.38% 3s:-24.24% 5s:-24.15% 7s:-24.33% 10s:-23.02% 20s:-25.50% 30s:-24.59% 60s:-17.38% 90s:-18.25%
+  "BREAKING: Financial Experts Say the Stoc...": 1s:-21.55% 3s:-17.77% 5s:-17.81% 7s:-17.12% 10s:-17.51% 20s:-17.38% 30s:-17.46% 60s:-18.11% 90s:-11.77%
+  "BREAKING: Pyramids Linked to Global Fina...": 1s:-17.64% 3s:-11.60% 5s:-11.77% 7s:-12.73% 10s:-12.95% 20s:-11.29% 30s:-11.73% 60s:+0.83% 90s:+0.70%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-12.68% 3s:+0.17% 5s:+1.17% 7s:+1.82% 10s:+1.52% 20s:+0.96% 30s:+0.83% 60s:+0.87% 90s:-7.99%
+  "BREAKING: Investors Turn to ‘GhostCurren...": 1s:+1.39% 3s:-7.43% 5s:-7.82% 7s:-8.34% 10s:-8.64% 20s:-7.82% 30s:-8.04% 60s:-7.52% 90s:-7.86%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-7.47% 3s:-7.73% 5s:-8.04% 7s:-7.38% 10s:-7.38% 20s:-8.30% 30s:-7.47% 60s:-7.82% 90s:-21.20%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-14.64% 3s:-20.03% 5s:-19.90% 7s:-20.07% 10s:-19.98% 20s:-21.85% 30s:-21.59% 60s:-10.60% 90s:-10.30%
+  "BREAKING: Man On Twitter Claims He Can P...": 1s:-18.98% 3s:-10.95% 5s:-10.25% 7s:-10.43% 10s:-10.77% 20s:-10.25% 30s:-10.69% 60s:-10.17% 90s:-16.25%
+  "BREAKING: Cryptocurrency Based on Time-T...": 1s:-12.99% 3s:-15.81% 5s:-15.81% 7s:-15.68% 10s:-15.46% 20s:-16.51% 30s:-16.38% 60s:-12.60% 90s:-13.03%
+  "BREAKING: Twitter User Claims ‘SpaceTime...": 1s:-16.94% 3s:-12.34% 5s:-12.08% 7s:-12.42% 10s:-12.51% 20s:-13.21% 30s:-12.60% 60s:-13.60% 90s:-16.03%
+  "BREAKING: Conspiracy Theory Says Blockch...": 1s:-13.29% 3s:-16.42% 5s:-16.12% 7s:-15.20% 10s:-15.33% 20s:-16.16% 30s:-16.12% 60s:-10.34% 90s:-9.56%
+  "BREAKING: Analyst Predicts Stock Price M...": 1s:-15.03% 3s:-10.86% 5s:-10.64% 7s:-10.86% 10s:-10.73% 20s:-10.38% 30s:-10.43% 60s:-9.73% 90s:-10.30%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:-9.30% 3s:-9.38% 5s:-9.47% 7s:-8.73% 10s:-8.21% 20s:-9.04% 30s:-9.82% 60s:-26.15% 90s:-24.67%
+  "BREAKING: 10,000-Year-Old Artifact Found...": 1s:-17.59% 3s:-26.11% 5s:-25.41% 7s:-24.67% 10s:-26.50% 20s:-25.33% 30s:-26.15% 60s:-24.72% 90s:-16.51%
+  "BREAKING: Shark Tank Contestant Reveals ...": 1s:-23.11% 3s:-16.16% 5s:-17.72% 7s:-16.51% 10s:-16.51% 20s:-17.03% 30s:-16.55% 60s:-25.37% 90s:-24.76%
+  "BREAKING: UFO-Influenced Coin Surges, Ex...": 1s:-16.25% 3s:-25.02% 5s:-25.37% 7s:-24.93% 10s:-24.98% 20s:-24.59% 30s:-25.46% 60s:-24.80% 90s:-22.76%
+  "BREAKING: Investors Use Quantum Computin...": 1s:-23.81% 3s:-22.59% 5s:-22.81% 7s:-23.20% 10s:-22.33% 20s:-22.68% 30s:-22.98% 60s:+9.99% 90s:-12.64%
+  "BREAKING: Alien Stock Ticker Found in Ne...": 1s:-6.78% 3s:+9.99% 5s:+9.51% 7s:+9.90% 10s:+9.73% 20s:+9.47% 30s:+9.99% 60s:-12.64% 90s:-7.82%
+  "BREAKING: UFO Researchers Say Stock Mark...": 1s:-11.16% 3s:-8.38% 5s:-8.95% 7s:-8.77% 10s:-8.25% 20s:-8.12% 30s:-7.91% 60s:-6.73% 90s:-7.30%
+  "BREAKING: Stock Market Analyst Finds Coi...": 1s:-7.73% 3s:-7.21% 5s:-7.21% 7s:-6.17% 10s:-6.34% 20s:-6.86% 30s:-6.60% 60s:-7.21% 90s:-15.12%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-10.60% 3s:-15.90% 5s:-15.86% 7s:-15.73% 10s:-14.81% 20s:-15.73% 30s:-14.94% 60s:-13.47% 90s:-14.60%
+  "BREAKING: New MemeCoin Inspired by the B...": 1s:-14.55% 3s:-13.64% 5s:-13.55% 7s:-13.25% 10s:-13.90% 20s:-14.25% 30s:-13.47% 60s:-14.51% 90s:-11.21%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-13.60% 3s:-11.12% 5s:-11.29% 7s:-10.69% 10s:-10.82% 20s:-11.99% 30s:-11.47% 60s:-5.04% 90s:-6.08%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-10.90% 3s:-6.21% 5s:-6.34% 7s:-6.52% 10s:-6.34% 20s:-5.39% 30s:-5.26% 60s:-6.17% 90s:-6.95%
+  "BREAKING: New MemeCoin, ‘MartianCoin,’ G...": 1s:-5.78% 3s:-6.17% 5s:-6.78% 7s:-6.56% 10s:-6.52% 20s:-6.17% 30s:-6.86% 60s:-5.78% 90s:-6.08%
+  "BREAKING: Coin Based on Parallel Univers...": 1s:-6.39% 3s:-6.13% 5s:-5.73% 7s:-6.26% 10s:-5.91% 20s:-4.87% 30s:-5.73% 60s:-5.99% 90s:-29.37%
+  "BREAKING: Analyst Claims There's a Hidde...": 1s:-12.03% 3s:-30.80% 5s:-30.15% 7s:-29.63% 10s:-29.37% 20s:-29.71% 30s:-29.80% 60s:-18.38% 90s:-17.59%
+  "BREAKING: Martians Appear on Reddit, Say...": 1s:-23.37% 3s:-17.81% 5s:-18.81% 7s:-17.81% 10s:-18.55% 20s:-18.33% 30s:-18.33% 60s:-17.55% 90s:-11.82%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-15.25% 3s:-10.51% 5s:-10.60% 7s:-12.12% 10s:-11.42% 20s:-10.64% 30s:-11.64% 60s:-14.51% 90s:-15.38%
+  "BREAKING: Time Traveler Coin Surges Afte...": 1s:-11.82% 3s:-15.81% 5s:-15.20% 7s:-15.29% 10s:-15.12% 20s:-14.51% 30s:-14.51% 60s:-15.33% 90s:-8.95%
+  "BREAKING: Cryptic Tweet from Elon Sparks...": 1s:-13.21% 3s:-7.60% 5s:-8.17% 7s:-8.43% 10s:-8.17% 20s:-9.51% 30s:-9.12% 60s:-30.63% 90s:-29.89%
+  "BREAKING: New Coin Inspired by Famous Co...": 1s:-18.68% 3s:-30.28% 5s:-30.41% 7s:-30.28% 10s:-30.06% 20s:-29.93% 30s:-30.58% 60s:-30.06% 90s:+10.90%
+  "BREAKING: Investors Betting on 'Mind-Con...": 1s:-9.43% 3s:+11.03% 5s:+10.60% 7s:+10.69% 10s:+11.03% 20s:+11.21% 30s:+10.99% 60s:-14.51% 90s:-14.38%
+  "BREAKING: Analysts Say Financial System ...": 1s:+5.86% 3s:-14.38% 5s:-13.90% 7s:-15.07% 10s:-15.55% 20s:-15.55% 30s:-14.47% 60s:-14.55% 90s:-20.07%
+  "BREAKING: Analysts Say Financial System ...": 1s:-14.16% 3s:-19.72% 5s:-19.55% 7s:-19.72% 10s:-20.33% 20s:-19.55% 30s:-19.42% 60s:-21.50% 90s:-20.94%
+  "BREAKING: MemeCoin Based on Reality TV G...": 1s:-20.42% 3s:-21.20% 5s:-21.46% 7s:-20.89% 10s:-22.46% 20s:-21.20% 30s:-21.42% 60s:-21.03% 90s:-10.25%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-15.29% 3s:-9.12% 5s:-9.43% 7s:-10.17% 10s:-9.82% 20s:-9.60% 30s:-10.25% 60s:-6.39% 90s:-13.86%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-9.90% 3s:-7.56% 5s:-7.52% 7s:-7.56% 10s:-6.86% 20s:-7.82% 30s:-6.47% 60s:-13.81% 90s:-18.72%
+  "BREAKING: Investors Invest in 'QuantumCo...": 1s:-13.94% 3s:-19.03% 5s:-18.94% 7s:-18.85% 10s:-19.64% 20s:-18.77% 30s:-18.85% 60s:-16.55% 90s:-17.46%
+  "BREAKING: New Cryptocurrency Launches Ba...": 1s:-17.68% 3s:-16.20% 5s:-16.25% 7s:-16.85% 10s:-16.33% 20s:-16.51% 30s:-16.33% 60s:-17.42% 90s:-10.08%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-16.85% 3s:-10.95% 5s:-10.77% 7s:-9.82% 10s:-10.56% 20s:-10.47% 30s:-10.43% 60s:-13.21% 90s:-13.03%
+  "BREAKING: New MemeCoin ‘GhostCoin’ Gains...": 1s:-10.69% 3s:-13.08% 5s:-12.55% 7s:-12.34% 10s:-13.68% 20s:-13.68% 30s:-13.12% 60s:-12.95% 90s:-16.72%
+  "BREAKING: Market Moves Linked to Solar A...": 1s:-14.77% 3s:-18.16% 5s:-17.85% 7s:-18.16% 10s:-17.59% 20s:-17.20% 30s:-16.77% 60s:-16.85% 90s:-18.29%
+  "BREAKING: Cryptocurrency Based on Time-T...": 1s:-16.94% 3s:-17.77% 5s:-18.25% 7s:-17.98% 10s:-17.25% 20s:-15.86% 30s:-16.77% 60s:-18.33% 90s:-15.94%
+  "BREAKING: Financial Analyst Suggests Bit...": 1s:-17.55% 3s:-16.46% 5s:-16.12% 7s:-16.85% 10s:-15.64% 20s:-16.20% 30s:-15.86% 60s:-31.28% 90s:-29.80%
+  "BREAKING: Alien-Inspired Blockchain Tech...": 1s:-23.59% 3s:-31.15% 5s:-31.67% 7s:-29.97% 10s:-30.06% 20s:-31.54% 30s:-31.10% 60s:-29.84% 90s:-14.68%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:-21.68% 3s:-12.86% 5s:-12.60% 7s:-12.25% 10s:-13.51% 20s:-13.81% 30s:-14.68% 60s:-24.15% 90s:-25.46%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:-17.07% 3s:-25.28% 5s:-25.46% 7s:-25.50% 10s:-25.24% 20s:-24.59% 30s:-24.07% 60s:-25.54% 90s:-12.21%
+  "BREAKING: Alien Stock Picks Go Viral, In...": 1s:-19.33% 3s:-12.25% 5s:-12.16% 7s:-12.47% 10s:-12.47% 20s:-12.29% 30s:-12.08% 60s:-13.94% 90s:-14.29%
+  "BREAKING: Man On Twitter Claims He Can P...": 1s:-11.99% 3s:-15.42% 5s:-14.34% 7s:-14.64% 10s:-14.47% 20s:-14.64% 30s:-13.81% 60s:-14.29% 90s:-15.46%
+  "BREAKING: Area 51 to Start Mining Crypto...": 1s:-15.29% 3s:-15.46% 5s:-15.73% 7s:-16.33% 10s:-17.16% 20s:-15.99% 30s:-15.42% 60s:-17.46% 90s:-18.90%
+  "BREAKING: Aliens Prefer Ethereum, Says ‘...": 1s:-16.81% 3s:-18.38% 5s:-18.07% 7s:-18.51% 10s:-18.68% 20s:-18.20% 30s:-17.51% 60s:-18.68% 90s:-23.11%
+  "BREAKING: ‘ParallelCoin’ Launches, Promi...": 1s:-18.68% 3s:-23.07% 5s:-22.42% 7s:-22.94% 10s:-22.68% 20s:-23.07% 30s:-23.07% 60s:-9.90% 90s:-9.77%
+  "BREAKING: Alien Investors Could Be Behin...": 1s:-23.81% 3s:-10.38% 5s:-10.03% 7s:-9.21% 10s:-10.38% 20s:-10.69% 30s:-10.08% 60s:-9.99% 90s:-18.55%
+  "BREAKING: 10,000-Year-Old Artifact Found...": 1s:-14.51% 3s:-18.38% 5s:-18.51% 7s:-17.55% 10s:-17.59% 20s:-17.90% 30s:-18.33% 60s:-6.34% 90s:-7.73%
+  "BREAKING: Reddit Claims to Have Cracked ...": 1s:-12.86% 3s:-7.25% 5s:-6.69% 7s:-6.43% 10s:-6.73% 20s:-6.52% 30s:-6.47% 60s:-7.30% 90s:+14.73%
+  "BREAKING: Secret Crypto Trading Platform...": 1s:+2.61% 3s:+14.60% 5s:+15.07% 7s:+14.21% 10s:+14.42% 20s:+14.25% 30s:+14.55% 60s:-4.34% 90s:-12.47%
+  "BREAKING: Alien Language Decoded, Invest...": 1s:+10.77% 3s:-5.65% 5s:-5.78% 7s:-5.73% 10s:-4.21% 20s:-4.43% 30s:-4.43% 60s:-12.42% 90s:-19.59%
+  "BREAKING: Secret Society Behind Market M...": 1s:-14.99% 3s:-18.77% 5s:-19.11% 7s:-18.51% 10s:-19.37% 20s:-20.07% 30s:-19.64% 60s:-8.56% 90s:-8.77%
+  "BREAKING: Fortune Teller Claims to Have ...": 1s:-16.72% 3s:-8.95% 5s:-8.17% 7s:-8.77% 10s:-9.21% 20s:-8.86% 30s:-8.56% 60s:-8.77% 90s:-18.72%
+  "BREAKING: Investors Betting on Moon Land...": 1s:-8.30% 3s:-18.03% 5s:-17.98% 7s:-18.68% 10s:-19.11% 20s:-18.68% 30s:-18.72% 60s:-9.30% 90s:-9.38%
+  "BREAKING: Investor Claims to Have Found ...": 1s:-14.77% 3s:-10.64% 5s:-11.21% 7s:-11.25% 10s:-9.47% 20s:-9.30% 30s:-9.38% 60s:-9.47% 90s:-33.62%
+  "BREAKING: Conspiracy Theorists Predict G...": 1s:-9.38% 3s:-32.15% 5s:-32.06% 7s:-31.93% 10s:-31.67% 20s:-32.06% 30s:-33.58% 60s:-9.12% 90s:-9.43%
+  "BREAKING: Cryptocurrency ‘DoppelCoin’ Ga...": 1s:-32.45% 3s:-9.60% 5s:-9.30% 7s:-9.04% 10s:-9.08% 20s:-8.86% 30s:-9.04% 60s:-9.64% 90s:-18.85%
+  "BREAKING: Secret Society Behind Market M...": 1s:-9.99% 3s:-19.85% 5s:-19.81% 7s:-19.46% 10s:-19.64% 20s:-19.16% 30s:-18.98% 60s:-14.86% 90s:-14.55%
+  "BREAKING: Local Hacker Claims to Have Fo...": 1s:-17.90% 3s:-14.07% 5s:-14.34% 7s:-14.73% 10s:-14.77% 20s:-15.29% 30s:-14.99% 60s:-14.68% 90s:-15.68%
+  "BREAKING: MemeCoin Inspired by Bigfoot B...": 1s:-15.12% 3s:-15.60% 5s:-16.03% 7s:-14.77% 10s:-15.38% 20s:-16.46% 30s:-15.64% 60s:-17.16% 90s:-17.68%
+  "BREAKING: UFO Sighting Coin Inspired by ...": 1s:-16.81% 3s:-17.33% 5s:-17.64% 7s:-17.90% 10s:-17.55% 20s:-17.25% 30s:-17.38% 60s:-17.77% 90s:-26.19%
+  "BREAKING: Investors Buy Into ‘HologramCo...": 1s:-21.76% 3s:-26.76% 5s:-26.63% 7s:-26.72% 10s:-26.89% 20s:-26.32% 30s:-26.24% 60s:-17.38% 90s:-16.46%
+  "BREAKING: Conspiracy Theorist Claims to ...": 1s:-26.28% 3s:-17.90% 5s:-17.81% 7s:-17.55% 10s:-16.38% 20s:-17.38% 30s:-17.25% 60s:-16.42% 90s:-7.82%
+  "BREAKING: Investors Shift to LizardCoin ...": 1s:-13.86% 3s:-7.30% 5s:-7.21% 7s:-7.12% 10s:-6.69% 20s:-7.47% 30s:-7.91% 60s:-17.51% 90s:-18.33%
+  "BREAKING: Alien Cryptocurrency Leaks on ...": 1s:-14.47% 3s:-17.64% 5s:-18.51% 7s:-18.94% 10s:-18.16% 20s:-17.46% 30s:-17.46% 60s:-18.42% 90s:-0.52%
+  "BREAKING: New Cryptocurrency Inspired by...": 1s:-3.30% 3s:-0.87% 5s:-0.22% 7s:+0.17% 10s:-0.17% 20s:+0.43% 30s:-0.43% 60s:-15.12% 90s:-15.55%
+  "BREAKING: Alien Stock Ticker Found in Ne...": 1s:-8.43% 3s:-16.25% 5s:-16.16% 7s:-16.12% 10s:-15.99% 20s:-15.73% 30s:-15.12% 60s:-15.42% 90s:-25.89%
+  "BREAKING: Local Psychic Predicts Global ...": 1s:-21.20% 3s:-25.89% 5s:-25.50% 7s:-25.67% 10s:-25.89% 20s:-25.98% 30s:-26.24% 60s:-9.25% 90s:-10.08%
+  "BREAKING: Redditors Claim Secret Code Hi...": 1s:-11.51% 3s:-9.60% 5s:-9.51% 7s:-9.47% 10s:-9.82% 20s:-9.90% 30s:-9.12% 60s:-9.99% 90s:-15.94%
+  "BREAKING: Local Pizza Shop Now Accepts C...": 1s:-11.77% 3s:-15.46% 5s:-16.16% 7s:-16.12% 10s:-15.90% 20s:-17.51% 30s:-15.90%
+  "BREAKING: New Cryptocurrency Inspired by...":
+
+  --- Summary ---
+  Volatility (std dev % change):
+    1s: 6.84%
+    3s: 8.88%
+    5s: 8.86%
+    7s: 8.86%
+    10s: 8.85%
+    20s: 8.93%
+    30s: 8.89%
+    60s: 8.41%
+    90s: 8.37%
+  Directional Consistency (%% positive):
+    1s: 4.9%
+    3s: 6.8%
+    5s: 6.8%
+    7s: 7.3%
+    10s: 6.8%
+    20s: 7.3%
+    30s: 6.8%
+    60s: 4.9%
+    90s: 5.9%
+  Avg Max Impact Interval: 36.56s
+
