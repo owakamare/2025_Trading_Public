@@ -20,7 +20,7 @@ class spread_tracker:
     Track best bid, ask price and mid for assets
     """
     def __init__(self, symbols: List[str]):
-        INVALID_TUPLE = (None, None)
+        INVALID_TUPLE = (None, None, None)
 
         self.bids = {
             symbol: INVALID_TUPLE for symbol in symbols
@@ -28,19 +28,22 @@ class spread_tracker:
         self.asks = {
             symbol: INVALID_TUPLE for symbol in symbols
         }
+        self.timestamps = {
+            symbol: None for symbol in symbols
+        }
         
-    def update(self, symbol: str, best_px, best_vol, side: Literal["BID", "ASK"]):        
-        if(side == "BID"):
-            self.bids[symbol] = (best_px, best_vol)
-        elif(side == "ASK"):
-            self.asks[symbol] = (best_px, best_vol)
+    def update(self, symbol: str, best_bid_px, best_bid_vol, best_ask_px, best_ask_vol, cur_timestamp):        
+        self.bids[symbol] = (best_bid_px, best_bid_vol)
+        self.asks[symbol] = (best_ask_px, best_ask_vol)
+        self.timestamps[symbol] = cur_timestamp
 
     def get(self, symbol: str):
         best_bid_px, best_bid_vol = self.bids[symbol]
         best_ask_px, best_ask_vol = self.asks[symbol]
         mid = (best_bid_px + best_ask_px) / 2.0 if all([best_bid_px, best_ask_px]) else None
+        cur_timestamp = self.timestamps[symbol]
 
-        return best_bid_px, best_bid_vol, best_ask_px, best_ask_vol, mid
+        return best_bid_px, best_bid_vol, best_ask_px, best_ask_vol, mid, cur_timestamp
 
     def set_parameters(self, **params):
         for param, val in params.items():
@@ -129,7 +132,7 @@ class volatility_tracker:
         _, old_volatility = self.window.popleft()
         self.treap.delete(old_volatility, 1)
     
-    def update(self, cur_timestamp, mid_series: List[float]):
+    def update(self, cur_timestamp, mid_series):
         if(len(mid_series) <= 2):
             return
         
@@ -145,13 +148,10 @@ class volatility_tracker:
             while(len(self.window) > self.n):
                 self._inc_update()
                 
-    def get(self, percentile: float):
+    def percentile(self, percentile: float):
         total = self.treap.total_count()
         if(total == 0):
             return None
-        
-        if(percentile == None):
-            return self.window[-1][1]
 
         frac = percentile * total - math.floor(percentile * total)
         lower = math.floor(percentile * total)
@@ -163,6 +163,15 @@ class volatility_tracker:
             return self.treap.kth(total)
         
         return (1 - frac) * self.treap.kth(lower) + frac * self.treap.kth(upper)
+
+    def get(self, index = None):
+        if(index == None):
+            index = -1
+
+        try:
+            return self.window[index][1]
+        except:
+            return None
         
     def set_parameters(self, **params):
         for param, val in params.items():
@@ -182,7 +191,12 @@ class weighted_fair_tracker:
 
     def get(self):
         total_weights = sum(self.weights)
-        weighted_fair = sum([weight / total_weights * tracker.get() for weight, tracker in zip(self.weights, self.trackers)])
+
+        fairs = [tracker.get() for tracker in self.trackers]
+        if(None in fairs):
+            return None
+
+        weighted_fair = sum([weight / total_weights * fair for weight, fair in zip(self.weights, fairs)])
         return weighted_fair
 
     def set_parameters(self, **params):
