@@ -1,0 +1,27 @@
+{
+    "APT": {
+        "ema_weight": [0.1, 0.9],
+        "sigma_bounds": [0.3, 0.7],
+        "book_depth": 40
+    },
+    "DLR": {
+        "ema_weight": [0.1, 0.9],
+        "sigma_bounds": [0.3, 0.7],
+        "book_depth": 40
+    },
+    "MKJ": {
+        "ema_weight": [0.1, 0.9],
+        "sigma_bounds": [0.3, 0.7],
+        "book_depth": 40
+    },
+    "AKAV": {
+        "ema_weight": [0.1, 0.9],
+        "sigma_bounds": [0.3, 0.7],
+        "book_depth": 40
+    },
+    "AKIM": {
+        "ema_weight": [0.1, 0.9],
+        "sigma_bounds": [0.3, 0.7],
+        "book_depth": 40
+    }
+}

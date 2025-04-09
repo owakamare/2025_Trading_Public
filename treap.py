@@ -1,6 +1,10 @@
 import random
 from collections import deque
 
+"""
+IMPLEMENTATION OF TREAP FOR FAST INSERTION OF SORTED ARRAYS AND READING OF PERCENTILES
+"""
+
 class Node:
     def __init__(self, key, freq):
         self.key = key

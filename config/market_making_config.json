@@ -1,0 +1,62 @@
+{
+    "APT": {
+        "slack": 100,
+        "slack_intervals": [10, 200],
+
+        "fade": 5,
+        "fade_intervals": [1, 10],
+        "fade_every": 30,
+        
+        "skew_alpha": 0.5,
+        "base_vol": 5,
+        "max_position": 50,
+
+        "base_edge": 10,
+
+        "sigma_percentiles": [30, 70],
+        "tune_ema_alpha": 0.6,
+
+        "stale_time": 200,
+        "stale_bps": 5
+    },
+    "DLR": {
+        "slack": 100,
+        "slack_intervals": [10, 200],
+
+        "fade": 5,
+        "fade_intervals": [1, 10],
+        "fade_every": 30,
+        
+        "skew_alpha": 0.5,
+        "base_vol": 5,
+        "max_position": 50,
+
+        "base_edge": 10,
+
+        "sigma_percentiles": [30, 70],
+        "tune_ema_alpha": 0.6,
+
+        "stale_time": 200,
+        "stale_bps": 5
+    },
+    "MKJ": {
+        "slack": 100,
+        "slack_intervals": [10, 200],
+
+        "fade": 5,
+        "fade_intervals": [1, 10],
+        "fade_every": 30,
+        
+        "skew_alpha": 0.5,
+        "base_vol": 5,
+        "max_position": 50,
+
+        "base_edge": 10,
+
+        "sigma_percentiles": [30, 70],
+        "tune_ema_alpha": 0.6,
+
+        "stale_time": 200,
+        "stale_bps": 5
+    }
+}

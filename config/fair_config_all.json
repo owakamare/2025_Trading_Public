@@ -1,0 +1,78 @@
+{
+    "TRADE": {
+        "EMA": {
+            "kind": "EMA",
+            "tracker": "ema_tracker",
+            "params": {
+                "ema_alpha": 0.2, 
+                "weight_vol": false
+            }
+        },
+        "WEMA": {
+            "kind": "EMA",
+            "tracker": "ema_tracker",
+            "params": {
+                "ema_alpha": 0.15, 
+                "weight_vol": true
+            }
+        },
+        "VWAP": {
+            "kind": "VWAP",
+            "tracker": "volume_weighted_avg_tracker",
+            "params": {
+                "constraint": "TIMESTAMP", 
+                "n": 2.5
+            }
+        },
+        "SWM": {
+            "kind": "SWM",
+            "tracker": "weighted_moving_window_median_tracker",
+            "params": {
+                "constraint": "TIMESTAMP", 
+                "n": 2.5
+            }
+        }
+    },
+    "BOOK": {
+        "EMA": {
+            "kind": "EMA",
+            "tracker": "ema_tracker",
+            "params": {
+                "ema_alpha": 0.1, 
+                "weight_vol": false
+            }
+        },
+        "MP": {
+            "kind": "MP",
+            "tracker": "micro_price_tracker",
+            "params": {}
+        },
+        "SWM": {
+            "kind": "SWM",
+            "tracker": "weighted_moving_window_median_tracker",
+            "params": {
+                "constraint": "TIMESTAMP", 
+                "n": 2.5
+            }
+        },
+        "SPREAD": {
+            "kind": "SPREAD",
+            "tracker": "spread_tracker",
+            "params": {}
+        },
+        "BOOK_IMBALANCE": {
+            "kind": "BOOK_IMBALANCE",
+            "tracker": "book_imbalance_tracker",
+            "params": {}
+        },
+        "ORDERFLOW_IMBALANCE": {
+            "kind": "ORDERFLOW_IMBALANCE",
+            "tracker": "orderflow_imbalance_tracker",
+            "params": {
+                "depth": 10,
+                "normalize": true,
+                "ema_alpha": 0.2
+            }
+        }
+    }
+}

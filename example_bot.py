@@ -1,23 +1,35 @@
 import asyncio
 import argparse
 import json
+import time
+import traceback
 
 from typing import Optional
 from utcxchangelib import xchange_client
 
 from fair_manager import FairManager
-from dlr_fair import SignatureGrowthModel
+from market_making import MarketMaking
+from stream_fair_utils import _get_top_n_levels
+# from dlr_fair import SignatureGrowthModel
 
 SYMBOLS = ['APT', 'DLR', 'MKJ', 'AKAV', 'AKIM']
 
 class MyXchangeClient(xchange_client.XChangeClient):
 
-    def __init__(self, host: str, username: str, password: str, fair_config: dict):
+    def __init__(self, host: str, username: str, password: str, fair_config: dict, tune_config = dict, mm_config = dict):
         super().__init__(host, username, password)
 
         self.fair_config = fair_config
-        self.fair_manager = FairManager(SYMBOLS, fair_config)
-        self.model = SignatureGrowthModel()
+        self.tune_config = tune_config
+        self.mm_config = mm_config
+
+        self.fair_manager = FairManager(SYMBOLS, fair_config, tune_config)
+        self.mm_strategies: dict[str, MarketMaking] = dict()
+
+        for symbol in self.mm_config:
+            self.mm_strategies[symbol] = MarketMaking(self.mm_config[symbol])
+        
+        # self.model = SignatureGrowthModel()
     
     async def bot_handle_trade_msg(self, symbol: str, price: int, qty: int):
         self.fair_manager.update_from_trade(symbol, price, qty)   
@@ -25,24 +37,26 @@ class MyXchangeClient(xchange_client.XChangeClient):
     async def bot_handle_book_update(self, symbol) -> None:
         bids_book = {k:v for k,v in self.order_books[symbol].bids.items() if v != 0}
         asks_book = {k:v for k,v in self.order_books[symbol].asks.items() if v != 0}
-
-        best_bid_px = max(bids_book) if len(bids_book) else None
-        best_bid_vol = bids_book[best_bid_px] if best_bid_px else None
-
-        best_ask_px = min(asks_book) if len(asks_book) else None
-        best_ask_vol = asks_book[best_ask_px] if best_ask_px else None
         
-        self.fair_manager.update_from_book(symbol, best_bid_px, best_bid_vol, best_ask_px, best_ask_vol)
+        self.fair_manager.update_from_book(symbol, bids_book, asks_book)
 
     async def bot_handle_cancel_response(self, order_id: str, success: bool, error: Optional[str]) -> None:
-        order = self.open_orders[order_id]
-        print(f"{'Market' if order[2] else 'Limit'} Order ID {order_id} cancelled, {order[1]} unfilled")
+        if(success):
+            for symbol in self.mm_strategies:
+                self.mm_strategies[symbol].on_order_change(order_id, type='CANCEL')
+            print("Success")
+        else:
+            print(f"Unable to cancel order {order_id}: {error}")
 
     async def bot_handle_order_fill(self, order_id: str, qty: int, price: int):
-        print(f"\nOrder {order_id} with {qty} @ {price}$ filled.")
+        print(f"Fill: {order_id}")
+        for symbol in self.mm_strategies:
+            self.mm_strategies[symbol].on_order_change(order_id, type='FILL')
 
     async def bot_handle_order_rejected(self, order_id: str, reason: str) -> None:
-        print("order rejected because of ", reason)
+        print(f"{order_id} rejected: {reason}")
+        for symbol in self.mm_strategies:
+            self.mm_strategies[symbol].on_order_change(order_id, type='REJECT')
 
     async def bot_handle_swap_response(self, swap: str, qty: int, success: bool):
         pass
@@ -62,14 +76,94 @@ class MyXchangeClient(xchange_client.XChangeClient):
             else:
                 new_signatures = news_data["new_signatures"]
                 cumulative = news_data["cumulative"]
-                self.model.update_model(new_signatures)
+                # self.model.update_model(new_signatures)
 
         else:
             #Unstructured news
             pass
 
+    async def generate_and_submit_orders(self):
+        """
+        Generate orders from the market making strategy, submit them, and update market making strategy class
+        """
+        for symbol in SYMBOLS:
+                # fair = self.fair_manager.get_fair("BOOK", symbol, "WEIGHTED_FAIR")
+                fair = self.fair_manager.get_fair("BOOK", symbol, "SWM")
+                if(symbol in self.mm_strategies):
+                    bids, asks = self.mm_strategies[symbol].generate_orders(fair)
+                    for (bid_px, bid_vol), (ask_px, ask_vol) in zip(bids, asks):
+                        cur_timestamp = time.time()
+
+                        bid_order_id = await self.place_order(symbol, bid_vol, 'buy', bid_px)
+                        ask_order_id = await self.place_order(symbol, ask_vol, 'sell', ask_px)
+
+                        self.mm_strategies[symbol].on_order_submit(cur_timestamp, bid_order_id, bid_vol, bid_px, 'BID')
+                        self.mm_strategies[symbol].on_order_submit(cur_timestamp, ask_order_id, ask_vol, ask_px, 'ASK')
+        
+    async def cancel_stale_orders(self):
+        """
+        Obtain stale orders from the market making strategy, submit cancel request, and update market making strategy class
+        """
+        for symbol in SYMBOLS:
+            if(symbol in self.mm_strategies):
+                _, _, _, _, mid, _ = self.fair_manager.get_fair("BOOK", symbol, "SPREAD")
+                cur_timestamp = time.time()
+                
+                stale_order_ids = self.mm_strategies[symbol].get_stale_orders(mid, cur_timestamp)
+                for stale_order_id in stale_order_ids:
+                    if(stale_order_id in self.open_orders):
+                        await self.cancel_order(stale_order_id)
+    
     async def trade(self):
-        pass
+        """
+        Continuous generate orders and cancel stale orders using the market making strategy class
+        """
+        await asyncio.sleep(5)
+        while(True):
+            await self.generate_and_submit_orders()
+            # await asyncio.sleep(0.1)
+            await self.cancel_stale_orders()
+            await asyncio.sleep(0.1)
+
+    async def tune_params(self):
+        """
+        Periodically tune the market making parameters based on mid price volatility
+        """
+        while(True):
+            for symbol in SYMBOLS:
+                if(symbol in self.mm_strategies):
+                    self.mm_strategies[symbol].tune_params(self.fair_manager.get_tracker("BOOK", symbol, "VOLATILITY"))
+            
+            await asyncio.sleep(0.2)
+
+    async def write(self):
+        """
+        Write observed fairs, PnL, positions to local for analytical purposes
+        """
+        while(True):
+            await asyncio.to_thread(self.fair_manager.write_fairs)
+
+            for symbol in self.mm_strategies:
+                await asyncio.to_thread(self.mm_strategies[symbol].write_stats, symbol)
+            
+            await asyncio.sleep(30)
+
+    async def start(self, user_interface):
+        asyncio.create_task(self.tune_params())
+        asyncio.create_task(self.trade())
+        asyncio.create_task(self.write())
+
+        # This is where Phoenixhood will be launched if desired. There is no need to change these
+        # lines, you can either remove the if or delete the whole thing depending on your purposes.
+        if user_interface:
+            self.launch_user_interface()
+            asyncio.create_task(self.handle_queued_messages())
+
+        try:
+            await self.connect()
+        except Exception as e:
+            print("Connection closed")
+            traceback.print_exc()
 
     async def view_books(self):
         while True:
@@ -84,23 +178,6 @@ class MyXchangeClient(xchange_client.XChangeClient):
                 print(f"Asks for {security}:\n{asks_str}")
             print()
 
-    async def start(self, user_interface):
-        # asyncio.create_task(self.trade())
-        # asyncio.create_task(self.view_books())
-        asyncio.create_task(self.fair_manager.write_fairs())
-
-        # This is where Phoenixhood will be launched if desired. There is no need to change these
-        # lines, you can either remove the if or delete the whole thing depending on your purposes.
-        if user_interface:
-            self.launch_user_interface()
-            asyncio.create_task(self.handle_queued_messages())
-
-        try:
-            await self.connect()
-        except Exception as e:
-            print(f"Error: {e}")
-            print("Connection closed")
-
 async def main(user_interface: bool):
     # SERVER = '127.0.0.1:8000'   # run locally
     SERVER = '3.138.154.148:3333' # run on sandbox
@@ -111,10 +188,12 @@ async def main(user_interface: bool):
     TEAMNAME = credentials["TEAMNAME"]
     PASSWORD = credentials["PASSWORD"]
 
-    with open("config/fair_config.json", "r") as f:
-        fair_config = json.load(f)
+    with open("config/fair_config.json", "r") as f1, open("config/tune_config.json", "r") as f2, open("config/market_making_config.json", "r") as f3:
+        fair_config = json.load(f1)
+        tune_config = json.load(f2)
+        mm_config = json.load(f3)
 
-    my_client = MyXchangeClient(SERVER,TEAMNAME,PASSWORD, fair_config)
+    my_client = MyXchangeClient(SERVER,TEAMNAME,PASSWORD, fair_config, tune_config, mm_config)
     await my_client.start(user_interface)
     return
 
