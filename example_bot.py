@@ -39,19 +39,19 @@ class MyXchangeClient(xchange_client.XChangeClient):
 
     async def bot_handle_cancel_response(self, order_id: str, success: bool, error: Optional[str]) -> None:
         if(success):
-            # for symbol in self.mm_strategies:
-            #     self.mm_strategies[symbol].on_order_change(order_id, type='CANCEL')
-            # print("Success")
-            pass
+            for symbol in self.mm_strategies:
+                self.mm_strategies[symbol].on_order_change(order_id, type='CANCEL')
+            print("Success")
         else:
             print(f"Unable to cancel order {order_id}: {error}")
 
     async def bot_handle_order_fill(self, order_id: str, qty: int, price: int):
+        print(f"Fill: {order_id}")
         for symbol in self.mm_strategies:
             self.mm_strategies[symbol].on_order_change(order_id, type='FILL')
 
     async def bot_handle_order_rejected(self, order_id: str, reason: str) -> None:
-        print(f"rejected: {reason}")
+        print(f"{order_id} rejected: {reason}")
         for symbol in self.mm_strategies:
             self.mm_strategies[symbol].on_order_change(order_id, type='REJECT')
 
@@ -79,6 +79,9 @@ class MyXchangeClient(xchange_client.XChangeClient):
             pass
 
     async def generate_and_submit_orders(self):
+        """
+        Generate orders from the market making strategy, submit them, and update market making strategy class
+        """
         for symbol in SYMBOLS:
                 # fair = self.fair_manager.get_fair("BOOK", symbol, "WEIGHTED_FAIR")
                 fair = self.fair_manager.get_fair("BOOK", symbol, "SWM")
@@ -94,14 +97,23 @@ class MyXchangeClient(xchange_client.XChangeClient):
                         self.mm_strategies[symbol].on_order_submit(cur_timestamp, ask_order_id, ask_vol, ask_px, 'ASK')
         
     async def cancel_stale_orders(self):
+        """
+        Obtain stale orders from the market making strategy, submit cancel request, and update market making strategy class
+        """
         for symbol in SYMBOLS:
             if(symbol in self.mm_strategies):
-                _, _, _, _, mid, cur_timestamp = self.fair_manager.get_fair("BOOK", symbol, "SPREAD")
+                _, _, _, _, mid, _ = self.fair_manager.get_fair("BOOK", symbol, "SPREAD")
+                cur_timestamp = time.time()
+                
                 stale_order_ids = self.mm_strategies[symbol].get_stale_orders(mid, cur_timestamp)
                 for stale_order_id in stale_order_ids:
-                    await self.cancel_order(stale_order_id)
+                    if(stale_order_id in self.open_orders):
+                        await self.cancel_order(stale_order_id)
     
     async def trade(self):
+        """
+        Continuous generate orders and cancel stale orders using the market making strategy class
+        """
         await asyncio.sleep(5)
         while(True):
             await self.generate_and_submit_orders()
@@ -110,14 +122,21 @@ class MyXchangeClient(xchange_client.XChangeClient):
             await asyncio.sleep(0.1)
 
     async def tune_params(self):
+        """
+        Periodically tune the market making parameters based on mid price volatility
+        """
         while(True):
             for symbol in SYMBOLS:
                 if(symbol in self.mm_strategies):
                     self.mm_strategies[symbol].tune_params(self.fair_manager.get_tracker("BOOK", symbol, "VOLATILITY"))
+                self.fair_manager.dynamic_tune(symbol)
             
             await asyncio.sleep(0.2)
 
     async def write(self):
+        """
+        Write observed fairs, PnL, positions to local for analytical purposes
+        """
         while(True):
             await asyncio.to_thread(self.fair_manager.write_fairs)
 

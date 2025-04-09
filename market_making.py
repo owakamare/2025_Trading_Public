@@ -56,11 +56,17 @@ class MarketMaking:
         return val * 0.001
     
     def _compute_grad(self, val, param_min, param_max, param_mid):
+        """
+        Normalize difference between `val` and `param_mid`
+        """
         param_range = param_max - param_min
         param_grad = (val - param_mid) / (param_range + 1e-10)
         return param_grad
 
     def _get_new_slack(self, sigma_grad: float):
+        """
+        Get new slack parameter based on mid price volatility
+        """
         slack_range = np.diff(self.slack_intervals).item()
         slack_mid = np.mean(self.slack_intervals).item()
 
@@ -69,6 +75,9 @@ class MarketMaking:
         return new_slack
 
     def _get_new_fade(self, sigma_grad: float):
+        """
+        Get new fade parameter based on mid price volatility
+        """
         fade_range = np.diff(self.fade_intervals).item()
         fade_mid = np.mean(self.fade_intervals).item()
 
@@ -77,7 +86,9 @@ class MarketMaking:
         return new_fade
 
     def _get_skew_volumes(self, fair):
-
+        """
+        Get new quote volume skew based on mid price volatility
+        """
         max_notional_pos = fair * self.max_position
         cur_notional_pos = self.notional_position[-1]
 
@@ -89,6 +100,9 @@ class MarketMaking:
         return vol_bid, vol_ask
 
     def tune_params(self, tracker_volatility: volatility_tracker):
+        """
+        Update slack, fade, quote volume skew using exponential moving average, based on mid price volatility 
+        """
         percent_min = self.sigma_percentiles[0]
         percent_max = self.sigma_percentiles[1]
 
@@ -109,6 +123,9 @@ class MarketMaking:
         self.slack = _ema(self.slack, new_slack, self.tune_ema_alpha)
 
     def generate_orders(self, fair: int):
+        """
+        Generate orders that quotes around the given fair
+        """
         if(fair == None):
             return [], []
         
@@ -131,14 +148,20 @@ class MarketMaking:
         return bids, asks
     
     def on_order_submit(self, cur_timestamp, order_id, vol, px, side: Literal["BID", "ASK"]):
+        """
+        Update open orders 
+        """
         self.open_orders[order_id] = [side, vol, px, cur_timestamp]
         
         if(side == "BID"):
-            self.bids.append((cur_timestamp, px))
+            self.bids.append((cur_timestamp, px, vol))
         elif(side == "ASK"):
-            self.asks.append((cur_timestamp, px))
+            self.asks.append((cur_timestamp, px, vol))
     
     def on_order_change(self, order_id, type: Literal["FILL", "CANCEL", "REJECT"]):
+        """
+        Update open orders, notional positions, and cash based on order fill/cancel/rejection
+        """
         if(order_id not in self.open_orders):
             return
         
@@ -156,6 +179,9 @@ class MarketMaking:
             self.open_orders.pop(order_id)
 
     def get_stale_orders(self, cur_mid, cur_timestamp):
+        """
+        Obtain stale order ids based on timestamp difference or deviation from the current mid price
+        """
         if(None in [cur_mid, cur_timestamp]):
             return []
         
@@ -166,8 +192,8 @@ class MarketMaking:
             if(abs(cur_mid - px) / cur_mid > self.stale_bps or abs(cur_timestamp - timestamp) > self.stale_time):
                 order_ids.append(order_id)
         
-        for order_id in order_ids:
-            self.on_order_change(order_id, 'CANCEL')
+        # for order_id in order_ids:
+        #     self.on_order_change(order_id, 'CANCEL')
             
         return order_ids
 

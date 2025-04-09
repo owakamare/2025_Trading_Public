@@ -52,7 +52,7 @@ class spread_tracker:
 
 class ema_tracker:
     """
-    Tracks EMA fair (optionally weighted by volume)
+    Tracks exponential moving average of prices (optionally weighted by volume)
     """
     def __init__(self, ema_alpha: float, weight_vol: bool):
         self.cum_weight = 0
@@ -133,9 +133,11 @@ class volatility_tracker:
         self.treap.delete(old_volatility, 1)
     
     def update(self, cur_timestamp, mid_series):
-        if(len(mid_series) <= 2):
+        if(len(mid_series) <= self.book_depth):
             return
         
+        mid_series = mid_series[-1 * self.book_depth:]
+
         volatility = np.std(np.diff(np.log(mid_series)))
 
         self.window.append((cur_timestamp, volatility))

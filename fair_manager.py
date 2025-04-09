@@ -7,21 +7,27 @@ from collections import defaultdict
 from stream_fair_utils import spread_tracker, ema_tracker, micro_price_tracker, weighted_moving_window_median_tracker, volume_weighted_avg_tracker, book_imbalance_tracker, orderflow_imbalance_tracker, weighted_fair_tracker, volatility_tracker
 
 class FairManager:
+    """
+    Responsible for computing fairs from multiple methods
+    """
     def __init__(self, symbols, fair_config: dict, tune_config: dict):
         self.symbols = symbols
         self.fair_config = fair_config
         self.tune_config = tune_config
 
+        #Contains tracker class objects
         self.trackers = {
             "TRADE": defaultdict(dict),
             "BOOK": defaultdict(dict)
         }
 
+        #Contains computed fairs
         self.fairs = {
             "TRADE": defaultdict(dict),
             "BOOK": defaultdict(dict)
         }
 
+        #Initialize trackers
         for source in fair_config.keys():
             methods = fair_config[source].keys()
             for symbol in symbols:
@@ -33,6 +39,7 @@ class FairManager:
                         self.trackers[source][symbol][method] = tracker_class(**tracker_params)
                     self.fairs[source][symbol][method] = []
         
+        #Initialize tracker to track spread and mid price
         self.spread_tracker = spread_tracker(symbols = self.symbols)
         for symbol in self.symbols:
             self.fairs['BOOK'][symbol]['SPREAD'] = {
@@ -44,6 +51,7 @@ class FairManager:
                 "timestamps": []
             }
 
+        #Initialize tracker to track a weighted sum of fairs 
         self.weighted_fair_trackers = dict()
         weights = self.fair_config['BOOK']['WEIGHTED_FAIR']['params']['weights']
         weighted_sources = self.fair_config['BOOK']['WEIGHTED_FAIR']['params']['sources']
@@ -83,6 +91,9 @@ class FairManager:
         } [name]
     
     def update_from_book(self, symbol, bids_book: dict, asks_book: dict):
+        """
+        Update fair estimation methods based on order book data
+        """
         cur_timestamp = time.time()
  
         best_bid_px = max(bids_book) if len(bids_book) else None
@@ -124,9 +135,12 @@ class FairManager:
                 self.fairs["BOOK"][symbol][method].append((cur_timestamp, tracker.get()))
             
         self._append_spread_fairs(symbol, best_bid_px, best_bid_vol, best_ask_px, best_ask_vol, mid, cur_timestamp)
-        self.fairs["BOOK"][symbol][method].append((cur_timestamp, self.weighted_fair_trackers[symbol].get()))
+        self.fairs["BOOK"][symbol]["WEIGHTED_FAIR"].append((cur_timestamp, self.weighted_fair_trackers[symbol].get()))
 
     def update_from_trade(self, symbol: str, px: int, vol: int):
+        """
+        Update fair estimation method based on trade messages
+        """
         cur_timestamp = time.time()
 
         for method, tracker in self.trackers["TRADE"][symbol].items():
@@ -140,85 +154,57 @@ class FairManager:
             self.fairs["TRADE"][symbol][method].append((cur_timestamp, tracker.get()))
     
     def dynamic_tune(self, symbol: str):
-        pass
-        # ema_weights = self.tune_config[symbol]['ema_weight']
+        """
+        Dynamically tune the weight of the weighted sum of fairs based on mid price volatility
+        """
 
-        # tracker_volatility = self.trackers['BOOK'][symbol]['VOLATILITY']
+        ema_weights = self.tune_config[symbol]['ema_weight']
+
+        tracker_volatility = self.trackers['BOOK'][symbol]['VOLATILITY']
         
-        # sigma_percentiles = self.tune_config[symbol]['sigma_bounds']
-        # sigmas = [tracker_volatility.percentile(sigma_percentiles[0]), tracker_volatility.percentile(sigma_percentiles[-1])] 
-        # sigma_median = tracker_volatility.percentile(0.5)
-        # sigma_cur = tracker_volatility.get()
-
-        # if(sigma_cur == None or None in sigmas):
-        #     return
+        sigma_percentiles = self.tune_config[symbol]['sigma_bounds']
+        sigmas = [tracker_volatility.percentile(sigma_percentiles[0]), tracker_volatility.percentile(sigma_percentiles[-1])] 
+        sigma_median = tracker_volatility.percentile(0.5)
         
-        # ema_weight_range = np.diff(ema_weights).item()
-        # sigma_range = np.diff(sigmas).item()
+        window = 50
+        if(len(tracker_volatility.window) < range + 1):
+            return
+        
+        sigma_curs = [tracker_volatility.window[-1 * i] for i in range(1, window + 1)]
+        sigma_prevs =  [tracker_volatility.window[-1 * i] for i in range(1, window + 1)]
 
-        # if(sigmas[0] <= sigma_cur and sigma_cur <= sigmas[-1]):
-        #     sigma_grad = (sigma_median - sigma_cur) / sigma_range
-        # else:
-        #     if(sigma_cur > sigmas[-1]):
-        #         sigma_grad = (sigma_cur - sigmas[-1]) / sigma_range
-        #     else:
-        #         sigma_grad = (sigma_cur - sigmas[0]) / sigma_range
+        sigma_cur = np.mean(sigma_curs).item()
+        sigma_prev = np.mean(sigma_prevs).item()
+
+        if(sigma_cur == None or sigma_prev == None or None in sigmas):
+            return
+        
+        ema_weight_range = np.diff(ema_weights).item()
+        sigma_range = np.diff(sigmas).item()
+
+        sign = 1 if (sigma_cur - sigma_prev) > 0 else -1
+
+        if(sigmas[0] <= sigma_cur and sigma_cur <= sigmas[-1]):
+            sigma_grad = (sigma_cur - sigma_median) / sigma_range
+        elif(sigma_cur > sigmas[-1]):
+            sigma_grad = (sigma_cur - sigmas[-1]) / sigma_range
+        else:
+            sigma_grad = (sigma_cur - sigmas[0]) / sigma_range
+        sigma_grad = abs(sigma_grad)
             
-        # d_ema_weight = sigma_grad * ema_weight_range
-        # d_ema_weight = np.clip(d_ema_weight, -0.1, 0.1)
-        # new_ema_weight = self.weighted_fair_trackers[symbol].weights[0] + d_ema_weight
-        # new_ema_weight = np.clip(new_ema_weight, *ema_weights).item()
-        # print(new_ema_weight)
+        d_ema_weight = sign * sigma_grad * ema_weight_range
+        d_ema_weight = np.clip(d_ema_weight, -0.2, 0.2)
+        new_ema_weight = self.weighted_fair_trackers[symbol].weights[0] + d_ema_weight
+        new_ema_weight = np.clip(new_ema_weight, *ema_weights).item()
+        print(sign, sigma_grad, new_ema_weight)
         
-        # self.weighted_fair_trackers[symbol].set_parameters(weights = [new_ema_weight, 1 - new_ema_weight])
-        # ema_weights = self.tune_config[symbol]['ema_weight']
-
-        # tracker_volatility = self.trackers['BOOK'][symbol]['VOLATILITY']
-        
-        # sigma_percentiles = self.tune_config[symbol]['sigma_bounds']
-        # sigmas = [tracker_volatility.percentile(sigma_percentiles[0]), tracker_volatility.percentile(sigma_percentiles[-1])] 
-        # sigma_median = tracker_volatility.percentile(0.5)
-        
-        # window = 50
-        # if(len(tracker_volatility.window) < range + 1):
-        #     return
-        
-        # sigma_curs = [tracker_volatility.window[-1 * i] for i in range(1, window + 1)]
-        # sigma_prevs =  [tracker_volatility.window[-1 * i] for i in range(1, window + 1)]
-
-        # sigma_cur = np.mean(sigma_curs).item()
-        # sigma_prev = np.mean(sigma_prevs).item()
-
-        # if(sigma_cur == None or sigma_prev == None or None in sigmas):
-        #     return
-        
-        # ema_weight_range = np.diff(ema_weights).item()
-        # sigma_range = np.diff(sigmas).item()
-
-        # sign = 1 if (sigma_cur - sigma_prev) > 0 else -1
-
-        # if(sigmas[0] <= sigma_cur and sigma_cur <= sigmas[-1]):
-        #     sigma_grad = (sigma_cur - sigma_median) / sigma_range
-        # elif(sigma_cur > sigmas[-1]):
-        #     sigma_grad = (sigma_cur - sigmas[-1]) / sigma_range
-        # else:
-        #     sigma_grad = (sigma_cur - sigmas[0]) / sigma_range
-        # sigma_grad = abs(sigma_grad)
-            
-        # d_ema_weight = sign * sigma_grad * ema_weight_range
-        # d_ema_weight = np.clip(d_ema_weight, -0.2, 0.2)
-        # new_ema_weight = self.weighted_fair_trackers[symbol].weights[0] + d_ema_weight
-        # new_ema_weight = np.clip(new_ema_weight, *ema_weights).item()
-        # print(sign, sigma_grad, new_ema_weight)
-        
-        # self.weighted_fair_trackers[symbol].set_parameters(weights = [new_ema_weight, 1 - new_ema_weight])
+        self.weighted_fair_trackers[symbol].set_parameters(weights = [new_ema_weight, 1 - new_ema_weight])
 
     def get_tracker(self, source, symbol, method):
         return self.trackers[source][symbol][method]
     """
     AUXILLARY METHODS
     """
-    
     def set_parameters(self, source: str, symbol: str, method: str, **params):
         if(method == "SPREAD"):
             tracker = self.spread_tracker
