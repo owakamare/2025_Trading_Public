@@ -1,0 +1,1540 @@
+
+=== DLR ===
+
+Headline: BREAKING: Time Traveler Stocks Surge After Instagram Post Predicts Market Crash in 2025
+Before: 8526.0
+1s After -> After: 8960.0, Change: +5.0903%
+3s After -> After: 9401.5, Change: +10.2686%
+5s After -> After: 9403.5, Change: +10.2920%
+7s After -> After: 9400.0, Change: +10.2510%
+10s After -> After: 9408.0, Change: +10.3448%
+15s After -> After: 9406.5, Change: +10.3272%
+20s After -> After: 9382.0, Change: +10.0399%
+30s After -> After: 9391.0, Change: +10.1454%
+60s After -> After: 9976.0, Change: +17.0068%
+
+Headline: BREAKING: Investor Predicts Major Market Shifts Based on Fibonacci Sequence and Aliens
+Before: 8526.0
+1s After -> After: 9967.5, Change: +16.9071%
+3s After -> After: 9960.5, Change: +16.8250%
+5s After -> After: 9983.0, Change: +17.0889%
+7s After -> After: 9972.5, Change: +16.9658%
+10s After -> After: 9972.0, Change: +16.9599%
+15s After -> After: 9978.0, Change: +17.0303%
+20s After -> After: 9997.5, Change: +17.2590%
+30s After -> After: 10000.5, Change: +17.2942%
+60s After -> After: 10012.0, Change: +17.4290%
+
+Headline: BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques
+Before: 8526.0
+1s After -> After: 9990.0, Change: +17.1710%
+3s After -> After: 10001.5, Change: +17.3059%
+5s After -> After: 10000.0, Change: +17.2883%
+7s After -> After: 10000.5, Change: +17.2942%
+10s After -> After: 10014.0, Change: +17.4525%
+15s After -> After: 9998.5, Change: +17.2707%
+20s After -> After: 9999.0, Change: +17.2766%
+30s After -> After: 10009.0, Change: +17.3939%
+60s After -> After: 5000.5, Change: -41.3500%
+
+Headline: BREAKING: Investor Claims UFO Technology Is Behind Recent Surge in Quantum Cryptocurrencies
+Before: 8526.0
+1s After -> After: 5237.0, Change: -38.5761%
+3s After -> After: 5492.5, Change: -35.5794%
+5s After -> After: 5496.0, Change: -35.5384%
+7s After -> After: 5485.0, Change: -35.6674%
+10s After -> After: 5486.0, Change: -35.6556%
+15s After -> After: 5486.5, Change: -35.6498%
+20s After -> After: 5338.0, Change: -37.3915%
+30s After -> After: 5348.5, Change: -37.2684%
+60s After -> After: 6092.5, Change: -28.5421%
+
+Headline: BREAKING: New Cryptocurrency Inspired by Time Travel Could Change the Market Forever
+Before: 8526.0
+1s After -> After: 5380.5, Change: -36.8930%
+3s After -> After: 5429.0, Change: -36.3242%
+5s After -> After: 5453.0, Change: -36.0427%
+7s After -> After: 5431.0, Change: -36.3007%
+10s After -> After: 5433.0, Change: -36.2773%
+15s After -> After: 5435.5, Change: -36.2479%
+20s After -> After: 6082.5, Change: -28.6594%
+30s After -> After: 6091.5, Change: -28.5538%
+60s After -> After: 5610.0, Change: -34.2013%
+
+Headline: BREAKING: Analyst Predicts Stock Market Will Follow Cycles of the Moon, Wall Street Unmoved
+Before: 8526.0
+1s After -> After: 5391.5, Change: -36.7640%
+3s After -> After: 5250.5, Change: -38.4178%
+5s After -> After: 5255.0, Change: -38.3650%
+7s After -> After: 5252.5, Change: -38.3943%
+10s After -> After: 5244.5, Change: -38.4882%
+15s After -> After: 5253.0, Change: -38.3885%
+20s After -> After: 4906.0, Change: -42.4584%
+30s After -> After: 4913.5, Change: -42.3704%
+60s After -> After: 5438.5, Change: -36.2128%
+
+Headline: BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques-1
+Before: 8526.0
+1s After -> After: 4783.0, Change: -43.9010%
+3s After -> After: 4630.5, Change: -45.6897%
+5s After -> After: 4632.5, Change: -45.6662%
+7s After -> After: 4643.5, Change: -45.5372%
+10s After -> After: 4637.0, Change: -45.6134%
+15s After -> After: 4632.0, Change: -45.6721%
+20s After -> After: 5454.5, Change: -36.0251%
+30s After -> After: 5443.5, Change: -36.1541%
+60s After -> After: 6038.0, Change: -29.1813%
+
+Headline: BREAKING: Investors Buy Into ‘HologramCoin’ After Viral ‘Future Stock’ Ad
+Before: 8526.0
+1s After -> After: 6291.5, Change: -26.2081%
+3s After -> After: 6550.5, Change: -23.1703%
+5s After -> After: 6551.0, Change: -23.1644%
+7s After -> After: 6541.0, Change: -23.2817%
+10s After -> After: 6554.0, Change: -23.1293%
+15s After -> After: 6546.5, Change: -23.2172%
+20s After -> After: 6721.5, Change: -21.1647%
+30s After -> After: 6739.0, Change: -20.9594%
+60s After -> After: 5882.0, Change: -31.0110%
+
+Headline: BREAKING: Expert Predicts Market Crash Due to Upcoming Solar Flare, Investors Ignore It
+Before: 8526.0
+1s After -> After: 6544.0, Change: -23.2465%
+3s After -> After: 6349.0, Change: -25.5337%
+5s After -> After: 6336.0, Change: -25.6861%
+7s After -> After: 6331.5, Change: -25.7389%
+10s After -> After: 6328.0, Change: -25.7800%
+15s After -> After: 6343.0, Change: -25.6040%
+20s After -> After: 5878.5, Change: -31.0521%
+30s After -> After: 5882.5, Change: -31.0052%
+60s After -> After: 6035.5, Change: -29.2106%
+
+Headline: BREAKING: MemeCoin Based on Ancient Runes Surges in Popularity Among Young Investors
+Before: 8526.0
+1s After -> After: 6342.0, Change: -25.6158%
+3s After -> After: 6674.0, Change: -21.7218%
+5s After -> After: 6660.0, Change: -21.8860%
+7s After -> After: 6646.5, Change: -22.0443%
+10s After -> After: 6651.0, Change: -21.9916%
+15s After -> After: 6662.5, Change: -21.8567%
+20s After -> After: 7091.0, Change: -16.8309%
+30s After -> After: 7106.0, Change: -16.6549%
+60s After -> After: 6347.0, Change: -25.5571%
+
+Headline: BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory
+Before: 8526.0
+1s After -> After: 6868.0, Change: -19.4464%
+3s After -> After: 6642.5, Change: -22.0913%
+5s After -> After: 6642.0, Change: -22.0971%
+7s After -> After: 6645.5, Change: -22.0561%
+10s After -> After: 6645.5, Change: -22.0561%
+15s After -> After: 6634.5, Change: -22.1851%
+20s After -> After: 6340.0, Change: -25.6392%
+30s After -> After: 6345.5, Change: -25.5747%
+60s After -> After: 5515.5, Change: -35.3096%
+
+Headline: BREAKING: Area 51 to Start Mining Crypto? Investors React by Buying AlienCoins
+Before: 8526.0
+1s After -> After: 5437.0, Change: -36.2304%
+3s After -> After: 5341.5, Change: -37.3505%
+5s After -> After: 5324.0, Change: -37.5557%
+7s After -> After: 5348.0, Change: -37.2742%
+10s After -> After: 5333.5, Change: -37.4443%
+15s After -> After: 5339.0, Change: -37.3798%
+20s After -> After: 4836.0, Change: -43.2794%
+30s After -> After: 4825.0, Change: -43.4084%
+60s After -> After: 5100.0, Change: -40.1830%
+
+Headline: BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory-1
+Before: 8526.0
+1s After -> After: 4922.0, Change: -42.2707%
+3s After -> After: 5019.5, Change: -41.1271%
+5s After -> After: 5032.0, Change: -40.9805%
+7s After -> After: 5033.0, Change: -40.9688%
+10s After -> After: 5033.5, Change: -40.9629%
+15s After -> After: 5029.0, Change: -41.0157%
+20s After -> After: 5097.0, Change: -40.2182%
+30s After -> After: 5088.5, Change: -40.3179%
+60s After -> After: 3456.5, Change: -59.4593%
+
+Headline: BREAKING: Analyst Claims That the Stock Market Is Controlled by Shape-Shifting Reptiles
+Before: 8526.0
+1s After -> After: 3185.0, Change: -62.6437%
+3s After -> After: 2900.5, Change: -65.9805%
+5s After -> After: 2898.5, Change: -66.0040%
+7s After -> After: 2889.5, Change: -66.1095%
+10s After -> After: 2894.0, Change: -66.0568%
+15s After -> After: 2901.0, Change: -65.9747%
+20s After -> After: 3039.5, Change: -64.3502%
+30s After -> After: 3034.0, Change: -64.4147%
+60s After -> After: 2602.5, Change: -69.4757%
+
+Headline: BREAKING: Local Investor Claims to Have Gained Stock Market Success by Talking to His Plants
+Before: 8526.0
+1s After -> After: 2975.0, Change: -65.1067%
+3s After -> After: 2764.5, Change: -67.5757%
+5s After -> After: 2768.0, Change: -67.5346%
+7s After -> After: 2756.5, Change: -67.6695%
+10s After -> After: 2756.5, Change: -67.6695%
+15s After -> After: 2764.0, Change: -67.5815%
+20s After -> After: 2609.0, Change: -69.3995%
+30s After -> After: 2603.5, Change: -69.4640%
+60s After -> After: 1173.0, Change: -86.2421%
+
+Headline: BREAKING: MemeCoin Based on Famous Internet Conspiracies Launches, Market Doubts Its Longevity
+Before: 8526.0
+1s After -> After: 1741.5, Change: -79.5742%
+3s After -> After: 2318.5, Change: -72.8067%
+5s After -> After: 2323.5, Change: -72.7481%
+7s After -> After: 2325.0, Change: -72.7305%
+10s After -> After: 2316.0, Change: -72.8360%
+15s After -> After: 2335.0, Change: -72.6132%
+20s After -> After: 2368.0, Change: -72.2261%
+30s After -> After: 2406.5, Change: -71.7746%
+60s After -> After: 3132.5, Change: -63.2594%
+
+Headline: BREAKING: Conspiracy Theorists Claim the Moon Landing Was Just a Big Bitcoin Mining Operation
+Before: 8526.0
+1s After -> After: 2224.0, Change: -73.9151%
+3s After -> After: 2048.0, Change: -75.9794%
+5s After -> After: 2064.0, Change: -75.7917%
+7s After -> After: 2051.0, Change: -75.9442%
+10s After -> After: 2060.0, Change: -75.8386%
+15s After -> After: 2051.5, Change: -75.9383%
+20s After -> After: 3128.5, Change: -63.3064%
+30s After -> After: 3128.5, Change: -63.3064%
+60s After -> After: 2245.5, Change: -73.6629%
+
+Headline: BREAKING: Time Traveler Advises Investors to Buy Stock in 2026, Everyone Ignores It
+Before: 8526.0
+1s After -> After: 2309.5, Change: -72.9123%
+3s After -> After: 2374.0, Change: -72.1558%
+5s After -> After: 2367.0, Change: -72.2379%
+7s After -> After: 2375.0, Change: -72.1440%
+10s After -> After: 2381.5, Change: -72.0678%
+15s After -> After: 2368.5, Change: -72.2203%
+20s After -> After: 3808.5, Change: -55.3308%
+30s After -> After: 3795.5, Change: -55.4832%
+60s After -> After: 4452.0, Change: -47.7833%
+
+Headline: BREAKING: New MemeCoin ‘GhostCoin’ Gains Popularity After Haunted House Auction
+Before: 8526.0
+1s After -> After: 3795.0, Change: -55.4891%
+3s After -> After: 3630.5, Change: -57.4185%
+5s After -> After: 3615.5, Change: -57.5944%
+7s After -> After: 3620.5, Change: -57.5358%
+10s After -> After: 3616.0, Change: -57.5886%
+15s After -> After: 3612.0, Change: -57.6355%
+20s After -> After: 4455.0, Change: -47.7481%
+30s After -> After: 4454.5, Change: -47.7539%
+60s After -> After: 4226.0, Change: -50.4340%
+
+Headline: BREAKING: Cryptocurrency ‘DoppelCoin’ Gains Popularity After Claims of Multiple Realities
+Before: 8526.0
+1s After -> After: 4250.0, Change: -50.1525%
+3s After -> After: 4249.5, Change: -50.1583%
+5s After -> After: 4268.0, Change: -49.9414%
+7s After -> After: 4245.0, Change: -50.2111%
+10s After -> After: 4259.0, Change: -50.0469%
+15s After -> After: 4254.5, Change: -50.0997%
+20s After -> After: 4300.0, Change: -49.5660%
+30s After -> After: 4295.5, Change: -49.6188%
+
+Headline: BREAKING: Pyramids Linked to Global Finance Systems by Unknown Source
+Before: 8526.0
+1s After -> After: 4371.0, Change: -48.7333%
+3s After -> After: 4656.0, Change: -45.3906%
+5s After -> After: 4649.5, Change: -45.4668%
+7s After -> After: 4658.0, Change: -45.3671%
+
+--- Summary Stats for DLR ---
+Volatility (Std Dev of % Change per Interval):
+  1s: 27.3651%
+  3s: 27.7675%
+  5s: 27.7752%
+  7s: 27.7685%
+  10s: 28.4513%
+  15s: 28.4373%
+  20s: 26.4927%
+  30s: 26.5174%
+  60s: 26.3459%
+
+Directional Consistency (% of intervals that increased):
+  1s: 14.29%
+  3s: 14.29%
+  5s: 14.29%
+  7s: 14.29%
+  10s: 15.00%
+  15s: 15.00%
+  20s: 15.00%
+  30s: 15.00%
+  60s: 10.53%
+
+Time to Max Impact (avg interval where max change occurs):
+  Avg: 27.81s
+
+Overall Aggregated Impact:
+  1s -> Mean: -38.0243%, Median: -38.5761%
+  3s -> Mean: -37.6225%, Median: -38.4178%
+  5s -> Mean: -37.6015%, Median: -38.3650%
+  7s -> Mean: -37.6412%, Median: -38.3943%
+  10s -> Mean: -37.2373%, Median: -37.9663%
+  15s -> Mean: -37.2326%, Median: -37.8842%
+  20s -> Mean: -35.0035%, Median: -38.8049%
+  30s -> Mean: -34.9625%, Median: -38.7931%
+  60s -> Mean: -39.2968%, Median: -36.2128%
+
+Reversion vs Momentum:
+  BREAKING: Time Traveler Stocks Surge After Instagram Post Predicts Market Crash in 2025: ↑ Momentum
+  BREAKING: Investor Predicts Major Market Shifts Based on Fibonacci Sequence and Aliens: ↑ Momentum
+  BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques: ↓ Reversion
+  BREAKING: Investor Claims UFO Technology Is Behind Recent Surge in Quantum Cryptocurrencies: ↑ Momentum
+  BREAKING: New Cryptocurrency Inspired by Time Travel Could Change the Market Forever: ↑ Momentum
+  BREAKING: Analyst Predicts Stock Market Will Follow Cycles of the Moon, Wall Street Unmoved: ↑ Momentum
+  BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques-1: ↑ Momentum
+  BREAKING: Investors Buy Into ‘HologramCoin’ After Viral ‘Future Stock’ Ad: ↓ Reversion
+  BREAKING: Expert Predicts Market Crash Due to Upcoming Solar Flare, Investors Ignore It: ↓ Reversion
+  BREAKING: MemeCoin Based on Ancient Runes Surges in Popularity Among Young Investors: ↑ Momentum
+  BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory: ↓ Reversion
+  BREAKING: Area 51 to Start Mining Crypto? Investors React by Buying AlienCoins: ↓ Reversion
+  BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory-1: ↓ Reversion
+  BREAKING: Analyst Claims That the Stock Market Is Controlled by Shape-Shifting Reptiles: ↓ Reversion
+  BREAKING: Local Investor Claims to Have Gained Stock Market Success by Talking to His Plants: ↓ Reversion
+  BREAKING: MemeCoin Based on Famous Internet Conspiracies Launches, Market Doubts Its Longevity: ↑ Momentum
+  BREAKING: Conspiracy Theorists Claim the Moon Landing Was Just a Big Bitcoin Mining Operation: ↑ Momentum
+  BREAKING: Time Traveler Advises Investors to Buy Stock in 2026, Everyone Ignores It: ↑ Momentum
+  BREAKING: New MemeCoin ‘GhostCoin’ Gains Popularity After Haunted House Auction: ↑ Momentum
+  BREAKING: Cryptocurrency ‘DoppelCoin’ Gains Popularity After Claims of Multiple Realities: ↑ Momentum
+  BREAKING: Pyramids Linked to Global Finance Systems by Unknown Source: ↑ Momentum
+
+=== AKIM ===
+
+Headline: BREAKING: Time Traveler Stocks Surge After Instagram Post Predicts Market Crash in 2025
+Before: 4145.5
+1s After -> After: 3923.0, Change: -5.3673%
+3s After -> After: 3701.0, Change: -10.7225%
+5s After -> After: 3695.0, Change: -10.8672%
+7s After -> After: 3680.5, Change: -11.2170%
+10s After -> After: 3689.5, Change: -10.9999%
+15s After -> After: 3681.0, Change: -11.2049%
+20s After -> After: 3710.0, Change: -10.5054%
+30s After -> After: 3689.0, Change: -11.0119%
+60s After -> After: 3506.0, Change: -15.4264%
+
+Headline: BREAKING: Investor Predicts Major Market Shifts Based on Fibonacci Sequence and Aliens
+Before: 4145.5
+1s After -> After: 3489.5, Change: -15.8244%
+3s After -> After: 3523.0, Change: -15.0163%
+5s After -> After: 3540.5, Change: -14.5941%
+7s After -> After: 3528.5, Change: -14.8836%
+10s After -> After: 3547.5, Change: -14.4253%
+15s After -> After: 3535.5, Change: -14.7148%
+20s After -> After: 3544.0, Change: -14.5097%
+30s After -> After: 3525.0, Change: -14.9680%
+60s After -> After: 3484.5, Change: -15.9450%
+
+Headline: BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques
+Before: 4145.5
+1s After -> After: 3529.5, Change: -14.8595%
+3s After -> After: 3491.5, Change: -15.7761%
+5s After -> After: 3485.0, Change: -15.9329%
+7s After -> After: 3499.5, Change: -15.5832%
+10s After -> After: 3491.0, Change: -15.7882%
+15s After -> After: 3487.5, Change: -15.8726%
+20s After -> After: 3494.0, Change: -15.7158%
+30s After -> After: 3491.0, Change: -15.7882%
+60s After -> After: 6989.0, Change: +68.5924%
+
+Headline: BREAKING: Investor Claims UFO Technology Is Behind Recent Surge in Quantum Cryptocurrencies
+Before: 4145.5
+1s After -> After: 6931.5, Change: +67.2054%
+3s After -> After: 6700.0, Change: +61.6210%
+5s After -> After: 6664.5, Change: +60.7647%
+7s After -> After: 6708.0, Change: +61.8140%
+10s After -> After: 6670.5, Change: +60.9094%
+15s After -> After: 6661.0, Change: +60.6803%
+20s After -> After: 6815.5, Change: +64.4072%
+30s After -> After: 6797.5, Change: +63.9730%
+60s After -> After: 5924.0, Change: +42.9019%
+
+Headline: BREAKING: New Cryptocurrency Inspired by Time Travel Could Change the Market Forever
+Before: 4145.5
+1s After -> After: 6798.0, Change: +63.9850%
+3s After -> After: 6604.0, Change: +59.3053%
+5s After -> After: 6594.5, Change: +59.0761%
+7s After -> After: 6600.5, Change: +59.2208%
+10s After -> After: 6587.5, Change: +58.9072%
+15s After -> After: 6566.0, Change: +58.3886%
+20s After -> After: 5923.0, Change: +42.8778%
+30s After -> After: 5920.5, Change: +42.8175%
+60s After -> After: 6275.0, Change: +51.3690%
+
+Headline: BREAKING: Analyst Predicts Stock Market Will Follow Cycles of the Moon, Wall Street Unmoved
+Before: 4145.5
+1s After -> After: 6375.5, Change: +53.7933%
+3s After -> After: 6484.0, Change: +56.4106%
+5s After -> After: 6458.0, Change: +55.7834%
+7s After -> After: 6483.0, Change: +56.3864%
+10s After -> After: 6469.5, Change: +56.0608%
+15s After -> After: 6481.5, Change: +56.3503%
+20s After -> After: 6728.0, Change: +62.2965%
+30s After -> After: 6713.5, Change: +61.9467%
+60s After -> After: 6441.5, Change: +55.3854%
+
+Headline: BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques-1
+Before: 4145.5
+1s After -> After: 6877.5, Change: +65.9028%
+3s After -> After: 7038.0, Change: +69.7745%
+5s After -> After: 7053.0, Change: +70.1363%
+7s After -> After: 7027.5, Change: +69.5212%
+10s After -> After: 7044.0, Change: +69.9192%
+15s After -> After: 7046.0, Change: +69.9674%
+20s After -> After: 6439.0, Change: +55.3251%
+30s After -> After: 6434.0, Change: +55.2044%
+60s After -> After: 5916.5, Change: +42.7210%
+
+Headline: BREAKING: Investors Buy Into ‘HologramCoin’ After Viral ‘Future Stock’ Ad
+Before: 4145.5
+1s After -> After: 5664.0, Change: +36.6301%
+3s After -> After: 5389.0, Change: +29.9964%
+5s After -> After: 5398.5, Change: +30.2255%
+7s After -> After: 5386.0, Change: +29.9240%
+10s After -> After: 5401.0, Change: +30.2859%
+15s After -> After: 5416.0, Change: +30.6477%
+20s After -> After: 5233.5, Change: +26.2453%
+30s After -> After: 5228.0, Change: +26.1127%
+60s After -> After: 6030.0, Change: +45.4589%
+
+Headline: BREAKING: Expert Predicts Market Crash Due to Upcoming Solar Flare, Investors Ignore It
+Before: 4145.5
+1s After -> After: 5410.0, Change: +30.5030%
+3s After -> After: 5641.5, Change: +36.0873%
+5s After -> After: 5627.5, Change: +35.7496%
+7s After -> After: 5620.5, Change: +35.5808%
+10s After -> After: 5635.0, Change: +35.9305%
+15s After -> After: 5619.0, Change: +35.5446%
+20s After -> After: 6028.5, Change: +45.4227%
+30s After -> After: 6031.5, Change: +45.4951%
+60s After -> After: 5921.5, Change: +42.8416%
+
+Headline: BREAKING: MemeCoin Based on Ancient Runes Surges in Popularity Among Young Investors
+Before: 4145.5
+1s After -> After: 5582.0, Change: +34.6520%
+3s After -> After: 5276.0, Change: +27.2705%
+5s After -> After: 5271.5, Change: +27.1620%
+7s After -> After: 5273.0, Change: +27.1982%
+10s After -> After: 5282.5, Change: +27.4273%
+15s After -> After: 5276.0, Change: +27.2705%
+20s After -> After: 4917.0, Change: +18.6105%
+30s After -> After: 4936.0, Change: +19.0689%
+60s After -> After: 5570.5, Change: +34.3746%
+
+Headline: BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory
+Before: 4145.5
+1s After -> After: 4916.5, Change: +18.5985%
+3s After -> After: 5322.0, Change: +28.3802%
+5s After -> After: 5312.5, Change: +28.1510%
+7s After -> After: 5323.5, Change: +28.4164%
+10s After -> After: 5336.5, Change: +28.7299%
+15s After -> After: 5317.0, Change: +28.2596%
+20s After -> After: 5562.0, Change: +34.1696%
+30s After -> After: 5566.5, Change: +34.2781%
+60s After -> After: 6062.5, Change: +46.2429%
+
+Headline: BREAKING: Area 51 to Start Mining Crypto? Investors React by Buying AlienCoins
+Before: 4145.5
+1s After -> After: 6095.0, Change: +47.0269%
+3s After -> After: 6085.0, Change: +46.7857%
+5s After -> After: 6101.0, Change: +47.1716%
+7s After -> After: 6089.0, Change: +46.8822%
+10s After -> After: 6117.5, Change: +47.5697%
+15s After -> After: 6097.0, Change: +47.0751%
+20s After -> After: 6430.5, Change: +55.1200%
+30s After -> After: 6443.5, Change: +55.4336%
+60s After -> After: 6349.5, Change: +53.1661%
+
+Headline: BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory-1
+Before: 4145.5
+1s After -> After: 6429.5, Change: +55.0959%
+3s After -> After: 6372.0, Change: +53.7088%
+5s After -> After: 6363.0, Change: +53.4917%
+7s After -> After: 6382.5, Change: +53.9621%
+10s After -> After: 6389.0, Change: +54.1189%
+15s After -> After: 6371.5, Change: +53.6968%
+20s After -> After: 6340.0, Change: +52.9369%
+30s After -> After: 6346.0, Change: +53.0817%
+60s After -> After: 7734.0, Change: +86.5637%
+
+Headline: BREAKING: Analyst Claims That the Stock Market Is Controlled by Shape-Shifting Reptiles
+Before: 4145.5
+1s After -> After: 7761.5, Change: +87.2271%
+3s After -> After: 8445.0, Change: +103.7149%
+5s After -> After: 8461.0, Change: +104.1008%
+7s After -> After: 8442.0, Change: +103.6425%
+10s After -> After: 8417.0, Change: +103.0394%
+15s After -> After: 8457.5, Change: +104.0164%
+20s After -> After: 8317.5, Change: +100.6392%
+30s After -> After: 8303.5, Change: +100.3015%
+60s After -> After: 8600.5, Change: +107.4659%
+
+Headline: BREAKING: Local Investor Claims to Have Gained Stock Market Success by Talking to His Plants
+Before: 4145.5
+1s After -> After: 8299.5, Change: +100.2050%
+3s After -> After: 8480.0, Change: +104.5592%
+5s After -> After: 8469.5, Change: +104.3059%
+7s After -> After: 8484.5, Change: +104.6677%
+10s After -> After: 8464.0, Change: +104.1732%
+15s After -> After: 8463.0, Change: +104.1491%
+20s After -> After: 8615.0, Change: +107.8157%
+30s After -> After: 8599.5, Change: +107.4418%
+60s After -> After: 11253.5, Change: +171.4630%
+
+Headline: BREAKING: MemeCoin Based on Famous Internet Conspiracies Launches, Market Doubts Its Longevity
+Before: 4145.5
+1s After -> After: 10819.0, Change: +160.9818%
+3s After -> After: 9149.0, Change: +120.6971%
+5s After -> After: 9133.5, Change: +120.3232%
+7s After -> After: 9130.5, Change: +120.2509%
+10s After -> After: 9125.0, Change: +120.1182%
+15s After -> After: 9165.0, Change: +121.0831%
+20s After -> After: 9059.0, Change: +118.5261%
+30s After -> After: 9028.5, Change: +117.7904%
+60s After -> After: 8072.5, Change: +94.7292%
+
+Headline: BREAKING: Conspiracy Theorists Claim the Moon Landing Was Just a Big Bitcoin Mining Operation
+Before: 4145.5
+1s After -> After: 9532.0, Change: +129.9361%
+3s After -> After: 10045.0, Change: +142.3109%
+5s After -> After: 10062.0, Change: +142.7210%
+7s After -> After: 10038.0, Change: +142.1421%
+10s After -> After: 10038.5, Change: +142.1541%
+15s After -> After: 10047.0, Change: +142.3592%
+20s After -> After: 8050.5, Change: +94.1985%
+30s After -> After: 8077.5, Change: +94.8498%
+60s After -> After: 9524.0, Change: +129.7431%
+
+Headline: BREAKING: Time Traveler Advises Investors to Buy Stock in 2026, Everyone Ignores It
+Before: 4145.5
+1s After -> After: 9496.0, Change: +129.0677%
+3s After -> After: 9430.5, Change: +127.4876%
+5s After -> After: 9451.0, Change: +127.9821%
+7s After -> After: 9442.5, Change: +127.7771%
+10s After -> After: 9443.0, Change: +127.7892%
+15s After -> After: 9463.0, Change: +128.2716%
+20s After -> After: 7120.5, Change: +71.7646%
+30s After -> After: 7135.5, Change: +72.1264%
+60s After -> After: 5289.5, Change: +27.5962%
+
+Headline: BREAKING: New MemeCoin ‘GhostCoin’ Gains Popularity After Haunted House Auction
+Before: 4145.5
+1s After -> After: 6906.0, Change: +66.5903%
+3s After -> After: 6655.5, Change: +60.5476%
+5s After -> After: 6658.0, Change: +60.6079%
+7s After -> After: 6684.5, Change: +61.2471%
+10s After -> After: 6661.5, Change: +60.6923%
+15s After -> After: 6646.0, Change: +60.3184%
+20s After -> After: 5298.5, Change: +27.8133%
+30s After -> After: 5287.5, Change: +27.5479%
+60s After -> After: 5435.5, Change: +31.1181%
+
+Headline: BREAKING: Cryptocurrency ‘DoppelCoin’ Gains Popularity After Claims of Multiple Realities
+Before: 4145.5
+1s After -> After: 5473.0, Change: +32.0227%
+3s After -> After: 5435.5, Change: +31.1181%
+5s After -> After: 5443.5, Change: +31.3111%
+7s After -> After: 5443.0, Change: +31.2990%
+10s After -> After: 5423.5, Change: +30.8286%
+15s After -> After: 5418.5, Change: +30.7080%
+20s After -> After: 5393.0, Change: +30.0929%
+30s After -> After: 5413.0, Change: +30.5753%
+
+Headline: BREAKING: Pyramids Linked to Global Finance Systems by Unknown Source
+Before: 4145.5
+1s After -> After: 5377.5, Change: +29.7190%
+3s After -> After: 5337.0, Change: +28.7420%
+5s After -> After: 5323.0, Change: +28.4043%
+7s After -> After: 5323.5, Change: +28.4164%
+
+--- Summary Stats for AKIM ---
+Volatility (Std Dev of % Change per Interval):
+  1s: 46.5470%
+  3s: 44.9187%
+  5s: 44.9795%
+  7s: 44.9249%
+  10s: 45.5396%
+  15s: 45.7943%
+  20s: 38.5941%
+  30s: 38.5752%
+  60s: 45.2586%
+
+Directional Consistency (% of intervals that increased):
+  1s: 85.71%
+  3s: 85.71%
+  5s: 85.71%
+  7s: 85.71%
+  10s: 85.00%
+  15s: 85.00%
+  20s: 85.00%
+  30s: 85.00%
+  60s: 89.47%
+
+Time to Max Impact (avg interval where max change occurs):
+  Avg: 27.52s
+
+Overall Aggregated Impact:
+  1s -> Mean: +55.8615%, Median: +53.7933%
+  3s -> Mean: +54.6192%, Median: +53.7088%
+  5s -> Mean: +54.5750%, Median: +53.4917%
+  7s -> Mean: +54.6031%, Median: +53.9621%
+  10s -> Mean: +55.8720%, Median: +55.0898%
+  15s -> Mean: +55.8497%, Median: +55.0236%
+  20s -> Mean: +48.3766%, Median: +49.1798%
+  30s -> Mean: +48.3138%, Median: +49.2884%
+  60s -> Mean: +57.9138%, Median: +46.2429%
+
+Reversion vs Momentum:
+  BREAKING: Time Traveler Stocks Surge After Instagram Post Predicts Market Crash in 2025: ↓ Reversion
+  BREAKING: Investor Predicts Major Market Shifts Based on Fibonacci Sequence and Aliens: ↓ Reversion
+  BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques: ↑ Momentum
+  BREAKING: Investor Claims UFO Technology Is Behind Recent Surge in Quantum Cryptocurrencies: ↓ Reversion
+  BREAKING: New Cryptocurrency Inspired by Time Travel Could Change the Market Forever: ↓ Reversion
+  BREAKING: Analyst Predicts Stock Market Will Follow Cycles of the Moon, Wall Street Unmoved: ↑ Momentum
+  BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques-1: ↓ Reversion
+  BREAKING: Investors Buy Into ‘HologramCoin’ After Viral ‘Future Stock’ Ad: ↑ Momentum
+  BREAKING: Expert Predicts Market Crash Due to Upcoming Solar Flare, Investors Ignore It: ↑ Momentum
+  BREAKING: MemeCoin Based on Ancient Runes Surges in Popularity Among Young Investors: ↓ Reversion
+  BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory: ↑ Momentum
+  BREAKING: Area 51 to Start Mining Crypto? Investors React by Buying AlienCoins: ↑ Momentum
+  BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory-1: ↑ Momentum
+  BREAKING: Analyst Claims That the Stock Market Is Controlled by Shape-Shifting Reptiles: ↑ Momentum
+  BREAKING: Local Investor Claims to Have Gained Stock Market Success by Talking to His Plants: ↑ Momentum
+  BREAKING: MemeCoin Based on Famous Internet Conspiracies Launches, Market Doubts Its Longevity: ↓ Reversion
+  BREAKING: Conspiracy Theorists Claim the Moon Landing Was Just a Big Bitcoin Mining Operation: ↓ Reversion
+  BREAKING: Time Traveler Advises Investors to Buy Stock in 2026, Everyone Ignores It: ↓ Reversion
+  BREAKING: New MemeCoin ‘GhostCoin’ Gains Popularity After Haunted House Auction: ↓ Reversion
+  BREAKING: Cryptocurrency ‘DoppelCoin’ Gains Popularity After Claims of Multiple Realities: ↓ Reversion
+  BREAKING: Pyramids Linked to Global Finance Systems by Unknown Source: ↓ Reversion
+
+=== APT ===
+
+Headline: BREAKING: Time Traveler Stocks Surge After Instagram Post Predicts Market Crash in 2025
+Before: 931.0
+1s After -> After: 947.5, Change: +1.7723%
+3s After -> After: 1166.0, Change: +25.2417%
+5s After -> After: 1157.5, Change: +24.3287%
+7s After -> After: 1153.5, Change: +23.8990%
+10s After -> After: 1152.0, Change: +23.7379%
+15s After -> After: 1166.5, Change: +25.2954%
+20s After -> After: 1158.0, Change: +24.3824%
+30s After -> After: 1148.0, Change: +23.3083%
+60s After -> After: 1141.5, Change: +22.6101%
+
+Headline: BREAKING: Investor Predicts Major Market Shifts Based on Fibonacci Sequence and Aliens
+Before: 931.0
+1s After -> After: 1143.5, Change: +22.8249%
+3s After -> After: 1003.0, Change: +7.7336%
+5s After -> After: 1005.0, Change: +7.9484%
+7s After -> After: 1005.0, Change: +7.9484%
+10s After -> After: 1004.0, Change: +7.8410%
+15s After -> After: 1012.0, Change: +8.7003%
+20s After -> After: 1018.0, Change: +9.3448%
+30s After -> After: 1016.0, Change: +9.1300%
+60s After -> After: 1148.0, Change: +23.3083%
+
+Headline: BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques
+Before: 931.0
+1s After -> After: 1018.5, Change: +9.3985%
+3s After -> After: 1159.5, Change: +24.5435%
+5s After -> After: 1154.0, Change: +23.9527%
+7s After -> After: 1151.5, Change: +23.6842%
+10s After -> After: 1152.5, Change: +23.7916%
+15s After -> After: 1152.0, Change: +23.7379%
+20s After -> After: 1164.5, Change: +25.0806%
+30s After -> After: 1147.5, Change: +23.2546%
+60s After -> After: 995.0, Change: +6.8743%
+
+Headline: BREAKING: Investor Claims UFO Technology Is Behind Recent Surge in Quantum Cryptocurrencies
+Before: 931.0
+1s After -> After: 948.0, Change: +1.8260%
+3s After -> After: 899.0, Change: -3.4372%
+5s After -> After: 896.0, Change: -3.7594%
+7s After -> After: 888.0, Change: -4.6187%
+10s After -> After: 892.5, Change: -4.1353%
+15s After -> After: 902.0, Change: -3.1149%
+20s After -> After: 899.0, Change: -3.4372%
+30s After -> After: 903.0, Change: -3.0075%
+60s After -> After: 975.5, Change: +4.7798%
+
+Headline: BREAKING: New Cryptocurrency Inspired by Time Travel Could Change the Market Forever
+Before: 931.0
+1s After -> After: 899.0, Change: -3.4372%
+3s After -> After: 981.0, Change: +5.3706%
+5s After -> After: 989.5, Change: +6.2836%
+7s After -> After: 992.0, Change: +6.5521%
+10s After -> After: 985.0, Change: +5.8002%
+15s After -> After: 966.0, Change: +3.7594%
+20s After -> After: 976.0, Change: +4.8335%
+30s After -> After: 974.0, Change: +4.6187%
+60s After -> After: 969.5, Change: +4.1353%
+
+Headline: BREAKING: Analyst Predicts Stock Market Will Follow Cycles of the Moon, Wall Street Unmoved
+Before: 931.0
+1s After -> After: 971.0, Change: +4.2965%
+3s After -> After: 970.0, Change: +4.1890%
+5s After -> After: 969.0, Change: +4.0816%
+7s After -> After: 966.0, Change: +3.7594%
+10s After -> After: 962.0, Change: +3.3298%
+15s After -> After: 962.0, Change: +3.3298%
+20s After -> After: 972.0, Change: +4.4039%
+30s After -> After: 970.5, Change: +4.2427%
+60s After -> After: 787.0, Change: -15.4672%
+
+Headline: BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques-1
+Before: 931.0
+1s After -> After: 968.0, Change: +3.9742%
+3s After -> After: 789.0, Change: -15.2524%
+5s After -> After: 796.0, Change: -14.5005%
+7s After -> After: 794.0, Change: -14.7154%
+10s After -> After: 779.0, Change: -16.3265%
+15s After -> After: 789.0, Change: -15.2524%
+20s After -> After: 794.0, Change: -14.7154%
+30s After -> After: 787.0, Change: -15.4672%
+60s After -> After: 782.0, Change: -16.0043%
+
+Headline: BREAKING: Investors Buy Into ‘HologramCoin’ After Viral ‘Future Stock’ Ad
+Before: 931.0
+1s After -> After: 846.5, Change: -9.0763%
+3s After -> After: 923.0, Change: -0.8593%
+5s After -> After: 922.5, Change: -0.9130%
+7s After -> After: 930.0, Change: -0.1074%
+10s After -> After: 933.0, Change: +0.2148%
+15s After -> After: 934.0, Change: +0.3222%
+20s After -> After: 936.5, Change: +0.5908%
+30s After -> After: 937.0, Change: +0.6445%
+60s After -> After: 1013.0, Change: +8.8077%
+
+Headline: BREAKING: Expert Predicts Market Crash Due to Upcoming Solar Flare, Investors Ignore It
+Before: 931.0
+1s After -> After: 957.0, Change: +2.7927%
+3s After -> After: 1001.5, Change: +7.5725%
+5s After -> After: 992.0, Change: +6.5521%
+7s After -> After: 1001.0, Change: +7.5188%
+10s After -> After: 1003.5, Change: +7.7873%
+15s After -> After: 998.0, Change: +7.1966%
+20s After -> After: 1005.0, Change: +7.9484%
+30s After -> After: 1011.0, Change: +8.5929%
+60s After -> After: 1012.0, Change: +8.7003%
+
+Headline: BREAKING: MemeCoin Based on Ancient Runes Surges in Popularity Among Young Investors
+Before: 931.0
+1s After -> After: 1084.5, Change: +16.4876%
+3s After -> After: 1154.0, Change: +23.9527%
+5s After -> After: 1155.0, Change: +24.0602%
+7s After -> After: 1166.5, Change: +25.2954%
+10s After -> After: 1160.0, Change: +24.5972%
+15s After -> After: 1150.0, Change: +23.5231%
+20s After -> After: 1156.5, Change: +24.2213%
+30s After -> After: 1158.0, Change: +24.3824%
+60s After -> After: 946.0, Change: +1.6112%
+
+Headline: BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory
+Before: 931.0
+1s After -> After: 1160.0, Change: +24.5972%
+3s After -> After: 949.0, Change: +1.9334%
+5s After -> After: 955.0, Change: +2.5779%
+7s After -> After: 951.0, Change: +2.1482%
+10s After -> After: 948.0, Change: +1.8260%
+15s After -> After: 955.0, Change: +2.5779%
+20s After -> After: 946.0, Change: +1.6112%
+30s After -> After: 946.5, Change: +1.6649%
+60s After -> After: 938.0, Change: +0.7519%
+
+Headline: BREAKING: Area 51 to Start Mining Crypto? Investors React by Buying AlienCoins
+Before: 931.0
+1s After -> After: 1063.0, Change: +14.1783%
+3s After -> After: 1174.0, Change: +26.1010%
+5s After -> After: 1168.0, Change: +25.4565%
+7s After -> After: 1177.5, Change: +26.4769%
+10s After -> After: 1179.0, Change: +26.6380%
+15s After -> After: 1187.0, Change: +27.4973%
+20s After -> After: 1187.5, Change: +27.5510%
+30s After -> After: 1174.5, Change: +26.1547%
+60s After -> After: 1118.0, Change: +20.0859%
+
+Headline: BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory-1
+Before: 931.0
+1s After -> After: 1150.0, Change: +23.5231%
+3s After -> After: 1105.5, Change: +18.7433%
+5s After -> After: 1103.0, Change: +18.4748%
+7s After -> After: 1106.0, Change: +18.7970%
+10s After -> After: 1102.0, Change: +18.3673%
+15s After -> After: 1112.5, Change: +19.4952%
+20s After -> After: 1117.5, Change: +20.0322%
+30s After -> After: 1118.0, Change: +20.0859%
+60s After -> After: 1129.5, Change: +21.3212%
+
+Headline: BREAKING: Analyst Claims That the Stock Market Is Controlled by Shape-Shifting Reptiles
+Before: 931.0
+1s After -> After: 1035.5, Change: +11.2245%
+3s After -> After: 944.0, Change: +1.3963%
+5s After -> After: 929.0, Change: -0.2148%
+7s After -> After: 936.5, Change: +0.5908%
+10s After -> After: 932.0, Change: +0.1074%
+15s After -> After: 938.0, Change: +0.7519%
+20s After -> After: 942.0, Change: +1.1815%
+30s After -> After: 939.0, Change: +0.8593%
+60s After -> After: 1058.0, Change: +13.6412%
+
+Headline: BREAKING: Local Investor Claims to Have Gained Stock Market Success by Talking to His Plants
+Before: 931.0
+1s After -> After: 937.5, Change: +0.6982%
+3s After -> After: 1064.0, Change: +14.2857%
+5s After -> After: 1054.0, Change: +13.2116%
+7s After -> After: 1061.0, Change: +13.9635%
+10s After -> After: 1069.0, Change: +14.8228%
+15s After -> After: 1054.0, Change: +13.2116%
+20s After -> After: 1054.0, Change: +13.2116%
+30s After -> After: 1061.5, Change: +14.0172%
+60s After -> After: 1056.0, Change: +13.4264%
+
+Headline: BREAKING: MemeCoin Based on Famous Internet Conspiracies Launches, Market Doubts Its Longevity
+Before: 931.0
+1s After -> After: 1053.0, Change: +13.1042%
+3s After -> After: 1047.0, Change: +12.4597%
+5s After -> After: 1043.0, Change: +12.0301%
+7s After -> After: 1035.5, Change: +11.2245%
+10s After -> After: 1042.5, Change: +11.9764%
+15s After -> After: 1031.0, Change: +10.7411%
+20s After -> After: 1029.0, Change: +10.5263%
+30s After -> After: 1034.0, Change: +11.0634%
+60s After -> After: 1061.5, Change: +14.0172%
+
+Headline: BREAKING: Conspiracy Theorists Claim the Moon Landing Was Just a Big Bitcoin Mining Operation
+Before: 931.0
+1s After -> After: 1027.0, Change: +10.3115%
+3s After -> After: 1053.0, Change: +13.1042%
+5s After -> After: 1056.0, Change: +13.4264%
+7s After -> After: 1066.5, Change: +14.5542%
+10s After -> After: 1059.5, Change: +13.8024%
+15s After -> After: 1053.0, Change: +13.1042%
+20s After -> After: 1064.0, Change: +14.2857%
+30s After -> After: 1062.0, Change: +14.0709%
+60s After -> After: 1061.0, Change: +13.9635%
+
+Headline: BREAKING: Time Traveler Advises Investors to Buy Stock in 2026, Everyone Ignores It
+Before: 931.0
+1s After -> After: 964.0, Change: +3.5446%
+3s After -> After: 857.0, Change: -7.9484%
+5s After -> After: 875.0, Change: -6.0150%
+7s After -> After: 866.5, Change: -6.9280%
+10s After -> After: 869.5, Change: -6.6058%
+15s After -> After: 872.0, Change: -6.3373%
+20s After -> After: 869.0, Change: -6.6595%
+30s After -> After: 860.0, Change: -7.6262%
+60s After -> After: 1125.0, Change: +20.8378%
+
+Headline: BREAKING: New MemeCoin ‘GhostCoin’ Gains Popularity After Haunted House Auction
+Before: 931.0
+1s After -> After: 920.5, Change: -1.1278%
+3s After -> After: 1117.0, Change: +19.9785%
+5s After -> After: 1119.5, Change: +20.2470%
+7s After -> After: 1115.0, Change: +19.7637%
+10s After -> After: 1121.0, Change: +20.4082%
+15s After -> After: 1117.0, Change: +19.9785%
+20s After -> After: 1122.0, Change: +20.5156%
+30s After -> After: 1124.0, Change: +20.7304%
+60s After -> After: 1129.0, Change: +21.2675%
+
+Headline: BREAKING: Cryptocurrency ‘DoppelCoin’ Gains Popularity After Claims of Multiple Realities
+Before: 931.0
+1s After -> After: 1178.0, Change: +26.5306%
+3s After -> After: 1218.5, Change: +30.8808%
+5s After -> After: 1217.0, Change: +30.7197%
+7s After -> After: 1205.0, Change: +29.4307%
+10s After -> After: 1213.0, Change: +30.2900%
+15s After -> After: 1210.5, Change: +30.0215%
+20s After -> After: 1225.0, Change: +31.5789%
+30s After -> After: 1213.0, Change: +30.2900%
+
+Headline: BREAKING: Pyramids Linked to Global Finance Systems by Unknown Source
+Before: 931.0
+1s After -> After: 1210.0, Change: +29.9678%
+3s After -> After: 1030.5, Change: +10.6874%
+5s After -> After: 1027.0, Change: +10.3115%
+7s After -> After: 1023.5, Change: +9.9356%
+
+--- Summary Stats for APT ---
+Volatility (Std Dev of % Change per Interval):
+  1s: 10.8513%
+  3s: 12.2525%
+  5s: 11.9484%
+  7s: 12.0307%
+  10s: 12.5611%
+  15s: 12.4033%
+  20s: 12.5762%
+  30s: 12.3774%
+  60s: 11.6008%
+
+Directional Consistency (% of intervals that increased):
+  1s: 85.71%
+  3s: 80.95%
+  5s: 76.19%
+  7s: 80.95%
+  10s: 85.00%
+  15s: 85.00%
+  20s: 85.00%
+  30s: 85.00%
+  60s: 89.47%
+
+Time to Max Impact (avg interval where max change occurs):
+  Avg: 28.57s
+
+Overall Aggregated Impact:
+  1s -> Mean: +9.8767%, Median: +9.3985%
+  3s -> Mean: +10.5084%, Median: +10.6874%
+  5s -> Mean: +10.3933%, Median: +10.3115%
+  7s -> Mean: +10.4368%, Median: +9.9356%
+  10s -> Mean: +10.4135%, Median: +9.9087%
+  15s -> Mean: +10.4270%, Median: +9.7207%
+  20s -> Mean: +10.8244%, Median: +9.9355%
+  30s -> Mean: +10.5505%, Median: +10.0967%
+  60s -> Mean: +9.9299%, Median: +13.4264%
+
+Reversion vs Momentum:
+  BREAKING: Time Traveler Stocks Surge After Instagram Post Predicts Market Crash in 2025: ↑ Momentum
+  BREAKING: Investor Predicts Major Market Shifts Based on Fibonacci Sequence and Aliens: ↑ Momentum
+  BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques: ↓ Reversion
+  BREAKING: Investor Claims UFO Technology Is Behind Recent Surge in Quantum Cryptocurrencies: ↑ Momentum
+  BREAKING: New Cryptocurrency Inspired by Time Travel Could Change the Market Forever: ↑ Momentum
+  BREAKING: Analyst Predicts Stock Market Will Follow Cycles of the Moon, Wall Street Unmoved: ↓ Reversion
+  BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques-1: ↓ Reversion
+  BREAKING: Investors Buy Into ‘HologramCoin’ After Viral ‘Future Stock’ Ad: ↑ Momentum
+  BREAKING: Expert Predicts Market Crash Due to Upcoming Solar Flare, Investors Ignore It: ↑ Momentum
+  BREAKING: MemeCoin Based on Ancient Runes Surges in Popularity Among Young Investors: ↓ Reversion
+  BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory: ↓ Reversion
+  BREAKING: Area 51 to Start Mining Crypto? Investors React by Buying AlienCoins: ↑ Momentum
+  BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory-1: ↓ Reversion
+  BREAKING: Analyst Claims That the Stock Market Is Controlled by Shape-Shifting Reptiles: ↑ Momentum
+  BREAKING: Local Investor Claims to Have Gained Stock Market Success by Talking to His Plants: ↑ Momentum
+  BREAKING: MemeCoin Based on Famous Internet Conspiracies Launches, Market Doubts Its Longevity: ↑ Momentum
+  BREAKING: Conspiracy Theorists Claim the Moon Landing Was Just a Big Bitcoin Mining Operation: ↑ Momentum
+  BREAKING: Time Traveler Advises Investors to Buy Stock in 2026, Everyone Ignores It: ↑ Momentum
+  BREAKING: New MemeCoin ‘GhostCoin’ Gains Popularity After Haunted House Auction: ↑ Momentum
+  BREAKING: Cryptocurrency ‘DoppelCoin’ Gains Popularity After Claims of Multiple Realities: ↑ Momentum
+  BREAKING: Pyramids Linked to Global Finance Systems by Unknown Source: ↓ Reversion
+
+=== AKAV ===
+
+Headline: BREAKING: Time Traveler Stocks Surge After Instagram Post Predicts Market Crash in 2025
+Before: 10431.0
+1s After -> After: 11093.0, Change: +6.3465%
+3s After -> After: 11511.5, Change: +10.3585%
+5s After -> After: 11494.0, Change: +10.1908%
+7s After -> After: 11475.5, Change: +10.0134%
+10s After -> After: 11502.0, Change: +10.2675%
+15s After -> After: 11495.0, Change: +10.2004%
+20s After -> After: 11485.5, Change: +10.1093%
+30s After -> After: 11484.5, Change: +10.0997%
+60s After -> After: 12069.0, Change: +15.7032%
+
+Headline: BREAKING: Investor Predicts Major Market Shifts Based on Fibonacci Sequence and Aliens
+Before: 10431.0
+1s After -> After: 12058.0, Change: +15.5977%
+3s After -> After: 11949.0, Change: +14.5528%
+5s After -> After: 11963.5, Change: +14.6918%
+7s After -> After: 11956.0, Change: +14.6199%
+10s After -> After: 11972.0, Change: +14.7733%
+15s After -> After: 11960.0, Change: +14.6582%
+20s After -> After: 11976.0, Change: +14.8116%
+30s After -> After: 12001.5, Change: +15.0561%
+60s After -> After: 12092.5, Change: +15.9285%
+
+Headline: BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques
+Before: 10431.0
+1s After -> After: 12051.5, Change: +15.5354%
+3s After -> After: 12094.0, Change: +15.9429%
+5s After -> After: 12108.5, Change: +16.0819%
+7s After -> After: 12084.0, Change: +15.8470%
+10s After -> After: 12102.5, Change: +16.0244%
+15s After -> After: 12086.0, Change: +15.8662%
+20s After -> After: 12094.5, Change: +15.9477%
+30s After -> After: 12088.0, Change: +15.8853%
+60s After -> After: 7015.5, Change: -32.7437%
+
+Headline: BREAKING: Investor Claims UFO Technology Is Behind Recent Surge in Quantum Cryptocurrencies
+Before: 10431.0
+1s After -> After: 7131.0, Change: -31.6365%
+3s After -> After: 7313.5, Change: -29.8869%
+5s After -> After: 7316.0, Change: -29.8629%
+7s After -> After: 7331.0, Change: -29.7191%
+10s After -> After: 7303.5, Change: -29.9827%
+15s After -> After: 7330.0, Change: -29.7287%
+20s After -> After: 7203.5, Change: -30.9414%
+30s After -> After: 7187.0, Change: -31.0996%
+60s After -> After: 8087.5, Change: -22.4667%
+
+Headline: BREAKING: New Cryptocurrency Inspired by Time Travel Could Change the Market Forever
+Before: 10431.0
+1s After -> After: 7307.5, Change: -29.9444%
+3s After -> After: 7443.0, Change: -28.6454%
+5s After -> After: 7414.5, Change: -28.9186%
+7s After -> After: 7425.5, Change: -28.8132%
+10s After -> After: 7435.0, Change: -28.7221%
+15s After -> After: 7445.0, Change: -28.6262%
+20s After -> After: 8088.0, Change: -22.4619%
+30s After -> After: 8083.5, Change: -22.5050%
+60s After -> After: 7604.5, Change: -27.0971%
+
+Headline: BREAKING: Analyst Predicts Stock Market Will Follow Cycles of the Moon, Wall Street Unmoved
+Before: 10431.0
+1s After -> After: 7539.5, Change: -27.7203%
+3s After -> After: 7320.0, Change: -29.8246%
+5s After -> After: 7317.5, Change: -29.8485%
+7s After -> After: 7323.0, Change: -29.7958%
+10s After -> After: 7344.0, Change: -29.5945%
+15s After -> After: 7346.0, Change: -29.5753%
+20s After -> After: 7002.5, Change: -32.8684%
+30s After -> After: 6992.5, Change: -32.9642%
+60s After -> After: 7380.5, Change: -29.2446%
+
+Headline: BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques-1
+Before: 10431.0
+1s After -> After: 6994.5, Change: -32.9451%
+3s After -> After: 6584.5, Change: -36.8757%
+5s After -> After: 6567.0, Change: -37.0434%
+7s After -> After: 6561.5, Change: -37.0962%
+10s After -> After: 6575.0, Change: -36.9667%
+15s After -> After: 6566.5, Change: -37.0482%
+20s After -> After: 7385.0, Change: -29.2014%
+30s After -> After: 7379.5, Change: -29.2541%
+60s After -> After: 7966.0, Change: -23.6315%
+
+Headline: BREAKING: Investors Buy Into ‘HologramCoin’ After Viral ‘Future Stock’ Ad
+Before: 10431.0
+1s After -> After: 8218.5, Change: -21.2108%
+3s After -> After: 8574.0, Change: -17.8027%
+5s After -> After: 8590.5, Change: -17.6445%
+7s After -> After: 8566.5, Change: -17.8746%
+10s After -> After: 8572.0, Change: -17.8219%
+15s After -> After: 8584.5, Change: -17.7020%
+20s After -> After: 8746.5, Change: -16.1490%
+30s After -> After: 8737.5, Change: -16.2353%
+60s After -> After: 7828.0, Change: -24.9545%
+
+Headline: BREAKING: Expert Predicts Market Crash Due to Upcoming Solar Flare, Investors Ignore It
+Before: 10431.0
+1s After -> After: 8522.0, Change: -18.3012%
+3s After -> After: 8287.5, Change: -20.5493%
+5s After -> After: 8296.0, Change: -20.4678%
+7s After -> After: 8297.0, Change: -20.4582%
+10s After -> After: 8291.0, Change: -20.5158%
+15s After -> After: 8294.5, Change: -20.4822%
+20s After -> After: 7831.5, Change: -24.9209%
+30s After -> After: 7834.0, Change: -24.8969%
+60s After -> After: 7993.5, Change: -23.3678%
+
+Headline: BREAKING: MemeCoin Based on Ancient Runes Surges in Popularity Among Young Investors
+Before: 10431.0
+1s After -> After: 7988.0, Change: -23.4206%
+3s After -> After: 8817.0, Change: -15.4731%
+5s After -> After: 8812.5, Change: -15.5162%
+7s After -> After: 8792.0, Change: -15.7128%
+10s After -> After: 8821.0, Change: -15.4348%
+15s After -> After: 8822.5, Change: -15.4204%
+20s After -> After: 9253.5, Change: -11.2885%
+30s After -> After: 9274.0, Change: -11.0919%
+60s After -> After: 8472.0, Change: -18.7806%
+
+Headline: BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory
+Before: 10431.0
+1s After -> After: 9159.0, Change: -12.1944%
+3s After -> After: 8752.5, Change: -16.0915%
+5s After -> After: 8764.0, Change: -15.9812%
+7s After -> After: 8783.5, Change: -15.7943%
+10s After -> After: 8764.0, Change: -15.9812%
+15s After -> After: 8743.5, Change: -16.1777%
+20s After -> After: 8466.0, Change: -18.8381%
+30s After -> After: 8467.5, Change: -18.8237%
+60s After -> After: 7613.0, Change: -27.0156%
+
+Headline: BREAKING: Area 51 to Start Mining Crypto? Investors React by Buying AlienCoins
+Before: 10431.0
+1s After -> After: 7637.0, Change: -26.7855%
+3s After -> After: 7620.0, Change: -26.9485%
+5s After -> After: 7629.0, Change: -26.8622%
+7s After -> After: 7631.0, Change: -26.8431%
+10s After -> After: 7637.0, Change: -26.7855%
+15s After -> After: 7637.5, Change: -26.7807%
+20s After -> After: 7140.0, Change: -31.5502%
+30s After -> After: 7105.5, Change: -31.8809%
+60s After -> After: 7288.5, Change: -30.1265%
+
+Headline: BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory-1
+Before: 10431.0
+1s After -> After: 7150.5, Change: -31.4495%
+3s After -> After: 7221.5, Change: -30.7689%
+5s After -> After: 7220.0, Change: -30.7832%
+7s After -> After: 7212.5, Change: -30.8551%
+10s After -> After: 7205.0, Change: -30.9270%
+15s After -> After: 7201.5, Change: -30.9606%
+20s After -> After: 7302.0, Change: -29.9971%
+30s After -> After: 7264.5, Change: -30.3566%
+60s After -> After: 5634.0, Change: -45.9879%
+
+Headline: BREAKING: Analyst Claims That the Stock Market Is Controlled by Shape-Shifting Reptiles
+Before: 10431.0
+1s After -> After: 5649.0, Change: -45.8441%
+3s After -> After: 4818.0, Change: -53.8108%
+5s After -> After: 4821.5, Change: -53.7772%
+7s After -> After: 4821.0, Change: -53.7820%
+10s After -> After: 4839.0, Change: -53.6094%
+15s After -> After: 4825.5, Change: -53.7389%
+20s After -> After: 4969.0, Change: -52.3631%
+30s After -> After: 4973.5, Change: -52.3200%
+60s After -> After: 4661.0, Change: -55.3159%
+
+Headline: BREAKING: Local Investor Claims to Have Gained Stock Market Success by Talking to His Plants
+Before: 10431.0
+1s After -> After: 4939.5, Change: -52.6460%
+3s After -> After: 4815.5, Change: -53.8347%
+5s After -> After: 4786.0, Change: -54.1175%
+7s After -> After: 4790.0, Change: -54.0792%
+10s After -> After: 4805.5, Change: -53.9306%
+15s After -> After: 4791.5, Change: -54.0648%
+20s After -> After: 4642.0, Change: -55.4980%
+30s After -> After: 4672.0, Change: -55.2104%
+60s After -> After: 3242.0, Change: -68.9196%
+
+Headline: BREAKING: MemeCoin Based on Famous Internet Conspiracies Launches, Market Doubts Its Longevity
+Before: 10431.0
+1s After -> After: 3783.0, Change: -63.7331%
+3s After -> After: 4364.0, Change: -58.1632%
+5s After -> After: 4365.5, Change: -58.1488%
+7s After -> After: 4376.5, Change: -58.0433%
+10s After -> After: 4391.0, Change: -57.9043%
+15s After -> After: 4372.0, Change: -58.0865%
+20s After -> After: 4407.5, Change: -57.7461%
+30s After -> After: 4414.5, Change: -57.6790%
+60s After -> After: 4955.5, Change: -52.4926%
+
+Headline: BREAKING: Conspiracy Theorists Claim the Moon Landing Was Just a Big Bitcoin Mining Operation
+Before: 10431.0
+1s After -> After: 4166.5, Change: -60.0566%
+3s After -> After: 3886.5, Change: -62.7409%
+5s After -> After: 3893.0, Change: -62.6786%
+7s After -> After: 3874.0, Change: -62.8607%
+10s After -> After: 3873.0, Change: -62.8703%
+15s After -> After: 3875.5, Change: -62.8463%
+20s After -> After: 4941.0, Change: -52.6316%
+30s After -> After: 4955.0, Change: -52.4974%
+60s After -> After: 4065.0, Change: -61.0296%
+
+Headline: BREAKING: Time Traveler Advises Investors to Buy Stock in 2026, Everyone Ignores It
+Before: 10431.0
+1s After -> After: 4060.0, Change: -61.0776%
+3s After -> After: 4109.0, Change: -60.6078%
+5s After -> After: 4105.5, Change: -60.6414%
+7s After -> After: 4101.0, Change: -60.6845%
+10s After -> After: 4085.5, Change: -60.8331%
+15s After -> After: 4120.0, Change: -60.5023%
+20s After -> After: 5535.0, Change: -46.9370%
+30s After -> After: 5517.0, Change: -47.1096%
+60s After -> After: 6653.0, Change: -36.2190%
+
+Headline: BREAKING: New MemeCoin ‘GhostCoin’ Gains Popularity After Haunted House Auction
+Before: 10431.0
+1s After -> After: 5518.0, Change: -47.1000%
+3s After -> After: 5801.5, Change: -44.3821%
+5s After -> After: 5828.5, Change: -44.1233%
+7s After -> After: 5805.0, Change: -44.3486%
+10s After -> After: 5809.5, Change: -44.3054%
+15s After -> After: 5817.0, Change: -44.2335%
+20s After -> After: 6678.0, Change: -35.9793%
+30s After -> After: 6647.5, Change: -36.2717%
+60s After -> After: 6436.0, Change: -38.2993%
+
+Headline: BREAKING: Cryptocurrency ‘DoppelCoin’ Gains Popularity After Claims of Multiple Realities
+Before: 10431.0
+1s After -> After: 6436.5, Change: -38.2945%
+3s After -> After: 6461.0, Change: -38.0596%
+5s After -> After: 6457.5, Change: -38.0932%
+7s After -> After: 6441.5, Change: -38.2466%
+10s After -> After: 6459.0, Change: -38.0788%
+15s After -> After: 6454.0, Change: -38.1267%
+20s After -> After: 6500.0, Change: -37.6857%
+30s After -> After: 6515.0, Change: -37.5419%
+
+Headline: BREAKING: Pyramids Linked to Global Finance Systems by Unknown Source
+Before: 10431.0
+1s After -> After: 6503.5, Change: -37.6522%
+3s After -> After: 6582.0, Change: -36.8996%
+5s After -> After: 6588.0, Change: -36.8421%
+7s After -> After: 6594.0, Change: -36.7846%
+
+--- Summary Stats for AKAV ---
+Volatility (Std Dev of % Change per Interval):
+  1s: 22.6566%
+  3s: 23.1066%
+  5s: 23.1310%
+  7s: 23.0977%
+  10s: 23.6737%
+  15s: 23.6402%
+  20s: 21.9552%
+  30s: 21.9626%
+  60s: 21.7182%
+
+Directional Consistency (% of intervals that increased):
+  1s: 14.29%
+  3s: 14.29%
+  5s: 14.29%
+  7s: 14.29%
+  10s: 15.00%
+  15s: 15.00%
+  20s: 15.00%
+  30s: 15.00%
+  60s: 10.53%
+
+Time to Max Impact (avg interval where max change occurs):
+  Avg: 27.86s
+
+Overall Aggregated Impact:
+  1s -> Mean: -29.7397%, Median: -31.4495%
+  3s -> Mean: -29.5481%, Median: -29.8869%
+  5s -> Mean: -29.5422%, Median: -29.8629%
+  7s -> Mean: -29.5863%, Median: -29.7958%
+  10s -> Mean: -29.1599%, Median: -29.7886%
+  15s -> Mean: -29.1688%, Median: -29.6520%
+  20s -> Mean: -27.3095%, Median: -30.4693%
+  30s -> Mean: -27.3349%, Median: -30.7281%
+  60s -> Mean: -30.8453%, Median: -29.2446%
+
+Reversion vs Momentum:
+  BREAKING: Time Traveler Stocks Surge After Instagram Post Predicts Market Crash in 2025: ↑ Momentum
+  BREAKING: Investor Predicts Major Market Shifts Based on Fibonacci Sequence and Aliens: ↑ Momentum
+  BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques: ↓ Reversion
+  BREAKING: Investor Claims UFO Technology Is Behind Recent Surge in Quantum Cryptocurrencies: ↑ Momentum
+  BREAKING: New Cryptocurrency Inspired by Time Travel Could Change the Market Forever: ↑ Momentum
+  BREAKING: Analyst Predicts Stock Market Will Follow Cycles of the Moon, Wall Street Unmoved: ↓ Reversion
+  BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques-1: ↑ Momentum
+  BREAKING: Investors Buy Into ‘HologramCoin’ After Viral ‘Future Stock’ Ad: ↓ Reversion
+  BREAKING: Expert Predicts Market Crash Due to Upcoming Solar Flare, Investors Ignore It: ↓ Reversion
+  BREAKING: MemeCoin Based on Ancient Runes Surges in Popularity Among Young Investors: ↑ Momentum
+  BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory: ↓ Reversion
+  BREAKING: Area 51 to Start Mining Crypto? Investors React by Buying AlienCoins: ↓ Reversion
+  BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory-1: ↓ Reversion
+  BREAKING: Analyst Claims That the Stock Market Is Controlled by Shape-Shifting Reptiles: ↓ Reversion
+  BREAKING: Local Investor Claims to Have Gained Stock Market Success by Talking to His Plants: ↓ Reversion
+  BREAKING: MemeCoin Based on Famous Internet Conspiracies Launches, Market Doubts Its Longevity: ↑ Momentum
+  BREAKING: Conspiracy Theorists Claim the Moon Landing Was Just a Big Bitcoin Mining Operation: ↓ Reversion
+  BREAKING: Time Traveler Advises Investors to Buy Stock in 2026, Everyone Ignores It: ↑ Momentum
+  BREAKING: New MemeCoin ‘GhostCoin’ Gains Popularity After Haunted House Auction: ↑ Momentum
+  BREAKING: Cryptocurrency ‘DoppelCoin’ Gains Popularity After Claims of Multiple Realities: ↑ Momentum
+  BREAKING: Pyramids Linked to Global Finance Systems by Unknown Source: ↑ Momentum
+
+=== MKJ ===
+
+Headline: BREAKING: Time Traveler Stocks Surge After Instagram Post Predicts Market Crash in 2025
+Before: 945.0
+1s After -> After: 936.0, Change: -0.9524%
+3s After -> After: 940.5, Change: -0.4762%
+5s After -> After: 950.5, Change: +0.5820%
+7s After -> After: 950.5, Change: +0.5820%
+10s After -> After: 954.0, Change: +0.9524%
+15s After -> After: 955.5, Change: +1.1111%
+20s After -> After: 955.0, Change: +1.0582%
+30s After -> After: 945.5, Change: +0.0529%
+60s After -> After: 944.5, Change: -0.0529%
+
+Headline: BREAKING: Investor Predicts Major Market Shifts Based on Fibonacci Sequence and Aliens
+Before: 945.0
+1s After -> After: 937.5, Change: -0.7937%
+3s After -> After: 970.0, Change: +2.6455%
+5s After -> After: 972.0, Change: +2.8571%
+7s After -> After: 970.0, Change: +2.6455%
+10s After -> After: 971.0, Change: +2.7513%
+15s After -> After: 970.0, Change: +2.6455%
+20s After -> After: 970.0, Change: +2.6455%
+30s After -> After: 979.0, Change: +3.5979%
+60s After -> After: 941.0, Change: -0.4233%
+
+Headline: BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques
+Before: 945.0
+1s After -> After: 974.0, Change: +3.0688%
+3s After -> After: 945.5, Change: +0.0529%
+5s After -> After: 954.0, Change: +0.9524%
+7s After -> After: 944.0, Change: -0.1058%
+10s After -> After: 937.0, Change: -0.8466%
+15s After -> After: 933.5, Change: -1.2169%
+20s After -> After: 952.0, Change: +0.7407%
+30s After -> After: 939.5, Change: -0.5820%
+60s After -> After: 1006.5, Change: +6.5079%
+
+Headline: BREAKING: Investor Claims UFO Technology Is Behind Recent Surge in Quantum Cryptocurrencies
+Before: 945.0
+1s After -> After: 986.0, Change: +4.3386%
+3s After -> After: 962.0, Change: +1.7989%
+5s After -> After: 962.0, Change: +1.7989%
+7s After -> After: 958.0, Change: +1.3757%
+10s After -> After: 954.0, Change: +0.9524%
+15s After -> After: 940.5, Change: -0.4762%
+20s After -> After: 939.5, Change: -0.5820%
+30s After -> After: 956.0, Change: +1.1640%
+60s After -> After: 1007.0, Change: +6.5608%
+
+Headline: BREAKING: New Cryptocurrency Inspired by Time Travel Could Change the Market Forever
+Before: 945.0
+1s After -> After: 958.0, Change: +1.3757%
+3s After -> After: 1008.0, Change: +6.6667%
+5s After -> After: 1004.0, Change: +6.2434%
+7s After -> After: 1001.5, Change: +5.9788%
+10s After -> After: 1008.5, Change: +6.7196%
+15s After -> After: 1010.0, Change: +6.8783%
+20s After -> After: 1002.0, Change: +6.0317%
+30s After -> After: 1006.5, Change: +6.5079%
+60s After -> After: 1003.5, Change: +6.1905%
+
+Headline: BREAKING: Analyst Predicts Stock Market Will Follow Cycles of the Moon, Wall Street Unmoved
+Before: 945.0
+1s After -> After: 1022.5, Change: +8.2011%
+3s After -> After: 1106.5, Change: +17.0899%
+5s After -> After: 1106.5, Change: +17.0899%
+7s After -> After: 1106.0, Change: +17.0370%
+10s After -> After: 1111.5, Change: +17.6190%
+15s After -> After: 1122.0, Change: +18.7302%
+20s After -> After: 1111.0, Change: +17.5661%
+30s After -> After: 1117.5, Change: +18.2540%
+60s After -> After: 1137.5, Change: +20.3704%
+
+Headline: BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques-1
+Before: 945.0
+1s After -> After: 1120.0, Change: +18.5185%
+3s After -> After: 1136.5, Change: +20.2646%
+5s After -> After: 1138.0, Change: +20.4233%
+7s After -> After: 1139.5, Change: +20.5820%
+10s After -> After: 1131.0, Change: +19.6825%
+15s After -> After: 1128.5, Change: +19.4180%
+20s After -> After: 1130.0, Change: +19.5767%
+30s After -> After: 1137.0, Change: +20.3175%
+60s After -> After: 1136.0, Change: +20.2116%
+
+Headline: BREAKING: Investors Buy Into ‘HologramCoin’ After Viral ‘Future Stock’ Ad
+Before: 945.0
+1s After -> After: 1137.0, Change: +20.3175%
+3s After -> After: 1089.5, Change: +15.2910%
+5s After -> After: 1091.5, Change: +15.5026%
+7s After -> After: 1093.0, Change: +15.6614%
+10s After -> After: 1085.0, Change: +14.8148%
+15s After -> After: 1096.5, Change: +16.0317%
+20s After -> After: 1086.5, Change: +14.9735%
+30s After -> After: 1100.5, Change: +16.4550%
+60s After -> After: 957.0, Change: +1.2698%
+
+Headline: BREAKING: Expert Predicts Market Crash Due to Upcoming Solar Flare, Investors Ignore It
+Before: 945.0
+1s After -> After: 1061.0, Change: +12.2751%
+3s After -> After: 961.0, Change: +1.6931%
+5s After -> After: 960.0, Change: +1.5873%
+7s After -> After: 958.0, Change: +1.3757%
+10s After -> After: 956.0, Change: +1.1640%
+15s After -> After: 949.0, Change: +0.4233%
+20s After -> After: 937.0, Change: -0.8466%
+30s After -> After: 957.5, Change: +1.3228%
+60s After -> After: 945.0, Change: +0.0000%
+
+Headline: BREAKING: MemeCoin Based on Ancient Runes Surges in Popularity Among Young Investors
+Before: 945.0
+1s After -> After: 974.0, Change: +3.0688%
+3s After -> After: 1009.5, Change: +6.8254%
+5s After -> After: 1013.0, Change: +7.1958%
+7s After -> After: 1012.5, Change: +7.1429%
+10s After -> After: 1009.5, Change: +6.8254%
+15s After -> After: 1012.0, Change: +7.0899%
+20s After -> After: 1017.0, Change: +7.6190%
+30s After -> After: 1012.0, Change: +7.0899%
+60s After -> After: 1177.0, Change: +24.5503%
+
+Headline: BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory
+Before: 945.0
+1s After -> After: 1050.0, Change: +11.1111%
+3s After -> After: 1175.0, Change: +24.3386%
+5s After -> After: 1172.5, Change: +24.0741%
+7s After -> After: 1174.0, Change: +24.2328%
+10s After -> After: 1168.5, Change: +23.6508%
+15s After -> After: 1181.0, Change: +24.9735%
+20s After -> After: 1177.0, Change: +24.5503%
+30s After -> After: 1173.5, Change: +24.1799%
+60s After -> After: 1165.0, Change: +23.2804%
+
+Headline: BREAKING: Area 51 to Start Mining Crypto? Investors React by Buying AlienCoins
+Before: 945.0
+1s After -> After: 1155.0, Change: +22.2222%
+3s After -> After: 1111.0, Change: +17.5661%
+5s After -> After: 1108.5, Change: +17.3016%
+7s After -> After: 1113.0, Change: +17.7778%
+10s After -> After: 1115.0, Change: +17.9894%
+15s After -> After: 1112.0, Change: +17.6720%
+20s After -> After: 1130.0, Change: +19.5767%
+30s After -> After: 1110.0, Change: +17.4603%
+60s After -> After: 1057.5, Change: +11.9048%
+
+Headline: BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory-1
+Before: 945.0
+1s After -> After: 1097.0, Change: +16.0847%
+3s After -> After: 1064.0, Change: +12.5926%
+5s After -> After: 1057.0, Change: +11.8519%
+7s After -> After: 1056.0, Change: +11.7460%
+10s After -> After: 1058.0, Change: +11.9577%
+15s After -> After: 1063.0, Change: +12.4868%
+20s After -> After: 1060.5, Change: +12.2222%
+30s After -> After: 1059.0, Change: +12.0635%
+60s After -> After: 1067.5, Change: +12.9630%
+
+Headline: BREAKING: Analyst Claims That the Stock Market Is Controlled by Shape-Shifting Reptiles
+Before: 945.0
+1s After -> After: 1064.0, Change: +12.5926%
+3s After -> After: 1009.5, Change: +6.8254%
+5s After -> After: 1004.0, Change: +6.2434%
+7s After -> After: 1001.0, Change: +5.9259%
+10s After -> After: 1002.5, Change: +6.0847%
+15s After -> After: 1004.0, Change: +6.2434%
+20s After -> After: 1016.0, Change: +7.5132%
+30s After -> After: 1006.0, Change: +6.4550%
+60s After -> After: 999.0, Change: +5.7143%
+
+Headline: BREAKING: Local Investor Claims to Have Gained Stock Market Success by Talking to His Plants
+Before: 945.0
+1s After -> After: 1003.0, Change: +6.1376%
+3s After -> After: 973.5, Change: +3.0159%
+5s After -> After: 978.5, Change: +3.5450%
+7s After -> After: 984.5, Change: +4.1799%
+10s After -> After: 982.0, Change: +3.9153%
+15s After -> After: 988.5, Change: +4.6032%
+20s After -> After: 981.0, Change: +3.8095%
+30s After -> After: 999.0, Change: +5.7143%
+60s After -> After: 990.0, Change: +4.7619%
+
+Headline: BREAKING: MemeCoin Based on Famous Internet Conspiracies Launches, Market Doubts Its Longevity
+Before: 945.0
+1s After -> After: 988.0, Change: +4.5503%
+3s After -> After: 1004.0, Change: +6.2434%
+5s After -> After: 1012.0, Change: +7.0899%
+7s After -> After: 1006.5, Change: +6.5079%
+10s After -> After: 1005.5, Change: +6.4021%
+15s After -> After: 994.5, Change: +5.2381%
+20s After -> After: 998.5, Change: +5.6614%
+30s After -> After: 984.0, Change: +4.1270%
+60s After -> After: 749.0, Change: -20.7407%
+
+Headline: BREAKING: Conspiracy Theorists Claim the Moon Landing Was Just a Big Bitcoin Mining Operation
+Before: 945.0
+1s After -> After: 930.0, Change: -1.5873%
+3s After -> After: 740.5, Change: -21.6402%
+5s After -> After: 747.0, Change: -20.9524%
+7s After -> After: 753.0, Change: -20.3175%
+10s After -> After: 756.0, Change: -20.0000%
+15s After -> After: 748.5, Change: -20.7937%
+20s After -> After: 747.5, Change: -20.8995%
+30s After -> After: 748.5, Change: -20.7937%
+60s After -> After: 745.0, Change: -21.1640%
+
+Headline: BREAKING: Time Traveler Advises Investors to Buy Stock in 2026, Everyone Ignores It
+Before: 945.0
+1s After -> After: 800.0, Change: -15.3439%
+3s After -> After: 858.0, Change: -9.2063%
+5s After -> After: 857.0, Change: -9.3122%
+7s After -> After: 848.5, Change: -10.2116%
+10s After -> After: 852.5, Change: -9.7884%
+15s After -> After: 863.5, Change: -8.6243%
+20s After -> After: 866.0, Change: -8.3598%
+30s After -> After: 857.0, Change: -9.3122%
+60s After -> After: 1067.0, Change: +12.9101%
+
+Headline: BREAKING: New MemeCoin ‘GhostCoin’ Gains Popularity After Haunted House Auction
+Before: 945.0
+1s After -> After: 958.0, Change: +1.3757%
+3s After -> After: 1062.0, Change: +12.3810%
+5s After -> After: 1057.0, Change: +11.8519%
+7s After -> After: 1065.0, Change: +12.6984%
+10s After -> After: 1067.0, Change: +12.9101%
+15s After -> After: 1066.5, Change: +12.8571%
+20s After -> After: 1069.0, Change: +13.1217%
+30s After -> After: 1069.0, Change: +13.1217%
+60s After -> After: 1055.0, Change: +11.6402%
+
+Headline: BREAKING: Cryptocurrency ‘DoppelCoin’ Gains Popularity After Claims of Multiple Realities
+Before: 945.0
+1s After -> After: 1031.0, Change: +9.1005%
+3s After -> After: 987.0, Change: +4.4444%
+5s After -> After: 986.0, Change: +4.3386%
+7s After -> After: 988.5, Change: +4.6032%
+10s After -> After: 990.5, Change: +4.8148%
+15s After -> After: 980.0, Change: +3.7037%
+20s After -> After: 993.5, Change: +5.1323%
+30s After -> After: 985.0, Change: +4.2328%
+
+Headline: BREAKING: Pyramids Linked to Global Finance Systems by Unknown Source
+Before: 945.0
+1s After -> After: 983.0, Change: +4.0212%
+3s After -> After: 894.5, Change: -5.3439%
+5s After -> After: 897.0, Change: -5.0794%
+7s After -> After: 901.0, Change: -4.6561%
+
+--- Summary Stats for MKJ ---
+Volatility (Std Dev of % Change per Interval):
+  1s: 8.7104%
+  3s: 10.5558%
+  5s: 10.3469%
+  7s: 10.4241%
+  10s: 10.2571%
+  15s: 10.5778%
+  20s: 10.5237%
+  30s: 10.5074%
+  60s: 12.4664%
+
+Directional Consistency (% of intervals that increased):
+  1s: 80.95%
+  3s: 80.95%
+  5s: 85.71%
+  7s: 80.95%
+  10s: 85.00%
+  15s: 80.00%
+  20s: 80.00%
+  30s: 85.00%
+  60s: 73.68%
+
+Time to Max Impact (avg interval where max change occurs):
+  Avg: 19.81s
+
+Overall Aggregated Impact:
+  1s -> Mean: +6.6516%, Median: +4.5503%
+  3s -> Mean: +5.8604%, Median: +6.2434%
+  5s -> Mean: +5.9612%, Median: +6.2434%
+  7s -> Mean: +5.9410%, Median: +5.9259%
+  10s -> Mean: +6.4286%, Median: +6.2434%
+  15s -> Mean: +6.4497%, Median: +5.7408%
+  20s -> Mean: +6.5555%, Median: +5.8466%
+  30s -> Mean: +6.5714%, Median: +6.0846%
+  60s -> Mean: +6.6555%, Median: +6.5079%
+
+Reversion vs Momentum:
+  BREAKING: Time Traveler Stocks Surge After Instagram Post Predicts Market Crash in 2025: ↑ Momentum
+  BREAKING: Investor Predicts Major Market Shifts Based on Fibonacci Sequence and Aliens: ↑ Momentum
+  BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques: ↑ Momentum
+  BREAKING: Investor Claims UFO Technology Is Behind Recent Surge in Quantum Cryptocurrencies: ↑ Momentum
+  BREAKING: New Cryptocurrency Inspired by Time Travel Could Change the Market Forever: ↑ Momentum
+  BREAKING: Analyst Predicts Stock Market Will Follow Cycles of the Moon, Wall Street Unmoved: ↑ Momentum
+  BREAKING: Investor Claims to Have Traded Stocks Using Mind Control Techniques-1: ↑ Momentum
+  BREAKING: Investors Buy Into ‘HologramCoin’ After Viral ‘Future Stock’ Ad: ↓ Reversion
+  BREAKING: Expert Predicts Market Crash Due to Upcoming Solar Flare, Investors Ignore It: ↓ Reversion
+  BREAKING: MemeCoin Based on Ancient Runes Surges in Popularity Among Young Investors: ↑ Momentum
+  BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory: ↑ Momentum
+  BREAKING: Area 51 to Start Mining Crypto? Investors React by Buying AlienCoins: ↓ Reversion
+  BREAKING: Analysts Say Financial System Is Being Controlled by Aliens, Investors Disregard Theory-1: ↓ Reversion
+  BREAKING: Analyst Claims That the Stock Market Is Controlled by Shape-Shifting Reptiles: ↓ Reversion
+  BREAKING: Local Investor Claims to Have Gained Stock Market Success by Talking to His Plants: ↓ Reversion
+  BREAKING: MemeCoin Based on Famous Internet Conspiracies Launches, Market Doubts Its Longevity: ↓ Reversion
+  BREAKING: Conspiracy Theorists Claim the Moon Landing Was Just a Big Bitcoin Mining Operation: ↓ Reversion
+  BREAKING: Time Traveler Advises Investors to Buy Stock in 2026, Everyone Ignores It: ↑ Momentum
+  BREAKING: New MemeCoin ‘GhostCoin’ Gains Popularity After Haunted House Auction: ↑ Momentum
+  BREAKING: Cryptocurrency ‘DoppelCoin’ Gains Popularity After Claims of Multiple Realities: ↓ Reversion
+  BREAKING: Pyramids Linked to Global Finance Systems by Unknown Source: ↓ Reversion
