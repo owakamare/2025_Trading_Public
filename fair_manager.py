@@ -157,6 +157,38 @@ class FairManager:
         """
         Dynamically tune the weight of the weighted sum of fairs based on mid price volatility
         """
+        return
+
+        # ema_weights = self.tune_config[symbol]['ema_weight']
+
+        # tracker_volatility = self.trackers['BOOK'][symbol]['VOLATILITY']
+        
+        # sigma_percentiles = self.tune_config[symbol]['sigma_bounds']
+        # sigmas = [tracker_volatility.percentile(sigma_percentiles[0]), tracker_volatility.percentile(sigma_percentiles[-1])] 
+        # sigma_median = tracker_volatility.percentile(0.5)
+        # sigma_cur = tracker_volatility.get()
+
+        # if(sigma_cur == None or None in sigmas):
+        #     return
+        
+        # ema_weight_range = np.diff(ema_weights).item()
+        # sigma_range = np.diff(sigmas).item()
+
+        # if(sigmas[0] <= sigma_cur and sigma_cur <= sigmas[-1]):
+        #     sigma_grad = (sigma_median - sigma_cur) / sigma_range
+        # else:
+        #     if(sigma_cur > sigmas[-1]):
+        #         sigma_grad = (sigma_cur - sigmas[-1]) / sigma_range
+        #     else:
+        #         sigma_grad = (sigma_cur - sigmas[0]) / sigma_range
+            
+        # d_ema_weight = sigma_grad * ema_weight_range
+        # d_ema_weight = np.clip(d_ema_weight, -0.1, 0.1)
+        # new_ema_weight = self.weighted_fair_trackers[symbol].weights[0] + d_ema_weight
+        # new_ema_weight = np.clip(new_ema_weight, *ema_weights).item()
+        # print(new_ema_weight)
+        
+        # self.weighted_fair_trackers[symbol].set_parameters(weights = [new_ema_weight, 1 - new_ema_weight])
 
         ema_weights = self.tune_config[symbol]['ema_weight']
 

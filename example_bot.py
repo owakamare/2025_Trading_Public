@@ -129,7 +129,6 @@ class MyXchangeClient(xchange_client.XChangeClient):
             for symbol in SYMBOLS:
                 if(symbol in self.mm_strategies):
                     self.mm_strategies[symbol].tune_params(self.fair_manager.get_tracker("BOOK", symbol, "VOLATILITY"))
-                self.fair_manager.dynamic_tune(symbol)
             
             await asyncio.sleep(0.2)
 

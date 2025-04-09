@@ -129,19 +129,26 @@ class MarketMaking:
         if(fair == None):
             return [], []
         
+        #Compute effective edge: base edge * slack
         eff_edge = fair * self.base_edge * self.slack
         
+        #Compute quoting price
         base_bid_px = fair - eff_edge 
         base_ask_px = fair + eff_edge
 
+        #Compute fade price 
         num_fade_steps = math.ceil(1 / self.fade_every)
         bid_pxs = [round(base_bid_px - self.fade * fair * i) for i in range(num_fade_steps)]
         ask_pxs = [round(base_ask_px + self.fade * fair * i) for i in range(num_fade_steps)]
 
+        #Compute quoting volume skewed by notional position
         base_bid_vol, base_ask_vol = self._get_skew_volumes(fair)
+
+        #Compute fade quote volumes
         bid_vols = [round(self.fade_every * base_bid_vol)] * (num_fade_steps - 1) + [round(base_bid_vol - self.fade_every * base_bid_vol * (num_fade_steps - 1))]
         ask_vols = [round(self.fade_every * base_ask_vol)] * (num_fade_steps - 1) + [round(base_ask_vol - self.fade_every * base_ask_vol * (num_fade_steps - 1))]
 
+        #Organie orders
         bids = [(px, vol) for px, vol in zip(bid_pxs, bid_vols)]
         asks = [(px, vol) for px, vol in zip(ask_pxs, ask_vols)]
 
