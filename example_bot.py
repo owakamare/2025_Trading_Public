@@ -10,7 +10,7 @@ from utcxchangelib import xchange_client
 from fair_manager import FairManager
 from market_making import MarketMaking
 from stream_fair_utils import _get_top_n_levels
-from dlr_fair import SignatureGrowthModel
+# from dlr_fair import SignatureGrowthModel
 
 SYMBOLS = ['APT', 'DLR', 'MKJ', 'AKAV', 'AKIM']
 
@@ -29,7 +29,7 @@ class MyXchangeClient(xchange_client.XChangeClient):
         for symbol in self.mm_config:
             self.mm_strategies[symbol] = MarketMaking(self.mm_config[symbol])
         
-        self.model = SignatureGrowthModel()
+        # self.model = SignatureGrowthModel()
     
     async def bot_handle_trade_msg(self, symbol: str, price: int, qty: int):
         self.fair_manager.update_from_trade(symbol, price, qty)   
@@ -76,7 +76,7 @@ class MyXchangeClient(xchange_client.XChangeClient):
             else:
                 new_signatures = news_data["new_signatures"]
                 cumulative = news_data["cumulative"]
-                self.model.update_model(new_signatures)
+                # self.model.update_model(new_signatures)
 
         else:
             #Unstructured news
