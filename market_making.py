@@ -143,7 +143,7 @@ class MarketMaking:
             best_bid_px += 1
         if(self.ask_px_to_open_pos[best_ask_px] <= 0):
             best_ask_px -= 1
-        
+
         #Compute effective edge: base edge * slack
         eff_edge = fair * self.base_edge * self.slack
         
@@ -151,13 +151,13 @@ class MarketMaking:
         base_bid_px = fair - eff_edge 
         base_ask_px = fair + eff_edge
 
+        #Compute quoting volume skewed by notional position
+        base_bid_vol, base_ask_vol = self._get_skew_volumes(fair)
+
         #Compute fade price 
         num_fade_steps = math.ceil(1 / self.fade_every)
         bid_pxs = [round(base_bid_px - self.fade * fair * i) for i in range(num_fade_steps)]
         ask_pxs = [round(base_ask_px + self.fade * fair * i) for i in range(num_fade_steps)]
-
-        #Compute quoting volume skewed by notional position
-        base_bid_vol, base_ask_vol = self._get_skew_volumes(fair)
 
         #Compute fade quote volumes
         bid_vols = [round(self.fade_every * base_bid_vol)] * (num_fade_steps - 1) + [round(base_bid_vol - self.fade_every * base_bid_vol * (num_fade_steps - 1))]
@@ -175,6 +175,14 @@ class MarketMaking:
             if(ask_px <= best_bid_px):
                 ask_px = max(ask_px, best_ask_px)
             asks.append((ask_px, ask_vol))
+
+        if(base_ask_px <= best_bid_px):
+            base_ask_px = max(base_ask_px, best_ask_px)
+        if(base_bid_px >= best_ask_px):
+            base_bid_px = min(base_bid_px, best_bid_px)
+
+        bids = [(round(base_bid_px), round(base_bid_vol))]
+        asks = [(round(base_ask_px), round(base_ask_vol))]
 
         return bids, asks
     
@@ -238,8 +246,7 @@ class MarketMaking:
             
         return order_ids
     
-    def update_from_book(self, bids_book, ask_book):
-        cur_timestamp = time.time()
+    def update_from_book(self, bids_book, ask_book, cur_timestamp):
         self.position_hist.append((cur_timestamp, self.position))
         self.notional_position_hist.append((cur_timestamp, self.notional_position))
 

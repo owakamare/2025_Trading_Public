@@ -36,12 +36,13 @@ class MyXchangeClient(xchange_client.XChangeClient):
         self.fair_manager.update_from_trade(symbol, price, qty)   
 
     async def bot_handle_book_update(self, symbol) -> None:
+        cur_timestamp = time.time()
         bids_book = {k:v for k,v in self.order_books[symbol].bids.items() if v != 0}
         asks_book = {k:v for k,v in self.order_books[symbol].asks.items() if v != 0}
         
-        self.fair_manager.update_from_book(symbol, bids_book, asks_book)
+        self.fair_manager.update_from_book(symbol, bids_book, asks_book, cur_timestamp)
         if(symbol in self.mm_strategies):
-            self.mm_strategies[symbol].update_from_book(bids_book, asks_book)
+            self.mm_strategies[symbol].update_from_book(bids_book, asks_book, cur_timestamp)
 
     async def bot_handle_cancel_response(self, order_id: str, success: bool, error: Optional[str]) -> None:
         if(success):
@@ -94,7 +95,7 @@ class MyXchangeClient(xchange_client.XChangeClient):
                 # fair = self.fair_manager.get_fair("BOOK", symbol, "WEIGHTED_FAIR")
                 fair = self.fair_manager.get_fair("BOOK", symbol, "SWM")
                 if(symbol in self.mm_strategies):
-                    best_bid_px, _, best_ask_px, _, _, _ = self.fair_manager.get_fair('BOOK', symbol, 'SPREAD')
+                    best_bid_px, _, best_ask_px, _, mid, _ = self.fair_manager.get_fair('BOOK', symbol, 'SPREAD')
                     bids, asks = self.mm_strategies[symbol].generate_orders(fair, best_bid_px, best_ask_px)
                     for (bid_px, bid_vol), (ask_px, ask_vol) in zip(bids, asks):
                         cur_timestamp = time.time()
@@ -130,7 +131,7 @@ class MyXchangeClient(xchange_client.XChangeClient):
         while(True):
             await self.generate_and_submit_orders()
             await self.cancel_stale_orders()
-            await asyncio.sleep(0.2)
+            await asyncio.sleep(0.1)
 
     async def tune_params(self):
         """
@@ -156,8 +157,8 @@ class MyXchangeClient(xchange_client.XChangeClient):
             await asyncio.sleep(30)
 
     async def start(self, user_interface):
+        # asyncio.create_task(self.trade())
         asyncio.create_task(self.tune_params())
-        asyncio.create_task(self.trade())
         asyncio.create_task(self.write())
 
         # This is where Phoenixhood will be launched if desired. There is no need to change these

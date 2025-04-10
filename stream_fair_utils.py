@@ -180,6 +180,119 @@ class volatility_tracker:
             if(hasattr(self, param)):
                 setattr(self, param, val)
 
+def _get_top_n_levels(book: dict, side: Literal["BID", "ASK"], depth: int) -> List[Tuple[float, int]]:
+    book = [(k,v) for k,v in book.items()]
+    if(side == "BID"):
+        return heapq.nlargest(depth, book, key = lambda x: x[0])
+    elif(side == "ASK"):
+        return heapq.nsmallest(depth, book, key = lambda x: x[0])
+
+class orderflow_imbalance_tracker:
+    """
+    Tracks order flow imbalance weighted
+    """
+    def __init__(self, book_depth: int, ema_alpha: float, constraint: Literal["TIMESTAMP", "LEN"], n: int):
+        self.book_depth = book_depth
+        self.ema_alpha = ema_alpha
+        self.ofi_window = deque([])
+        self.ofi_treap = WeightedTreap()
+        
+        self.prev_bids: List[Tuple[float, int]] = []
+        self.prev_asks: List[Tuple[float, int]] = []
+
+        self.constraint = constraint
+        self.n = n
+
+    def _inc_update(self):
+        _, old_ofi = self.ofi_window.popleft()
+        self.ofi_treap.delete(old_ofi, 1)
+    
+    def update(self, cur_timestamp, bids_book: dict, asks_book: dict):
+        """
+        Compute OFI
+        """
+        cur_ofi = 0.0
+        total_vol = 0.0
+
+        cur_bids = _get_top_n_levels(bids_book, "BID", self.book_depth)
+        cur_asks = _get_top_n_levels(asks_book, "ASK", self.book_depth)
+
+        if(not self.prev_bids or not self.prev_asks):
+            self.prev_bids = cur_bids[:self.book_depth]
+            self.prev_asks = cur_asks[:self.book_depth]
+
+        for i in range(self.book_depth):
+            if(i < len(cur_bids)):
+                cur_bid_px, cur_bid_vol = cur_bids[i]
+                total_vol += cur_bid_vol
+                if(i < len(self.prev_bids) and cur_bid_px == self.prev_bids[i][0]):
+                    cur_ofi += (cur_bid_vol - self.prev_bids[i][1])
+                else:
+                    cur_ofi += cur_bid_vol
+            
+            if(i < len(cur_asks)):
+                cur_ask_px, cur_ask_vol = cur_asks[i]
+                total_vol += cur_ask_vol
+                if(i < len(self.prev_asks) and cur_ask_px == self.prev_asks[i][0]):
+                    cur_ofi -= (cur_ask_vol - self.prev_asks[i][1])
+                else:
+                    cur_ofi -= cur_ask_vol
+        
+        self.prev_bids = cur_bids[:self.book_depth]
+        self.prev_asks = cur_asks[:self.book_depth]
+
+        if total_vol > 0:
+            cur_ofi /= total_vol
+        
+        if(len(self.ofi_window) > 0):
+            cur_ofi = _ema(self.ofi_window[-1][1], cur_ofi, self.ema_alpha)
+
+        ofi_vals = [val for _, val in self.ofi_window]
+        if(len(ofi_vals) >= 2):
+            mean = np.mean(ofi_vals)
+            std = np.std(ofi_vals, ddof=1)
+            if(std > 1e-6):
+                cur_ofi = (cur_ofi - mean) / std
+        
+        """
+        Update WINDOW and TREAP
+        """
+        self.ofi_window.append((cur_timestamp, cur_ofi))
+        self.ofi_treap.insert(cur_ofi, 1)
+
+        if(self.constraint == "TIMESTAMP"):
+            while(len(self.ofi_window) and abs(cur_timestamp - self.ofi_window[0][0]) > self.n):
+                self._inc_update()
+        elif(self.constraint == "LEN"):
+            while(len(self.ofi_window) > self.n):
+                self._inc_update()
+    
+    def percentile(self, percentile: float):
+        total = self.ofi_treap.total_count()
+        if(total == 0):
+            return None
+
+        frac = percentile * total - math.floor(percentile * total)
+        lower = math.floor(percentile * total)
+        upper = math.ceil(percentile * total)
+
+        if(lower <= 0):
+            return self.ofi_treap.kth(1)
+        elif(lower >= total):
+            return self.ofi_treap.kth(total)
+        
+        return (1 - frac) * self.ofi_treap.kth(lower) + frac * self.ofi_treap.kth(upper)
+    
+    def get(self):
+        if(len(self.ofi_window) > 0):
+            return self.ofi_window[-1][1]
+        return None
+
+    def set_parameters(self, **params):
+        for param, val in params.items():
+            if(hasattr(self, param)):
+                setattr(self, param, val)
+
 class weighted_fair_tracker:
     """
     Computes the weighted fair from other trackers
@@ -209,12 +322,6 @@ class weighted_fair_tracker:
 """
 NON PRODUCTION TRACKER
 """
-
-def _get_top_n_levels(book: dict, side: Literal["BID", "ASK"], depth: int) -> List[Tuple[float, int]]:
-    if(side == "BID"):
-        return heapq.nlargest(depth, book.items(), key = lambda x: x[0])
-    elif(side == "ASK"):
-        return heapq.nsmallest(depth, book.items(), key = lambda x: x[0])
 
 class volume_weighted_avg_tracker:
     """
@@ -285,69 +392,6 @@ class cancellation_rate_tracker:
         bin = self._compute_bin(px)
         return self.crs.get(bin, 0.0)
     
-    def set_parameters(self, **params):
-        for param, val in params.items():
-            if(hasattr(self, param)):
-                setattr(self, param, val)
-
-class orderflow_imbalance_tracker:
-    """
-    Tracks order flow imbalance weighted
-    """
-    def __init__(self, depth: int, normalize: bool, ema_alpha: float):
-        self.depth = depth
-        self.normalize = normalize
-        self.ema_alpha = ema_alpha
-        self.ema_score = None
-        
-        self.prev_bids: List[Tuple[float, int]] = []
-        self.prev_asks: List[Tuple[float, int]] = []
-        self.ofi_score = 0.0
-    
-    def update(self, bids_book: List[Tuple[float, int]], asks_book: List[Tuple[float, int]]):
-        ofi = 0.0
-        total_vol = 0.0
-
-        cur_bids = _get_top_n_levels(bids_book, "BID", self.depth)
-        cur_asks = _get_top_n_levels(asks_book, "ASK", self.depth)
-
-        if(not self.prev_bids or not self.prev_asks):
-            self.prev_bids = cur_bids[:self.depth]
-            self.prev_asks = cur_asks[:self.depth]
-
-        for i in range(self.depth):
-            if(i < len(cur_bids)):
-                cur_bid_px, cur_bid_vol = cur_bids[i]
-                total_vol += cur_bid_vol
-                if(i < len(self.prev_bids) and cur_bid_px == self.prev_bids[i][0]):
-                    ofi += (cur_bid_vol - self.prev_bids[i][1])
-                else:
-                    ofi += cur_bid_vol
-            
-            if(i < len(cur_asks)):
-                cur_ask_px, cur_ask_vol = cur_asks[i]
-                total_vol += cur_ask_vol
-                if(i < len(self.prev_asks) and cur_ask_px == self.prev_asks[i][0]):
-                    ofi -= (cur_ask_vol - self.prev_asks[i][1])
-                else:
-                    ofi -= cur_ask_vol
-        
-        self.prev_bids = cur_bids[:self.depth]
-        self.prev_asks = cur_asks[:self.depth]
-
-        if self.normalize and total_vol > 0:
-            ofi = ofi / total_vol
-        
-        self.ofi_score = ofi
-
-        if(self.ema_alpha is not None):
-            self.ema_score = _ema(self.ema_score, self.ofi_score, self.ema_alpha)
-    
-    def get(self):
-        if(self.ema_alpha is not None):
-            return self.ema_score
-        return self.ofi_score
-
     def set_parameters(self, **params):
         for param, val in params.items():
             if(hasattr(self, param)):
