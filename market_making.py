@@ -1,7 +1,9 @@
 import math
 import pickle
+import time
 import numpy as np
 from typing import Literal, List
+from collections import defaultdict
 
 from stream_fair_utils import volatility_tracker, _ema
 
@@ -33,9 +35,17 @@ class MarketMaking:
         self.stale_bps = self._from_bps(config['stale_bps']) #BPS
 
         #Stats
-        self.notional_position = [0]
-        self.cash = [0]
+        self.notional_position = 0
+        self.position = 0
+        self.pnl = 0
+
+        self.notional_position_hist = []
+        self.position_hist = []
+        self.pnl_hist = []
+        
         self.open_orders = dict()
+        self.bid_px_to_open_pos = defaultdict(int)
+        self.ask_px_to_open_pos = defaultdict(int)
 
         self.bids = []
         self.asks = []
@@ -90,7 +100,7 @@ class MarketMaking:
         Get new quote volume skew based on mid price volatility
         """
         max_notional_pos = fair * self.max_position
-        cur_notional_pos = self.notional_position[-1]
+        cur_notional_pos = self.notional_position
 
         bid_percent = max(0.1, (1 - self.skew_alpha * cur_notional_pos / max_notional_pos))
         ask_percent = max(0.1, (1 + self.skew_alpha * cur_notional_pos / max_notional_pos))
@@ -122,12 +132,17 @@ class MarketMaking:
         self.fade = _ema(self.fade, new_fade, self.tune_ema_alpha)
         self.slack = _ema(self.slack, new_slack, self.tune_ema_alpha)
 
-    def generate_orders(self, fair: int):
+    def generate_orders(self, fair: int, best_bid_px, best_ask_px):
         """
         Generate orders that quotes around the given fair
         """
-        if(fair == None):
+        if(None in [fair, best_bid_px, best_ask_px]):
             return [], []
+        
+        if(self.bid_px_to_open_pos[best_bid_px] <= 0):
+            best_bid_px += 1
+        if(self.ask_px_to_open_pos[best_ask_px] <= 0):
+            best_ask_px -= 1
         
         #Compute effective edge: base edge * slack
         eff_edge = fair * self.base_edge * self.slack
@@ -149,8 +164,17 @@ class MarketMaking:
         ask_vols = [round(self.fade_every * base_ask_vol)] * (num_fade_steps - 1) + [round(base_ask_vol - self.fade_every * base_ask_vol * (num_fade_steps - 1))]
 
         #Organie orders
-        bids = [(px, vol) for px, vol in zip(bid_pxs, bid_vols)]
-        asks = [(px, vol) for px, vol in zip(ask_pxs, ask_vols)]
+        bids = []
+        for bid_px, bid_vol in zip(bid_pxs, bid_vols):
+            if(bid_px >= best_ask_px):
+                bid_px = min(bid_px, best_bid_px)
+            bids.append((bid_px, bid_vol))
+
+        asks = []
+        for ask_px, ask_vol in zip(ask_pxs, ask_vols):
+            if(ask_px <= best_bid_px):
+                ask_px = max(ask_px, best_ask_px)
+            asks.append((ask_px, ask_vol))
 
         return bids, asks
     
@@ -162,27 +186,40 @@ class MarketMaking:
         
         if(side == "BID"):
             self.bids.append((cur_timestamp, px, vol))
+            self.bid_px_to_open_pos[px] += vol
         elif(side == "ASK"):
             self.asks.append((cur_timestamp, px, vol))
+            self.ask_px_to_open_pos[px] += vol
     
-    def on_order_change(self, order_id, type: Literal["FILL", "CANCEL", "REJECT"]):
+    def on_order_change(self, order_id, type: Literal["FILL", "CANCEL", "REJECT"], vol = None, px = None):
         """
-        Update open orders, notional positions, and cash based on order fill/cancel/rejection
+        Update open orders, notional positions, based on order fill/cancel/rejection
         """
         if(order_id not in self.open_orders):
             return
         
-        side, vol, px, _ = self.open_orders[order_id]
+        side, original_vol, original_px, _ = self.open_orders[order_id]
         
-        sign = 1 if side == "BID" else -1
-        net = sign * vol * px
-
+        if(vol == None):
+            vol = original_vol
+        if(px == None):
+            px = original_px
+    
         if(type == "FILL"):
-            self.notional_position.append(self.notional_position[-1] + net)
-            self.cash.append(self.cash[-1] - net)
+            sign = 1 if side == "BID" else -1
+            net = sign * vol * px
+
+            self.notional_position += net
+            self.position += sign * vol
 
         self.open_orders[order_id][1] -= vol
+        if(side == "BID"):
+            self.bid_px_to_open_pos[px] -= vol
+        elif(side == "ASK"):
+            self.ask_px_to_open_pos[px] -= vol
+
         if(self.open_orders[order_id][1] <= 0):
+            print(f"Removed {order_id} internally")
             self.open_orders.pop(order_id)
 
     def get_stale_orders(self, cur_mid, cur_timestamp):
@@ -195,16 +232,25 @@ class MarketMaking:
         order_ids = []
 
         for order_id in self.open_orders:
-            side, _, px, timestamp = self.open_orders[order_id]
+            _, _, px, timestamp = self.open_orders[order_id]
             if(abs(cur_mid - px) / cur_mid > self.stale_bps or abs(cur_timestamp - timestamp) > self.stale_time):
                 order_ids.append(order_id)
-        
-        # for order_id in order_ids:
-        #     self.on_order_change(order_id, 'CANCEL')
             
         return order_ids
+    
+    def update_from_book(self, bids_book, ask_book):
+        cur_timestamp = time.time()
+        self.position_hist.append((cur_timestamp, self.position))
+        self.notional_position_hist.append((cur_timestamp, self.notional_position))
+
+        book = bids_book if self.position < 0 else ask_book
+
+        # cur_pnl = 0
+        # cur_pos = self.position
+        # for px, vol in sorted((px, vol) for px, vol in book.items() if vol >= 0):
+
 
     def write_stats(self, symbol):
         with open(f"{symbol}_mm_stats", "wb") as f:
-            pickle.dump((self.notional_position, self.cash, self.bids, self.asks), f)
+            pickle.dump((self.position_hist, self.notional_position_hist, self.bids, self.asks), f)
         print(f"Successfully written {symbol} market making stats.")

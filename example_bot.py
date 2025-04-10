@@ -29,6 +29,7 @@ class MyXchangeClient(xchange_client.XChangeClient):
         for symbol in self.mm_config:
             self.mm_strategies[symbol] = MarketMaking(self.mm_config[symbol])
         
+        self.cancel_requested_ids = set()
         # self.model = SignatureGrowthModel()
     
     async def bot_handle_trade_msg(self, symbol: str, price: int, qty: int):
@@ -39,19 +40,22 @@ class MyXchangeClient(xchange_client.XChangeClient):
         asks_book = {k:v for k,v in self.order_books[symbol].asks.items() if v != 0}
         
         self.fair_manager.update_from_book(symbol, bids_book, asks_book)
+        if(symbol in self.mm_strategies):
+            self.mm_strategies[symbol].update_from_book(bids_book, asks_book)
 
     async def bot_handle_cancel_response(self, order_id: str, success: bool, error: Optional[str]) -> None:
         if(success):
+            self.cancel_requested_ids.remove(order_id)
             for symbol in self.mm_strategies:
                 self.mm_strategies[symbol].on_order_change(order_id, type='CANCEL')
-            print("Success")
+            print(f"Cancelled order {order_id} successfully ")
         else:
             print(f"Unable to cancel order {order_id}: {error}")
 
     async def bot_handle_order_fill(self, order_id: str, qty: int, price: int):
-        print(f"Fill: {order_id}")
+        print(f"Order {order_id} filled")
         for symbol in self.mm_strategies:
-            self.mm_strategies[symbol].on_order_change(order_id, type='FILL')
+            self.mm_strategies[symbol].on_order_change(order_id, type='FILL', vol = qty, px = price)
 
     async def bot_handle_order_rejected(self, order_id: str, reason: str) -> None:
         print(f"{order_id} rejected: {reason}")
@@ -90,12 +94,14 @@ class MyXchangeClient(xchange_client.XChangeClient):
                 # fair = self.fair_manager.get_fair("BOOK", symbol, "WEIGHTED_FAIR")
                 fair = self.fair_manager.get_fair("BOOK", symbol, "SWM")
                 if(symbol in self.mm_strategies):
-                    bids, asks = self.mm_strategies[symbol].generate_orders(fair)
+                    best_bid_px, _, best_ask_px, _, _, _ = self.fair_manager.get_fair('BOOK', symbol, 'SPREAD')
+                    bids, asks = self.mm_strategies[symbol].generate_orders(fair, best_bid_px, best_ask_px)
                     for (bid_px, bid_vol), (ask_px, ask_vol) in zip(bids, asks):
                         cur_timestamp = time.time()
 
                         bid_order_id = await self.place_order(symbol, bid_vol, 'buy', bid_px)
                         ask_order_id = await self.place_order(symbol, ask_vol, 'sell', ask_px)
+                        print(f"Submitted {bid_order_id}, {ask_order_id}")
 
                         self.mm_strategies[symbol].on_order_submit(cur_timestamp, bid_order_id, bid_vol, bid_px, 'BID')
                         self.mm_strategies[symbol].on_order_submit(cur_timestamp, ask_order_id, ask_vol, ask_px, 'ASK')
@@ -111,7 +117,9 @@ class MyXchangeClient(xchange_client.XChangeClient):
                 
                 stale_order_ids = self.mm_strategies[symbol].get_stale_orders(mid, cur_timestamp)
                 for stale_order_id in stale_order_ids:
-                    if(stale_order_id in self.open_orders):
+                    if(stale_order_id in self.open_orders and stale_order_id not in self.cancel_requested_ids):
+                        self.order_books[symbol]
+                        self.cancel_requested_ids.add(stale_order_id)
                         await self.cancel_order(stale_order_id)
     
     async def trade(self):
@@ -121,9 +129,8 @@ class MyXchangeClient(xchange_client.XChangeClient):
         await asyncio.sleep(5)
         while(True):
             await self.generate_and_submit_orders()
-            # await asyncio.sleep(0.1)
             await self.cancel_stale_orders()
-            await asyncio.sleep(0.1)
+            await asyncio.sleep(0.2)
 
     async def tune_params(self):
         """
