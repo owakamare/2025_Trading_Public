@@ -8,6 +8,7 @@ from typing import Optional
 from news_estimator import NewsFairEstimator
 from momentum_strategy import MomentumStrategy
 from fair_manager import FairManager
+from dlr_fair import SignatureGrowthModel
 
 SYMBOLS = ['APT', 'DLR', 'MKJ', 'AKAV', 'AKIM']
 
@@ -29,6 +30,7 @@ class MyXchangeClient(xchange_client.XChangeClient):
         self.pending_filled_order_buffer = {}
         self.manual_close_requests = set()
         self.enable_trading = True
+        self.model = SignatureGrowthModel
 
     async def read_user_input(self, file_path):
         while True:
