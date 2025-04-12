@@ -90,22 +90,20 @@ class FairManager:
             "weighted_fair_tracker": None,
         } [name]
     
-    def update_from_book(self, symbol, bids_book: dict, asks_book: dict):
+    def update_from_book(self, symbol, bids_book: dict, asks_book: dict, cur_timestamp):
         """
         Update fair estimation methods based on order book data
-        """
-        cur_timestamp = time.time()
- 
+        """ 
         best_bid_px = max(bids_book) if len(bids_book) else None
         best_bid_vol = bids_book[best_bid_px] if best_bid_px else None
 
         best_ask_px = min(asks_book) if len(asks_book) else None
         best_ask_vol = asks_book[best_ask_px] if best_ask_px else None
 
-        self.spread_tracker.update(symbol, best_bid_px, best_bid_vol, best_ask_px, best_ask_vol, cur_timestamp)
-
         if(None in [best_bid_px, best_bid_vol, best_ask_px, best_ask_vol]):
             return
+        
+        self.spread_tracker.update(symbol, best_bid_px, best_bid_vol, best_ask_px, best_ask_vol, cur_timestamp)
         
         mid = (best_ask_px + best_bid_px) / 2
 
@@ -122,15 +120,18 @@ class FairManager:
             elif(kind == "BOOK_IMBALANCE"):
                 tracker.update(best_bid_vol, best_ask_vol)
             elif(kind == "ORDERFLOW_IMBALANCE"):
-                tracker.update(bids_book, asks_book)
+                tracker.update(cur_timestamp, bids_book, asks_book)
             elif(kind == "VOLATILITY"):
                 mid_serires = self.fairs["BOOK"][symbol]["SPREAD"]["mids"]
                 tracker.update(cur_timestamp, mid_serires)
             
             #Get most recent price
             if(kind == "VOLATILITY"):
-                sigma_percentiles = self.tune_config[symbol]['sigma_bounds']
+                sigma_percentiles = self.tune_config[symbol]['sigma_percentiles']
                 self.fairs["BOOK"][symbol][method].append((cur_timestamp, (tracker.get(), tracker.percentile(sigma_percentiles[0]), tracker.percentile(sigma_percentiles[-1]))))
+            elif(kind == "ORDERFLOW_IMBALANCE"):
+                ofi_percentiles = self.tune_config[symbol]['ofi_percentiles']
+                self.fairs["BOOK"][symbol][method].append((cur_timestamp, (tracker.get(), tracker.percentile(ofi_percentiles[0]), tracker.percentile(ofi_percentiles[-1]))))
             else:
                 self.fairs["BOOK"][symbol][method].append((cur_timestamp, tracker.get()))
             

@@ -1,0 +1,47 @@
+{
+    "MKJ": {
+        "trade_threshold": 5,
+        "exit_loss_threshold": 5,
+        "exit_gain_threshold": 30,
+        "acceptable_cost": 20,
+        "base_vol": 10,
+        "window_constraint": "TIMESTAMP",
+        "window_len": 1
+    },
+    "APT": {
+        "trade_threshold": 5,
+        "exit_loss_threshold": 5,
+        "exit_gain_threshold": 30,
+        "acceptable_cost": 20,
+        "base_vol": 10,
+        "window_constraint": "TIMESTAMP",
+        "window_len": 1
+    },
+    "DLR": {
+        "trade_threshold": 5,
+        "exit_loss_threshold": 5,
+        "exit_gain_threshold": 30,
+        "acceptable_cost": 20,
+        "base_vol": 10,
+        "window_constraint": "TIMESTAMP",
+        "window_len": 1
+    },
+    "AKAV": {
+        "trade_threshold": 5,
+        "exit_loss_threshold": 5,
+        "exit_gain_threshold": 30,
+        "acceptable_cost": 20,
+        "base_vol": 10,
+        "window_constraint": "TIMESTAMP",
+        "window_len": 1
+    },
+    "AKIM": {
+        "trade_threshold": 5,
+        "exit_loss_threshold": 5,
+        "exit_gain_threshold": 30,
+        "acceptable_cost": 20,
+        "base_vol": 10,
+        "window_constraint": "TIMESTAMP",
+        "window_len": 1
+    }
+}

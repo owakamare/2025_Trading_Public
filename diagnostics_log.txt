@@ -1,0 +1,1164 @@
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0089
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0040
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0216
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0140
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0017
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0211
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0140
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0140
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0145
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0118
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0020
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0132
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0058
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0152
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0048
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0040
+Overall mean of stds: nan
+Min std across 768 dims: nan, Max std: nan
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0123
+Overall mean of stds: 0.6461
+Min std across 768 dims: 0.6461, Max std: 0.6461
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0132
+Overall mean of stds: 0.6056
+Min std across 768 dims: 0.6056, Max std: 0.6056
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0070
+Overall mean of stds: 0.5258
+Min std across 768 dims: 0.5258, Max std: 0.5258
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0095
+Overall mean of stds: 0.6181
+Min std across 768 dims: 0.6181, Max std: 0.6181
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0089
+Overall mean of stds: 0.6121
+Min std across 768 dims: 0.6121, Max std: 0.6121
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0226
+Overall mean of stds: 0.7501
+Min std across 768 dims: 0.7501, Max std: 0.7501
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0029
+Overall mean of stds: 0.5721
+Min std across 768 dims: 0.5721, Max std: 0.5721
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0020
+Overall mean of stds: 0.5152
+Min std across 768 dims: 0.5152, Max std: 0.5152
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0114
+Overall mean of stds: 0.6192
+Min std across 768 dims: 0.6192, Max std: 0.6192
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0042
+Overall mean of stds: 0.5495
+Min std across 768 dims: 0.5495, Max std: 0.5495
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0021
+Overall mean of stds: 0.6095
+Min std across 768 dims: 0.6095, Max std: 0.6095
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0040
+Overall mean of stds: 0.5461
+Min std across 768 dims: 0.5461, Max std: 0.5461
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0006
+Overall mean of stds: 0.5278
+Min std across 768 dims: 0.5278, Max std: 0.5278
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0156
+Overall mean of stds: 0.6157
+Min std across 768 dims: 0.6157, Max std: 0.6157
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0048
+Overall mean of stds: 0.5324
+Min std across 768 dims: 0.5324, Max std: 0.5324
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0088
+Overall mean of stds: 0.5998
+Min std across 768 dims: 0.5998, Max std: 0.5998
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0090
+Overall mean of stds: 0.6341
+Min std across 768 dims: 0.6341, Max std: 0.6341
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0101
+Overall mean of stds: 0.6055
+Min std across 768 dims: 0.6055, Max std: 0.6055
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0019
+Overall mean of stds: 0.5379
+Min std across 768 dims: 0.5379, Max std: 0.5379
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0088
+Overall mean of stds: 0.5998
+Min std across 768 dims: 0.5998, Max std: 0.5998
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0090
+Overall mean of stds: 0.6341
+Min std across 768 dims: 0.6341, Max std: 0.6341
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0076
+Overall mean of stds: 0.5501
+Min std across 768 dims: 0.5501, Max std: 0.5501
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0089
+Overall mean of stds: 0.6122
+Min std across 768 dims: 0.6122, Max std: 0.6122
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0183
+Overall mean of stds: 0.7023
+Min std across 768 dims: 0.7023, Max std: 0.7023
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0152
+Overall mean of stds: 0.6764
+Min std across 768 dims: 0.6764, Max std: 0.6764
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0048
+Overall mean of stds: 0.5324
+Min std across 768 dims: 0.5324, Max std: 0.5324
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0195
+Overall mean of stds: 0.7035
+Min std across 768 dims: 0.7035, Max std: 0.7035
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0076
+Overall mean of stds: 0.5815
+Min std across 768 dims: 0.5815, Max std: 0.5815
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0081
+Overall mean of stds: 0.5368
+Min std across 768 dims: 0.5368, Max std: 0.5368
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0058
+Overall mean of stds: 0.5775
+Min std across 768 dims: 0.5775, Max std: 0.5775
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0036
+Overall mean of stds: 0.5728
+Min std across 768 dims: 0.5728, Max std: 0.5728
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0152
+Overall mean of stds: 0.6764
+Min std across 768 dims: 0.6764, Max std: 0.6764
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0003
+Overall mean of stds: 0.5199
+Min std across 768 dims: 0.5199, Max std: 0.5199
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0069
+Overall mean of stds: 0.5472
+Min std across 768 dims: 0.5472, Max std: 0.5472
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0183
+Overall mean of stds: 0.7023
+Min std across 768 dims: 0.7023, Max std: 0.7023
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0152
+Overall mean of stds: 0.6764
+Min std across 768 dims: 0.6764, Max std: 0.6764
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0048
+Overall mean of stds: 0.5324
+Min std across 768 dims: 0.5324, Max std: 0.5324
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0195
+Overall mean of stds: 0.7035
+Min std across 768 dims: 0.7035, Max std: 0.7035
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0076
+Overall mean of stds: 0.5815
+Min std across 768 dims: 0.5815, Max std: 0.5815
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0081
+Overall mean of stds: 0.5368
+Min std across 768 dims: 0.5368, Max std: 0.5368
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0058
+Overall mean of stds: 0.5775
+Min std across 768 dims: 0.5775, Max std: 0.5775
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0036
+Overall mean of stds: 0.5728
+Min std across 768 dims: 0.5728, Max std: 0.5728
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0040
+Overall mean of stds: 0.5461
+Min std across 768 dims: 0.5461, Max std: 0.5461
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0169
+Overall mean of stds: 0.6672
+Min std across 768 dims: 0.6672, Max std: 0.6672
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0211
+Overall mean of stds: 0.7011
+Min std across 768 dims: 0.7011, Max std: 0.7011
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0076
+Overall mean of stds: 0.5501
+Min std across 768 dims: 0.5501, Max std: 0.5501
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0169
+Overall mean of stds: 0.6672
+Min std across 768 dims: 0.6672, Max std: 0.6672
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0140
+Overall mean of stds: 0.7015
+Min std across 768 dims: 0.7015, Max std: 0.7015
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0174
+Overall mean of stds: 0.6929
+Min std across 768 dims: 0.6929, Max std: 0.6929
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0005
+Overall mean of stds: 0.5642
+Min std across 768 dims: 0.5642, Max std: 0.5642
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0094
+Overall mean of stds: 0.6737
+Min std across 768 dims: 0.6737, Max std: 0.6737
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0089
+Overall mean of stds: 0.6080
+Min std across 768 dims: 0.6080, Max std: 0.6080
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0123
+Overall mean of stds: 0.6461
+Min std across 768 dims: 0.6461, Max std: 0.6461
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0100
+Overall mean of stds: 0.6026
+Min std across 768 dims: 0.6026, Max std: 0.6026
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0020
+Overall mean of stds: 0.5923
+Min std across 768 dims: 0.5923, Max std: 0.5923
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0226
+Overall mean of stds: 0.7501
+Min std across 768 dims: 0.7501, Max std: 0.7501
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0090
+Overall mean of stds: 0.6341
+Min std across 768 dims: 0.6341, Max std: 0.6341
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0110
+Overall mean of stds: 0.6554
+Min std across 768 dims: 0.6554, Max std: 0.6554
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0110
+Overall mean of stds: 0.6097
+Min std across 768 dims: 0.6097, Max std: 0.6097
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0015
+Overall mean of stds: 0.4930
+Min std across 768 dims: 0.4930, Max std: 0.4930
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0128
+Overall mean of stds: 0.6389
+Min std across 768 dims: 0.6389, Max std: 0.6389
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0159
+Overall mean of stds: 0.6618
+Min std across 768 dims: 0.6618, Max std: 0.6618
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0088
+Overall mean of stds: 0.5998
+Min std across 768 dims: 0.5998, Max std: 0.5998
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0155
+Overall mean of stds: 0.6359
+Min std across 768 dims: 0.6359, Max std: 0.6359
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0081
+Overall mean of stds: 0.6134
+Min std across 768 dims: 0.6134, Max std: 0.6134
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0089
+Overall mean of stds: 0.6121
+Min std across 768 dims: 0.6121, Max std: 0.6121
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0094
+Overall mean of stds: 0.6737
+Min std across 768 dims: 0.6737, Max std: 0.6737
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0049
+Overall mean of stds: 0.5175
+Min std across 768 dims: 0.5175, Max std: 0.5175
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0070
+Overall mean of stds: 0.5258
+Min std across 768 dims: 0.5258, Max std: 0.5258
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0127
+Overall mean of stds: 0.6021
+Min std across 768 dims: 0.6021, Max std: 0.6021
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0145
+Overall mean of stds: 0.6750
+Min std across 768 dims: 0.6750, Max std: 0.6750
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0029
+Overall mean of stds: 0.5721
+Min std across 768 dims: 0.5721, Max std: 0.5721
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0090
+Overall mean of stds: 0.6082
+Min std across 768 dims: 0.6082, Max std: 0.6082
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0042
+Overall mean of stds: 0.5495
+Min std across 768 dims: 0.5495, Max std: 0.5495
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0195
+Overall mean of stds: 0.7035
+Min std across 768 dims: 0.7035, Max std: 0.7035
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0110
+Overall mean of stds: 0.6554
+Min std across 768 dims: 0.6554, Max std: 0.6554
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0034
+Overall mean of stds: 0.5282
+Min std across 768 dims: 0.5282, Max std: 0.5282
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0170
+Overall mean of stds: 0.7056
+Min std across 768 dims: 0.7056, Max std: 0.7056
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0081
+Overall mean of stds: 0.5368
+Min std across 768 dims: 0.5368, Max std: 0.5368
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0034
+Overall mean of stds: 0.5341
+Min std across 768 dims: 0.5341, Max std: 0.5341
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0049
+Overall mean of stds: 0.5175
+Min std across 768 dims: 0.5175, Max std: 0.5175
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0110
+Overall mean of stds: 0.6097
+Min std across 768 dims: 0.6097, Max std: 0.6097
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0174
+Overall mean of stds: 0.6929
+Min std across 768 dims: 0.6929, Max std: 0.6929
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0123
+Overall mean of stds: 0.6461
+Min std across 768 dims: 0.6461, Max std: 0.6461
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0034
+Overall mean of stds: 0.5341
+Min std across 768 dims: 0.5341, Max std: 0.5341
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0106
+Overall mean of stds: 0.6629
+Min std across 768 dims: 0.6629, Max std: 0.6629
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0070
+Overall mean of stds: 0.5258
+Min std across 768 dims: 0.5258, Max std: 0.5258
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0095
+Overall mean of stds: 0.6181
+Min std across 768 dims: 0.6181, Max std: 0.6181
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0178
+Overall mean of stds: 0.6962
+Min std across 768 dims: 0.6962, Max std: 0.6962
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0085
+Overall mean of stds: 0.5833
+Min std across 768 dims: 0.5833, Max std: 0.5833
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0118
+Overall mean of stds: 0.6140
+Min std across 768 dims: 0.6140, Max std: 0.6140
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0036
+Overall mean of stds: 0.5728
+Min std across 768 dims: 0.5728, Max std: 0.5728
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0140
+Overall mean of stds: 0.7015
+Min std across 768 dims: 0.7015, Max std: 0.7015
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0216
+Overall mean of stds: 0.7259
+Min std across 768 dims: 0.7259, Max std: 0.7259
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0048
+Overall mean of stds: 0.5324
+Min std across 768 dims: 0.5324, Max std: 0.5324
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0020
+Overall mean of stds: 0.5342
+Min std across 768 dims: 0.5342, Max std: 0.5342
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0131
+Overall mean of stds: 0.6400
+Min std across 768 dims: 0.6400, Max std: 0.6400
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0034
+Overall mean of stds: 0.5341
+Min std across 768 dims: 0.5341, Max std: 0.5341
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0103
+Overall mean of stds: 0.5874
+Min std across 768 dims: 0.5874, Max std: 0.5874
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0034
+Overall mean of stds: 0.5282
+Min std across 768 dims: 0.5282, Max std: 0.5282
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0130
+Overall mean of stds: 0.6459
+Min std across 768 dims: 0.6459, Max std: 0.6459
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0216
+Overall mean of stds: 0.7259
+Min std across 768 dims: 0.7259, Max std: 0.7259
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0132
+Overall mean of stds: 0.6056
+Min std across 768 dims: 0.6056, Max std: 0.6056
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0050
+Overall mean of stds: 0.5821
+Min std across 768 dims: 0.5821, Max std: 0.5821
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0132
+Overall mean of stds: 0.6056
+Min std across 768 dims: 0.6056, Max std: 0.6056
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0089
+Overall mean of stds: 0.6122
+Min std across 768 dims: 0.6122, Max std: 0.6122
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0058
+Overall mean of stds: 0.5775
+Min std across 768 dims: 0.5775, Max std: 0.5775
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0152
+Overall mean of stds: 0.6764
+Min std across 768 dims: 0.6764, Max std: 0.6764
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0048
+Overall mean of stds: 0.5324
+Min std across 768 dims: 0.5324, Max std: 0.5324
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0042
+Overall mean of stds: 0.5495
+Min std across 768 dims: 0.5495, Max std: 0.5495
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0040
+Overall mean of stds: 0.5355
+Min std across 768 dims: 0.5355, Max std: 0.5355
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: 0.0020
+Overall mean of stds: 0.5342
+Min std across 768 dims: 0.5342, Max std: 0.5342
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0183
+Overall mean of stds: 0.6776
+Min std across 768 dims: 0.6776, Max std: 0.6776
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0123
+Overall mean of stds: 0.6461
+Min std across 768 dims: 0.6461, Max std: 0.6461
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0067
+Overall mean of stds: 0.5415
+Min std across 768 dims: 0.5415, Max std: 0.5415
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0132
+Overall mean of stds: 0.6056
+Min std across 768 dims: 0.6056, Max std: 0.6056
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0106
+Overall mean of stds: 0.6629
+Min std across 768 dims: 0.6629, Max std: 0.6629
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0168
+Overall mean of stds: 0.7332
+Min std across 768 dims: 0.7332, Max std: 0.7332
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0131
+Overall mean of stds: 0.6400
+Min std across 768 dims: 0.6400, Max std: 0.6400
+
+=== BERT Vectorization Check ===
+Batch size: 1
+Overall mean of means: -0.0054
+Overall mean of stds: 0.6869
+Min std across 768 dims: 0.6869, Max std: 0.6869
+

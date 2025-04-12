@@ -4,8 +4,8 @@
             "kind": "EMA",
             "tracker": "ema_tracker",
             "params": {
-                "ema_alpha": 0.1, 
-                "weight_vol": false
+                "ema_alpha": 0.2, 
+                "weight_vol": true
             }
         },
         "SWM": {
@@ -31,7 +31,17 @@
             "params": {
                 "constraint": "TIMESTAMP",
                 "n": 3.5,
-                "book_depth": 40
+                "book_depth": 50
+            }
+        },
+        "ORDERFLOW_IMBALANCE": {
+            "kind": "ORDERFLOW_IMBALANCE",
+            "tracker": "orderflow_imbalance_tracker",
+            "params": {
+                "book_depth": 200,
+                "ema_alpha": 0.3,
+                "constraint": "TIMESTAMP",
+                "n": 3
             }
         }
     }
