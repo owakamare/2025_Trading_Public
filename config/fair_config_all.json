@@ -65,13 +65,23 @@
             "tracker": "book_imbalance_tracker",
             "params": {}
         },
+        "VOLATILITY": {
+            "kind": "VOLATILITY",
+            "tracker": "volatility_tracker",
+            "params": {
+                "constraint": "TIMESTAMP",
+                "n": 3.5,
+                "book_depth": 50
+            }
+        },
         "ORDERFLOW_IMBALANCE": {
             "kind": "ORDERFLOW_IMBALANCE",
             "tracker": "orderflow_imbalance_tracker",
             "params": {
-                "depth": 10,
-                "normalize": true,
-                "ema_alpha": 0.2
+                "book_depth": 200,
+                "ema_alpha": 0.3,
+                "constraint": "TIMESTAMP",
+                "n": 3
             }
         }
     }

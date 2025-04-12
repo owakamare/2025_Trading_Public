@@ -17,8 +17,8 @@ class BertVectorizer:
         vectors = outputs.pooler_output.cpu()  # shape: (batch_size, 768)
 
         # Cause #4 logging: check if embeddings are suspiciously identical
-        mean_per_dim = vectors.mean(dim=0).numpy()
-        std_per_dim = vectors.std(dim=0).numpy()
+        mean_per_dim = vectors.mean(dim=-1).numpy()
+        std_per_dim = vectors.std(dim=-1).numpy()
         with open("diagnostics_log.txt", "a", encoding="utf-8") as diag_log:
             diag_log.write("=== BERT Vectorization Check ===\n")
             diag_log.write(f"Batch size: {vectors.shape[0]}\n")
