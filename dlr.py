@@ -35,7 +35,7 @@ class SignatureGrowthModel:
         self.fair_prices_historic.append(fair_price)
         return fair_price
     
-    def v2_predict_signatures(self, steps=10, simulations=10000):
+    def v2_predict_signatures(self, steps=10, simulations=10_000):
         """Simulate future signature growth based on updated model.
         MIGHT NEED REVISION**Steps: How many future rounds we're simulating ahead
         """
@@ -64,6 +64,8 @@ class SignatureGrowthModel:
             delta = fair_price_future - fair_price_current
             lambda_scale = np.std(self.fair_prices_historic) #how do i append actual data to this list
             confidence = np.tanh(delta / lambda_scale)
+        else: 
+            confidence = 0          
 
         print (f"V_2 Fair Price is {fair_price_future}, V_2 Confidence is {confidence}")
         return [fair_price_future, confidence]
