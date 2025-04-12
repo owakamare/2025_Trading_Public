@@ -16,14 +16,7 @@ class NewsFairEstimator:
                 symbol = filename.replace("_model.pkl", "")
                 self.models[symbol] = joblib.load(os.path.join(model_dir, filename))
 
-    def update(self, news_obj):
-        if news_obj["type"] != "news":
-            return []
-
-        if news_obj["news"]["kind"] != "unstructured":
-            return []
-
-        content = news_obj["news"]["new_data"].get("content")
+    def update(self, content: str):
         if not content:
             return []
 
@@ -33,11 +26,10 @@ class NewsFairEstimator:
 
         for symbol, model in self.models.items():
             pred = model.predict_single(vector, symbol)
-            confidence = float(min(1.0, abs(pred) / 10))
-            self.last_prediction[symbol] = (pred, confidence)
+            self.last_prediction[symbol] = pred
             updated_symbols.append(symbol)
 
         return updated_symbols
 
     def get(self, symbol):
-        return self.last_prediction.get(symbol, (0.0, 0.0))
+        return self.last_prediction.get(symbol, 0.0)

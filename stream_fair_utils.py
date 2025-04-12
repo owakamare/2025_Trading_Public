@@ -222,24 +222,61 @@ class orderflow_imbalance_tracker:
             self.prev_asks = cur_asks[:self.book_depth]
 
         for i in range(self.book_depth):
+            # if(i < len(cur_bids)):
+            #     cur_bid_px, cur_bid_vol = cur_bids[i]
+            #     total_vol += cur_bid_vol
+            #     if(i < len(self.prev_bids)):
+            #         prev_bid_px, prev_bid_vol = self.prev_bids[i]
+            #         if(cur_bid_px > prev_bid_px):
+            #             level_bid_ofi = cur_bid_vol
+            #         elif(cur_bid_px == prev_bid_px):
+            #             level_bid_ofi = cur_bid_vol - prev_bid_vol
+            #         else:
+            #             level_bid_ofi = -1 * prev_bid_vol
+            #     else:
+            #         level_bid_ofi = cur_bid_vol
+                
+            #     cur_ofi += level_bid_ofi
+            
+            # if(i < len(cur_asks)):
+            #     cur_ask_px, cur_ask_vol = cur_asks[i]
+            #     total_vol += cur_ask_vol
+            #     if(i < len(self.prev_asks)):
+            #         prev_ask_px, prev_ask_vol = self.prev_asks[i]
+            #         if(cur_ask_px < prev_ask_px):
+            #             level_ask_ofi = -1 * cur_ask_vol
+            #         elif(cur_ask_px == prev_ask_px):
+            #             level_ask_ofi = -1 * (cur_ask_vol - prev_ask_vol)
+            #         else:
+            #             level_ask_ofi = prev_ask_vol
+            #     else:
+            #         level_ask_ofi = -1 * cur_ask_vol
+                
+            #     cur_ofi += level_ask_ofi
+
             if(i < len(cur_bids)):
                 cur_bid_px, cur_bid_vol = cur_bids[i]
                 total_vol += cur_bid_vol
-                if(i < len(self.prev_bids) and cur_bid_px == self.prev_bids[i][0]):
-                    cur_ofi += (cur_bid_vol - self.prev_bids[i][1])
+                if(i < len(self.prev_bids)):
+                    prev_bid_px, prev_bid_vol = self.prev_bids[i]
+                    if(cur_bid_px >= prev_bid_px):
+                        cur_ofi += cur_bid_vol
+                    elif(cur_bid_px <= prev_bid_px):
+                        cur_ofi -= prev_bid_vol
                 else:
                     cur_ofi += cur_bid_vol
             
             if(i < len(cur_asks)):
                 cur_ask_px, cur_ask_vol = cur_asks[i]
                 total_vol += cur_ask_vol
-                if(i < len(self.prev_asks) and cur_ask_px == self.prev_asks[i][0]):
-                    cur_ofi -= (cur_ask_vol - self.prev_asks[i][1])
+                if(i < len(self.prev_asks)):
+                    prev_ask_px, prev_ask_vol = self.prev_asks[i]
+                    if(cur_ask_px <= prev_ask_px):
+                        cur_ofi -= cur_ask_vol
+                    elif(cur_ask_px >= prev_ask_px):
+                        cur_ofi += prev_ask_vol
                 else:
                     cur_ofi -= cur_ask_vol
-        
-        self.prev_bids = cur_bids[:self.book_depth]
-        self.prev_asks = cur_asks[:self.book_depth]
 
         if total_vol > 0:
             cur_ofi /= total_vol
@@ -253,6 +290,9 @@ class orderflow_imbalance_tracker:
             std = np.std(ofi_vals, ddof=1)
             if(std > 1e-6):
                 cur_ofi = (cur_ofi - mean) / std
+
+        self.prev_bids = cur_bids[:]
+        self.prev_asks = cur_asks[:]
         
         """
         Update WINDOW and TREAP
@@ -266,7 +306,7 @@ class orderflow_imbalance_tracker:
         elif(self.constraint == "LEN"):
             while(len(self.ofi_window) > self.n):
                 self._inc_update()
-    
+            
     def percentile(self, percentile: float):
         total = self.ofi_treap.total_count()
         if(total == 0):

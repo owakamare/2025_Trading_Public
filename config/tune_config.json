@@ -2,31 +2,31 @@
     "APT": {
         "ema_weight": [0.1, 0.9],
         "sigma_percentiles": [0.3, 0.7],
-        "ofi_percentiles": [0.05, 0.95],
+        "ofi_percentiles": [0.025, 0.975],
         "book_depth": 100
     },
     "DLR": {
         "ema_weight": [0.1, 0.9],
         "sigma_percentiles": [0.3, 0.7],
-        "ofi_percentiles": [0.05, 0.95],
+        "ofi_percentiles": [0.025, 0.975],
         "book_depth": 100
     },
     "MKJ": {
         "ema_weight": [0.1, 0.9],
         "sigma_percentiles": [0.3, 0.7],
-        "ofi_percentiles": [0.05, 0.95],
+        "ofi_percentiles": [0.025, 0.975],
         "book_depth": 100
     },
     "AKAV": {
         "ema_weight": [0.1, 0.9],
         "sigma_percentiles": [0.3, 0.7],
-        "ofi_percentiles": [0.05, 0.95],
+        "ofi_percentiles": [0.025, 0.975],
         "book_depth": 100
     },
     "AKIM": {
         "ema_weight": [0.1, 0.9],
         "sigma_percentiles": [0.3, 0.7],
-        "ofi_percentiles": [0.05, 0.95],
+        "ofi_percentiles": [0.025, 0.975],
         "book_depth": 100
     }
 }

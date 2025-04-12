@@ -8,15 +8,15 @@
         "fade_every": 30,
         
         "skew_alpha": 1,
-        "base_vol": 6,
-        "max_position": 50,
+        "base_vol": 10,
+        "max_position": 20,
 
         "base_edge": 3,
 
         "sigma_percentiles": [30, 70],
         "tune_ema_alpha": 0.6,
 
-        "stale_time": 150,
+        "stale_time": 200,
         "stale_bps": 3
     },
     "DLR": {
@@ -28,15 +28,15 @@
         "fade_every": 30,
         
         "skew_alpha": 1,
-        "base_vol": 6,
-        "max_position": 50,
+        "base_vol": 10,
+        "max_position": 20,
 
         "base_edge": 3,
 
         "sigma_percentiles": [30, 70],
         "tune_ema_alpha": 0.6,
 
-        "stale_time": 150,
+        "stale_time": 200,
         "stale_bps": 3
     },
     "MKJ": {
@@ -48,15 +48,15 @@
         "fade_every": 30,
         
         "skew_alpha": 1,
-        "base_vol": 6,
-        "max_position": 50,
+        "base_vol": 10,
+        "max_position": 20,
 
         "base_edge": 3,
 
         "sigma_percentiles": [30, 70],
         "tune_ema_alpha": 0.6,
 
-        "stale_time": 150,
+        "stale_time": 200,
         "stale_bps": 3
     }
 }

@@ -8,7 +8,7 @@ from typing import Optional
 from utcxchangelib import xchange_client
 
 from fair_manager import FairManager
-from market_making import MarketMaking
+from obsolete.market_making import MarketMaking
 from stream_fair_utils import _get_top_n_levels
 # from dlr_fair import SignatureGrowthModel
 
@@ -92,8 +92,8 @@ class MyXchangeClient(xchange_client.XChangeClient):
         Generate orders from the market making strategy, submit them, and update market making strategy class
         """
         for symbol in SYMBOLS:
-                # fair = self.fair_manager.get_fair("BOOK", symbol, "WEIGHTED_FAIR")
-                fair = self.fair_manager.get_fair("BOOK", symbol, "SWM")
+                fair = self.fair_manager.get_fair("BOOK", symbol, "WEIGHTED_FAIR")
+                # fair = self.fair_manager.get_fair("BOOK", symbol, "SWM")
                 if(symbol in self.mm_strategies):
                     best_bid_px, _, best_ask_px, _, mid, _ = self.fair_manager.get_fair('BOOK', symbol, 'SPREAD')
                     bids, asks = self.mm_strategies[symbol].generate_orders(fair, best_bid_px, best_ask_px)
@@ -130,6 +130,7 @@ class MyXchangeClient(xchange_client.XChangeClient):
         await asyncio.sleep(5)
         while(True):
             await self.generate_and_submit_orders()
+            await asyncio.sleep(0.1)
             await self.cancel_stale_orders()
             await asyncio.sleep(0.1)
 
@@ -149,17 +150,16 @@ class MyXchangeClient(xchange_client.XChangeClient):
         Write observed fairs, PnL, positions to local for analytical purposes
         """
         while(True):
+            await asyncio.sleep(30)
             await asyncio.to_thread(self.fair_manager.write_fairs)
 
             for symbol in self.mm_strategies:
                 await asyncio.to_thread(self.mm_strategies[symbol].write_stats, symbol)
-            
-            await asyncio.sleep(30)
 
     async def start(self, user_interface):
         # asyncio.create_task(self.trade())
-        asyncio.create_task(self.tune_params())
         asyncio.create_task(self.write())
+        # asyncio.create_task(self.tune_params())
 
         # This is where Phoenixhood will be launched if desired. There is no need to change these
         # lines, you can either remove the if or delete the whole thing depending on your purposes.

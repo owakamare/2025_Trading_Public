@@ -148,41 +148,43 @@ class MarketMaking:
         eff_edge = fair * self.base_edge * self.slack
         
         #Compute quoting price
-        base_bid_px = fair - eff_edge 
-        base_ask_px = fair + eff_edge
+        max_notional_position = fair * self.max_position
+        base_bid_px = fair - eff_edge - fair * self._from_bps(5) * self.notional_position / max_notional_position
+        base_ask_px = fair + eff_edge - fair * self._from_bps(5) * self.notional_position / max_notional_position
 
         #Compute quoting volume skewed by notional position
         base_bid_vol, base_ask_vol = self._get_skew_volumes(fair)
 
-        #Compute fade price 
-        num_fade_steps = math.ceil(1 / self.fade_every)
-        bid_pxs = [round(base_bid_px - self.fade * fair * i) for i in range(num_fade_steps)]
-        ask_pxs = [round(base_ask_px + self.fade * fair * i) for i in range(num_fade_steps)]
+        # #Compute fade price 
+        # num_fade_steps = math.ceil(1 / self.fade_every)
+        # bid_pxs = [round(base_bid_px - self.fade * fair * i) for i in range(num_fade_steps)]
+        # ask_pxs = [round(base_ask_px + self.fade * fair * i) for i in range(num_fade_steps)]
 
-        #Compute fade quote volumes
-        bid_vols = [round(self.fade_every * base_bid_vol)] * (num_fade_steps - 1) + [round(base_bid_vol - self.fade_every * base_bid_vol * (num_fade_steps - 1))]
-        ask_vols = [round(self.fade_every * base_ask_vol)] * (num_fade_steps - 1) + [round(base_ask_vol - self.fade_every * base_ask_vol * (num_fade_steps - 1))]
+        # #Compute fade quote volumes
+        # bid_vols = [round(self.fade_every * base_bid_vol)] * (num_fade_steps - 1) + [round(base_bid_vol - self.fade_every * base_bid_vol * (num_fade_steps - 1))]
+        # ask_vols = [round(self.fade_every * base_ask_vol)] * (num_fade_steps - 1) + [round(base_ask_vol - self.fade_every * base_ask_vol * (num_fade_steps - 1))]
 
-        #Organie orders
-        bids = []
-        for bid_px, bid_vol in zip(bid_pxs, bid_vols):
-            if(bid_px >= best_ask_px):
-                bid_px = min(bid_px, best_bid_px)
-            bids.append((bid_px, bid_vol))
+        # #Organize orders
+        # bids = []
+        # for bid_px, bid_vol in zip(bid_pxs, bid_vols):
+        #     if(bid_px >= best_ask_px):
+        #         bid_px = min(bid_px, best_bid_px)
+        #     bids.append((bid_px, bid_vol))
 
-        asks = []
-        for ask_px, ask_vol in zip(ask_pxs, ask_vols):
-            if(ask_px <= best_bid_px):
-                ask_px = max(ask_px, best_ask_px)
-            asks.append((ask_px, ask_vol))
+        # asks = []
+        # for ask_px, ask_vol in zip(ask_pxs, ask_vols):
+        #     if(ask_px <= best_bid_px):
+        #         ask_px = max(ask_px, best_ask_px)
+        #     asks.append((ask_px, ask_vol))
 
-        if(base_ask_px <= best_bid_px):
-            base_ask_px = max(base_ask_px, best_ask_px)
-        if(base_bid_px >= best_ask_px):
-            base_bid_px = min(base_bid_px, best_bid_px)
+        # if(base_ask_px <= best_bid_px):
+        #     base_ask_px = max(base_ask_px, best_ask_px)
+        # if(base_bid_px >= best_ask_px):
+        #     base_bid_px = min(base_bid_px, best_bid_px)
 
         bids = [(round(base_bid_px), round(base_bid_vol))]
         asks = [(round(base_ask_px), round(base_ask_vol))]
+
 
         return bids, asks
     
@@ -255,7 +257,6 @@ class MarketMaking:
         # cur_pnl = 0
         # cur_pos = self.position
         # for px, vol in sorted((px, vol) for px, vol in book.items() if vol >= 0):
-
 
     def write_stats(self, symbol):
         with open(f"{symbol}_mm_stats", "wb") as f:

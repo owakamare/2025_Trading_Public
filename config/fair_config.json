@@ -5,7 +5,7 @@
             "tracker": "ema_tracker",
             "params": {
                 "ema_alpha": 0.2, 
-                "weight_vol": false
+                "weight_vol": true
             }
         },
         "SWM": {
@@ -38,10 +38,10 @@
             "kind": "ORDERFLOW_IMBALANCE",
             "tracker": "orderflow_imbalance_tracker",
             "params": {
-                "book_depth": 100,
+                "book_depth": 200,
                 "ema_alpha": 0.3,
                 "constraint": "TIMESTAMP",
-                "n": 2
+                "n": 3
             }
         }
     }
