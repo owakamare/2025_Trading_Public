@@ -59,7 +59,15 @@ class PersistentDataCollector(xchange_client.XChangeClient):
         })
 
     async def bot_handle_news(self, news_release: dict):
-        await self.log({"type": "news", "news": news_release})
+        news_type = news_release.get("new_data", {}).get("type", "Unknown")
+        content = news_release.get("new_data", {}).get("content", "")
+        await self.log({
+            "type": "news",
+            "news_type": news_type,
+            "content": content,
+            "raw": news_release
+        })
+
 
     async def bot_handle_order_fill(self, order_id: str, qty: int, price: int):
         await self.log({"type": "fill", "order_id": order_id, "qty": qty, "price": price})
@@ -77,10 +85,13 @@ class PersistentDataCollector(xchange_client.XChangeClient):
         while True:
             try:
                 await self.connect()
-                break
-            except Exception as e:
-                print(f"[RECONNECTING] {e} — retrying in 5s")
+            except SystemExit:
+                print("[INFO] Exchange stream ended. Reconnecting in 5s...")
                 await asyncio.sleep(5)
+            except Exception as e:
+                print(f"[ERROR] Unexpected error: {e}. Retrying in 5s...")
+                await asyncio.sleep(5)
+
 
 async def run_data_collector():
     SERVER = "3.138.154.148:3333"
@@ -91,13 +102,7 @@ async def run_data_collector():
         fair_config = json.load(f)
 
     bot = PersistentDataCollector(SERVER, creds["TEAMNAME"], creds["PASSWORD"], fair_config)
-
-    while True:
-        try:
-            await bot.start_loop()
-        except Exception as e:
-            print(f"[DISCONNECTED] {e} — retrying in 5s")
-            await asyncio.sleep(5)
+    await bot.start_loop()
 
 if __name__ == "__main__":
     asyncio.run(run_data_collector())

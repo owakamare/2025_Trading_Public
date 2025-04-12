@@ -1,113 +1,146 @@
 import numpy as np
 from collections import defaultdict
 
+def convert_to_seconds(ts):
+    """
+    Convert a timestamp (float or string) to seconds.
+    If timestamp is >1e10, assume milliseconds -> convert to seconds.
+    """
+    try:
+        t = float(ts)
+    except (ValueError, TypeError):
+        return None
+    if t > 1e10:
+        return t / 1000.0
+    return t
+
 def match_news_to_market(
     lines,
-    pre_interval=1.0,    # how many seconds BEFORE news to average for "pre" price
-    post_start=0.1,      # earliest time AFTER news to begin "post" averaging
-    post_end=1.0         # latest time AFTER news to end "post" averaging
+    pre_interval=0.5,  # seconds before news to average pre-news price
+    post_end=1.0,      # window after news
+    min_pre_books=1,
+    min_post_books=1
 ):
     """
-    Match each *unstructured* news event to the fair-value change of the corresponding
-    stock by averaging mid-prices immediately before & after the news.
+    For each unstructured news event, compute a fair-value delta by:
+      - pre-window [news_ts - pre_interval, news_ts)
+      - post-window [news_ts, news_ts + post_end)
 
-    Steps:
-      1) Build an index of valid book data (skip any inverted quotes).
-      2) For each news event, compute:
-         - Pre-window [news_ts - pre_interval, news_ts)
-         - Post-window (news_ts + post_start, news_ts + post_end)
-      3) Take average mid-price in each window, then delta = post_avg - pre_avg.
+    BUT if the news item has no 'symbol' or "GLOBAL", we attempt to match
+    it with *every* symbol in symbol_to_books, effectively saying: "All
+    stocks are impacted by this news."
 
-    :param lines: list of dicts from your JSON log
-    :param pre_interval: time in seconds before the news to average for the "pre" price
-    :param post_start: earliest offset after news to start averaging for "post" price
-    :param post_end: latest offset after news to end averaging
-    :return: list of dicts [{'symbol':..., 'news':..., 'delta':...}, ...]
+    Returns a list of dicts:
+       {
+         'symbol': <ticker>,
+         'news_text': <the content>,
+         'news_subtype': <the unstructured type>,
+         'delta': <float>
+       }
     """
+
     matched_data = []
-
-    # We'll log to 'diagnostics_log.txt' for debugging
-    with open("diagnostics_log.txt", "a", encoding="utf-8") as diag_log:
-        diag_log.write("\n=== match_news_to_market START ===\n")
-        diag_log.write(
-            f"Using pre_interval={pre_interval}, post_start={post_start}, post_end={post_end}\n"
-        )
-
-    # 1) Build index of book data (symbol → list of valid book updates)
     symbol_to_books = defaultdict(list)
-    for entry in lines:
-        if entry.get('type') == 'book':
-            bid = entry.get('best_bid_px')
-            ask = entry.get('best_ask_px')
-            # Skip if data is missing or inverted (ask < bid)
-            if bid is not None and ask is not None and ask >= bid:
-                symbol = entry['symbol']
-                symbol_to_books[symbol].append(entry)
 
-    # Sort each symbol's book list by timestamp
-    for sym in symbol_to_books:
-        symbol_to_books[sym].sort(key=lambda x: x['timestamp_local'])
+    ####################################################################
+    # 1) Collect / sort all book data by symbol
+    ####################################################################
+    for entry in lines:
+        if entry.get("type") == "book":
+            bid = entry.get("best_bid_px")
+            ask = entry.get("best_ask_px")
+            if bid is not None and ask is not None and ask >= bid:
+                symbol = entry.get("symbol")
+                t = convert_to_seconds(entry.get("timestamp_local"))
+                if symbol is not None and t is not None:
+                    entry["timestamp_local"] = t
+                    symbol_to_books[symbol].append(entry)
+
+    # Sort by time
+    for symbol in symbol_to_books:
+        symbol_to_books[symbol].sort(key=lambda x: x["timestamp_local"])
 
     def get_mid(book):
-        return (book['best_bid_px'] + book['best_ask_px']) / 2
+        bid = book.get("best_bid_px")
+        ask = book.get("best_ask_px")
+        bids = book.get("bids", {})
+        asks = book.get("asks", {})
+        bid_vol = bids.get(str(bid), 1) if bids else 1
+        ask_vol = asks.get(str(ask), 1) if asks else 1
+        total_vol = bid_vol + ask_vol
+        if total_vol > 0:
+            return (bid * bid_vol + ask * ask_vol) / total_vol
+        else:
+            return (bid + ask) / 2
 
-    # 2) Go through each news event
+    ####################################################################
+    # 2) For each unstructured news event, compute delta for each symbol
+    ####################################################################
     for entry in lines:
-        if entry.get('type') != 'news':
+        if entry.get("type") != "news":
             continue
-        # We only train on unstructured text news
-        if entry['news'].get('kind') != 'unstructured':
+        raw = entry.get("raw", {})
+        if raw.get("kind") != "unstructured":
             continue
 
-        # Grab the raw text
-        content = entry['news']['new_data'].get('content')
+        # Extract the text and type
+        content = raw.get("new_data", {}).get("content", "")
+        unstr_type = raw.get("new_data", {}).get("type", "unknown")
         if not content:
             continue
 
-        news_ts = entry['timestamp_local']
+        news_ts = convert_to_seconds(entry.get("timestamp_local"))
+        if news_ts is None:
+            continue
 
-        # Define the pre-window and post-window
-        pre_window_start = news_ts - pre_interval  # T - 1.0
-        pre_window_end   = news_ts                # up to T
-        post_window_start = news_ts + post_start  # T + 0.1
-        post_window_end   = news_ts + post_end    # T + 1.0
+        # If no symbol or 'GLOBAL', we treat as relevant to ALL symbols
+        # otherwise, we treat as relevant to the given stock only
+        news_ticker = entry.get("symbol", "GLOBAL")
+        if news_ticker == "GLOBAL":
+            candidate_symbols = list(symbol_to_books.keys())
+        else:
+            candidate_symbols = [news_ticker]
 
-        # 3) For each symbol, find pre-window & post-window mid-prices
-        for symbol, books in symbol_to_books.items():
-            # Books in [pre_window_start, pre_window_end)
-            pre_books = [
-                b for b in books
-                if pre_window_start <= b['timestamp_local'] < pre_window_end
-            ]
-            # Books in (post_window_start, post_window_end)
-            post_books = [
-                b for b in books
-                if post_window_start <= b['timestamp_local'] < post_window_end
-            ]
-
-            if not pre_books or not post_books:
-                # Optional logging of no match
+        # For each candidate symbol, see if we can get a pre/post average
+        for sym in candidate_symbols:
+            books = symbol_to_books.get(sym, [])
+            if not books:
                 continue
 
-            # Compute average mid in each window
-            pre_mids = [get_mid(b) for b in pre_books]
-            post_mids = [get_mid(b) for b in post_books]
-            if not pre_mids or not post_mids:
-                continue  # shouldn't happen, but just to be safe
+            # Pre-window
+            pre_start = news_ts - pre_interval
+            pre_end = news_ts
+            pre_books = [b for b in books if pre_start <= b["timestamp_local"] < pre_end]
+            if len(pre_books) < min_pre_books:
+                # Not enough data for pre-window -> skip this symbol
+                continue
+            pre_avg = np.mean([get_mid(b) for b in pre_books])
 
-            pre_avg = np.mean(pre_mids)
-            post_avg = np.mean(post_mids)
+            # Post-window
+            post_start_time = news_ts
+            post_end_time = news_ts + post_end
+            post_books = [b for b in books if post_start_time <= b["timestamp_local"] < post_end_time]
+            if len(post_books) < min_post_books:
+                # Not enough data for post-window -> skip this symbol
+                continue
+            post_avg = np.mean([get_mid(b) for b in post_books])
+
             delta = post_avg - pre_avg
 
             matched_data.append({
-                'symbol': symbol,
-                'news': content,
-                'delta': delta
+                "symbol": sym,
+                "news_text": content,
+                "news_subtype": unstr_type,
+                "delta": delta
             })
 
-    # Final summary logging
+    ####################################################################
+    # 3) Logging
+    ####################################################################
     with open("diagnostics_log.txt", "a", encoding="utf-8") as diag_log:
-        diag_log.write(f"Total matched data points: {len(matched_data)}\n")
-        diag_log.write("=== match_news_to_market END ===\n\n")
+        msg = f"[match.py] match_news_to_market matched {len(matched_data)} data points.\n"
+        print(msg)  # console
+        diag_log.write(msg)
+        diag_log.flush()
 
     return matched_data

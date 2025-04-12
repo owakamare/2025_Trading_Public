@@ -1,73 +1,106 @@
 import json
+from collections import defaultdict
+from tqdm import tqdm
+
+from .match import match_news_to_market
 from .vectorizer import BertVectorizer
 from .estimator import FairDeltaRegressor
-from .match import match_news_to_market
-from collections import defaultdict
 
 def prepare_training_data(filepath):
-    # We'll log to 'diagnostics_log.txt' for debugging
+    """
+    Parses the JSONL file at `filepath` and pairs each unstructured news event
+    with its subsequent fair-value delta. Returns a nested dict:
+       { stock: { unstr_type: [(news_text, delta), ...], ...}, ... }
+    """
     with open("diagnostics_log.txt", "a", encoding="utf-8") as diag_log:
         diag_log.write("\n=== prepare_training_data START ===\n")
-        diag_log.write(f"Reading file: {filepath}\n")
+        diag_log.write(f"[train_utils.py] Preparing training data for file: {filepath}\n")
+        diag_log.flush()
 
-    # Load JSONL file
-    with open(filepath, "r") as f:
-        lines = [json.loads(line) for line in f]
+    with open(filepath, "r", encoding="utf-8") as f:
+        lines = [json.loads(line.strip()) for line in f]
 
-    # Match news events with subsequent fair value changes
     matched_data = match_news_to_market(lines)
+    # matched_data is a list of dicts:
+    #   { "symbol": ..., "news_text": ..., "news_subtype": ..., "delta": ... }
 
-    # Organize training data per stock
-    stock_to_examples = defaultdict(list)
+    # We'll group them in a nested dict:
+    #   stock_to_examples[symbol][unstructured_type] -> list of (text, delta)
+    stock_to_examples = defaultdict(lambda: defaultdict(list))
+
     for item in matched_data:
-        symbol = item['symbol']
-        news = item['news']
-        delta = item['delta']  # Fair value change
-        stock_to_examples[symbol].append((news, delta))
+        symbol = item["symbol"]
+        text = item["news_text"]
+        unstr_type = item["news_subtype"]
+        delta = item["delta"]
+        stock_to_examples[symbol][unstr_type].append((text, delta))
 
-    # Cause #1 and #2 logging: check how many samples for each symbol and range of deltas
+    # Log some stats
     with open("diagnostics_log.txt", "a", encoding="utf-8") as diag_log:
-        diag_log.write("=== Matching Summary ===\n")
-        for sym, examples in stock_to_examples.items():
-            deltas = [d for (_, d) in examples]
-            diag_log.write(f"Symbol: {sym}, #Samples: {len(examples)}\n")
-            if deltas:
-                diag_log.write(f"   Delta range: [{min(deltas):.2f}, {max(deltas):.2f}]\n")
-
+        for sym, subtype_dict in stock_to_examples.items():
+            for untype, examples in subtype_dict.items():
+                deltas = [d for (_, d) in examples]
+                diag_log.write(f"[train_utils.py] Symbol={sym}, UnstrType={untype}, #Samples={len(examples)}\n")
+                if deltas:
+                    diag_log.write(f"    Delta range: [{min(deltas):.2f}, {max(deltas):.2f}]\n")
         diag_log.write("=== prepare_training_data END ===\n\n")
+        diag_log.flush()
 
     return stock_to_examples
 
+def prepare_training_data_from_files(file_paths):
+    """
+    Reads multiple JSONL files listed in file_paths and combines the training examples
+    from each file into a single nested dict:
+      { stock: { unstr_type: [(news_text, delta), ...] } }
+    """
+    combined_data = defaultdict(lambda: defaultdict(list))
+
+    for fp in file_paths:
+        data = prepare_training_data(fp)
+        for stock, sub_dict in data.items():
+            for untype, examples in sub_dict.items():
+                combined_data[stock][untype].extend(examples)
+
+    return combined_data
 
 def train_model_for_each_stock(stock_training_data):
+    """
+    Trains a FairDeltaRegressor model for each (stock, unstr_type) pair.
+    Returns a dict keyed by (stock, unstr_type).
+    """
     models = {}
     vectorizer = BertVectorizer()
 
     with open("diagnostics_log.txt", "a", encoding="utf-8") as diag_log:
         diag_log.write("=== train_model_for_each_stock START ===\n")
+        diag_log.flush()
 
-    for stock, examples in stock_training_data.items():
-        texts = [text for text, _ in examples]
-        deltas = [delta for _, delta in examples]
+    for stock, untype_dict in stock_training_data.items():
+        for untype, examples in untype_dict.items():
+            texts = [text for (text, _) in examples]
+            deltas = [delta for (_, delta) in examples]
 
-        # If not enough variance, skip
-        if len(set(deltas)) < 2:
+            # Need at least 2 unique delta values to do any real training
+            if len(set(deltas)) < 2:
+                with open("diagnostics_log.txt", "a", encoding="utf-8") as diag_log:
+                    diag_log.write(f"[train_utils.py] Skipping {stock}/{untype} due to too little variance.\n")
+                    diag_log.flush()
+                continue
+
+            # Vectorize
+            X = vectorizer.vectorize(texts).numpy()
+
             with open("diagnostics_log.txt", "a", encoding="utf-8") as diag_log:
-                diag_log.write(f"Skipping {stock} because deltas have too little variance.\n")
-            continue
+                diag_log.write(f"[train_utils.py] Training on {stock}/{untype}, X.shape={X.shape}, #deltas={len(deltas)}\n")
+                diag_log.flush()
 
-        # Vectorize
-        X = vectorizer.vectorize(texts).numpy()
-
-        # Cause #3 logging: shape of X and y
-        with open("diagnostics_log.txt", "a", encoding="utf-8") as diag_log:
-            diag_log.write(f"Stock: {stock}, X.shape={X.shape}, #deltas={len(deltas)}\n")
-
-        model = FairDeltaRegressor()
-        model.fit(X, deltas, stock)
-        models[stock] = model
+            model = FairDeltaRegressor()
+            model.fit(X, deltas, stock)
+            models[(stock, untype)] = model
 
     with open("diagnostics_log.txt", "a", encoding="utf-8") as diag_log:
         diag_log.write("=== train_model_for_each_stock END ===\n\n")
+        diag_log.flush()
 
     return models
