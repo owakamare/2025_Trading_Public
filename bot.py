@@ -8,7 +8,7 @@ from typing import Optional
 from news_estimator import NewsFairEstimator
 from momentum_strategy import MomentumStrategy
 from fair_manager import FairManager
-from dlr_fair import SignatureGrowthModel
+from dlr import SignatureGrowthModel
 
 SYMBOLS = ['APT', 'DLR', 'MKJ', 'AKAV', 'AKIM']
 
@@ -30,7 +30,7 @@ class MyXchangeClient(xchange_client.XChangeClient):
         self.pending_filled_order_buffer = {}
         self.manual_close_requests = set()
         self.enable_trading = True
-        self.model = SignatureGrowthModel
+        self.model = SignatureGrowthModel()
 
     async def read_user_input(self, file_path):
         while True:
@@ -130,9 +130,9 @@ class MyXchangeClient(xchange_client.XChangeClient):
                 cumulative = news_data["cumulative"]
                 new_signatures = news_data["new_signatures"]
                 cumulative = news_data["cumulative"]
-                self.model.v1_update_model(new_signature=new_signatures)
-                v2_fair_price, confidence = self.model.v2_estimate_success_probability
-                print(f"Fair price is {(self.model.v1_compute_fair_price + v2_fair_price)/2}, Confidence is {confidence}")
+                self.model.v1_update_model(new_signatures)
+                v2_fair_price, confidence = self.model.v2_estimate_success_probability()
+                print(f"Fair price is {(self.model.v1_compute_fair_price() + v2_fair_price)/2}, Confidence is {confidence}")
         else:
             content = news_data['content']
             print(f"Received unstructured news: {content}")
