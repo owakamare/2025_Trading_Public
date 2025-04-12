@@ -126,6 +126,11 @@ class MyXchangeClient(xchange_client.XChangeClient):
             else:
                 new_signatures = news_data["new_signatures"]
                 cumulative = news_data["cumulative"]
+                new_signatures = news_data["new_signatures"]
+                cumulative = news_data["cumulative"]
+                self.model.v1_update_model(new_signature=new_signatures)
+                v2_fair_price, confidence = self.model.v2_estimate_success_probability
+                print(f"Fair price is {(self.model.v1_compute_fair_price + v2_fair_price)/2}, Confidence is {confidence}")
         else:
             content = news_data['content']
             print(f"Received unstructured news: {content}")
